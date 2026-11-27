@@ -156,9 +156,7 @@ API 金鑰、AWS 憑證及服務帳戶憑證均屬敏感資訊，請勿放入操
 > * JEV、OpenAI 與 Gemini 的模型互不通用，例如 jev-latest 打 OpenAI 端點會回 503，決策 API 須與模型一起選擇。
 > * 使用判斷模型時，使用者的問題或相關內容（例如知識庫段落、資料集名稱與描述）會送到外部判斷服務，選用前請確認符合資料管理政策。
 
-{% hint style="warning" %}
-**待補圖**：建立模型視窗，模式選「decision」後，標註 1「模式」、2「決策 API」
-{% endhint %}
+![建立判斷模型：模式與決策 API](../.gitbook/assets/27-model-decision-api.png)
 
 ## 進階設定
 
@@ -300,9 +298,9 @@ AI Studio 有多個地方需要設定模型，例如 Agent 使用的對話模型
 
 將滑鼠移到模型清單的任一列，點擊「使用中的 Agent」按鈕，可查看目前有哪些 Agent 使用這個模型，包含 Agent 的推論模型、重新排序模型，以及工作流程節點使用的模型。視窗會列出每個 Agent 的發布狀態、名稱、建立者與使用的模型。
 
-{% hint style="warning" %}
-**待補圖**：模型清單列上的「使用中的 Agent」按鈕，以及打開後的視窗
-{% endhint %}
+![模型清單的使用中 Agent 按鈕](../.gitbook/assets/28-model-agent-in-use-button.png)
+
+![模型使用中的 Agent 視窗](../.gitbook/assets/28-model-agent-in-use-dialog.png)
 
 ### 停用或修改前的提醒
 
@@ -319,8 +317,6 @@ AI Studio 有多個地方需要設定模型，例如 Agent 使用的對話模型
 ## 刪除模型
 
 在模型資料列右側按下「刪除」。系統會先確認這個模型的使用狀況（視窗顯示「正在確認這個模型的使用狀況…」），再依結果顯示不同的視窗：
-
-<figure><img src="../.gitbook/assets/image (777).png" alt=""><figcaption></figcaption></figure>
 
 | 使用狀況                             | 視窗           | 處理方式                                            |
 | -------------------------------- | ------------ | ----------------------------------------------- |
@@ -339,9 +335,9 @@ AI Studio 有多個地方需要設定模型，例如 Agent 使用的對話模型
 * 使用此模型的工作流程模板也會一併改用新模型，之後由模板建立的 Agent 就不會指向已刪除的模型。
 * 替換並刪除後無法復原。
 
-{% hint style="warning" %}
-**待補圖**：「替換並刪除模型」視窗，標註 1 受影響的 Agent、2 受影響的工作流程模板、3「替換為」、4「繼續」
-{% endhint %}
+![替換並刪除模型：受影響項目](../.gitbook/assets/29-model-replace-delete-1.png)
+
+![替換並刪除模型：替換設定與繼續](../.gitbook/assets/29-model-replace-delete-2.png)
 
 {% hint style="warning" %}
 刪除前，請先確認該模型是否仍被配置設定、Agent、知識庫或其他功能使用，以免相關功能無法正常執行。

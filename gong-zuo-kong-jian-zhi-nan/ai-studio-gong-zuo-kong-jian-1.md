@@ -42,10 +42,10 @@ description: 對話空間是使用者與 Agent 互動的地方。
 
 回報問題時，可提供對話的 Session ID，方便管理員在對話紀錄中找到同一筆對話。
 
+<figure><img src="../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+
 1. 將滑鼠移到左側「近期對話」或「我的最愛」資料夾內的對話上，點擊「…」選單。
 2. 點擊「Session ID」，系統會將該對話的 Session ID 複製到剪貼簿，並顯示「內容已複製到剪貼板」。
-
-<figure><img src="../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 
 ### 分享對話
 

@@ -75,9 +75,9 @@
 > * 新增記憶時，系統會先做內容安全檢查。內容可能影響 AI 的行為或規則時，會顯示「內容可能影響 AI 的行為或規則，無法儲存為記憶，請修改後再試。」；檢查暫時無法使用時，會顯示「內容安全檢查暫時無法使用，請稍後再試。」，這兩種情況都不會儲存。
 > * 在「Agent」分頁新增時，只能加到你有使用權限的 Agent。
 
-{% hint style="warning" %}
-**待補圖**：管理記憶視窗，標註 1「個人」「Agent」分頁、2「單筆」「Note」、3「＋」；「新增記憶」視窗，標註 1「內容」、2「儲存」
-{% endhint %}
+![管理個人化記憶：分頁與新增](../.gitbook/assets/30-personalized-memory-tabs-add.png)
+
+![新增個人化記憶](../.gitbook/assets/30-personalized-memory-add-dialog.png)
 
 ## 記憶的儲存方法
 

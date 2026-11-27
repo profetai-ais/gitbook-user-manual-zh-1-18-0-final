@@ -93,9 +93,9 @@ Agent Card 視窗會顯示對方名片的 JSON 內容。其中 `skills` 列出�
 
 外部 Agent 正被 Agent 使用時，停用（單筆或批次）或刪除（單筆或批次）前，系統會先列出「受影響的 Agent」，並提醒這個動作可能影響這些 Agent 的回應或相關任務的執行，確認後才會繼續。啟用時不會檢查。沒有 Agent 使用時，停用會直接完成；刪除則顯示一般的刪除確認。
 
-{% hint style="warning" %}
-**待補圖**：A2A 清單列上的「使用中的 Agent」按鈕，以及打開後的視窗
-{% endhint %}
+![A2A 清單的使用中 Agent 按鈕](../.gitbook/assets/21-a2a-agent-in-use-button.png)
+
+![A2A 使用中的 Agent 視窗](../.gitbook/assets/21-a2a-agent-in-use-dialog.png)
 
 ### 批次操作
 

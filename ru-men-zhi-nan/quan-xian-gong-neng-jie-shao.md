@@ -96,12 +96,28 @@ description: 本頁面將介紹各個模組的權限功能說明。
 
 ## **A2A 模組權限**
 
-A2A 的權限分為兩層：
+### **A2A 清單**
 
-* **A2A 頁面權限**：決定誰能進入「能力 → A2A」頁面、能不能新增外部 Agent，由管理員在 A2A 清單右上角「⋮」設定。
-* **單筆外部 Agent 的權限**：分為「A2A 管理員」「A2A 協作者」「A2A 使用者」，決定誰可以修改、刪除或在對話中使用這筆外部 Agent。
+以下表格描述的是「A2A 清單」層級可以做的事情。你可以把「A2A 清單」當成一個管理範圍：能不能新增外部 Agent、能不能管理成員、能不能檢視/編輯所有外部 Agent，取決於你在此功能清單被授予的角色。這一層由管理員在 A2A 清單右上角「⋮」設定。
 
-各角色可以做的事與設定方式，請參照 [A2A - 權限](../neng-li-zhi-nan/a2a.md#quan-xian)。
+<figure><img src="../.gitbook/assets/image (99).png" alt=""><figcaption></figcaption></figure>
+
+<table data-full-width="true"><thead><tr><th>角色</th><th>A2A 清單管理者</th><th>A2A 清單使用者</th></tr></thead><tbody><tr><td><strong>說明</strong></td><td>可操作 A2A 清單與所有外部 Agent 的角色</td><td>可新增與編輯屬於自己的外部 Agent 的角色</td></tr><tr><td><strong>新增外部 Agent</strong></td><td>O</td><td>O</td></tr><tr><td><strong>管理 A2A 清單成員</strong></td><td>O</td><td>X</td></tr><tr><td><strong>檢視所有外部 Agent</strong></td><td>O</td><td>X</td></tr><tr><td><strong>編輯所有外部 Agent</strong></td><td>O</td><td>X</td></tr></tbody></table>
+
+### **A2A**
+
+以下表格描述的是單筆外部 Agent 層級可以做的事情。在 A2A 清單點擊外部 Agent 的名稱進入詳情頁，切換到「權限」分頁即可設定。新增外部 Agent 的人會自動成為這筆外部 Agent 的「Agent 管理員」，並標示為擁有者；這一層通常由「Agent 管理員」或「Agent 編輯者」負責管理成員，將適合的權限分配給編輯者或使用者。
+
+<figure><img src="../.gitbook/assets/image (100).png" alt=""><figcaption></figcaption></figure>
+
+<table data-full-width="true"><thead><tr><th>角色</th><th>Agent 管理員</th><th>Agent 編輯者</th><th>Agent 使用者</th></tr></thead><tbody><tr><td><strong>說明</strong></td><td>擁有這筆外部 Agent 的完整控制權</td><td>可協助管理外部 Agent 的設定與成員</td><td>僅能使用外部 Agent 的角色</td></tr><tr><td><strong>可在 Agent 的「協作」加入外部 Agent</strong></td><td>O</td><td>O</td><td>O</td></tr><tr><td><strong>在 A2A 清單檢視外部 Agent</strong></td><td>O</td><td>O</td><td>O</td></tr><tr><td><strong>設定外部 Agent 成員</strong></td><td>O</td><td>O</td><td>X</td></tr><tr><td><strong>編輯外部 Agent</strong></td><td>O</td><td>O</td><td>X</td></tr><tr><td><strong>刪除外部 Agent</strong></td><td>O</td><td>X</td><td>X</td></tr></tbody></table>
+
+> 注意：
+>
+> * 對話時，Agent 能不能把問題委派給外部 Agent，是依「提問的人」有沒有這筆外部 Agent 的使用權限判斷。
+> * 只有擁有者或 A2A 清單管理者可以把擁有者轉移給其他成員。
+
+外部 Agent 的新增與管理方式，請參照 [A2A - 權限](../neng-li-zhi-nan/a2a.md#quan-xian)。
 
 ## **工作流程模板模組權限**
 

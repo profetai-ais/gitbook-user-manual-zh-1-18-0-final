@@ -20,13 +20,9 @@
 
 使用語言模型（例如 GPT-5.2 Thinking/GPT-5.2 Instant/Gemini 3）執行提示，根據當前輸入生成或推理結果。
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (141).png" alt="" width="188"><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (98).png" alt="" width="300"><figcaption></figcaption></figure></div>
 
-{% hint style="warning" %}
-**待補圖**：LLM 節點已沒有「檔案處理」，上圖需重拍並依下表重新標註 1～11
-{% endhint %}
-
-<table data-search="false"><thead><tr><th width="80">項目</th><th width="160">功能名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>LLM 名稱</td><td>輸入節點名稱，以利識別</td></tr><tr><td>2</td><td>LLM 參數調整</td><td>參考 參數</td></tr><tr><td>3</td><td>模型</td><td>更換節點所使用的語言模型（與 2. 中的模型設定相同）</td></tr><tr><td>4</td><td>上下文</td><td>Input 的內容（輸入「/」選擇 query 為使用者的問題）</td></tr><tr><td>5</td><td>使用節點檔案</td><td>允許 LLM 從前面節點取得哪些檔案</td></tr><tr><td>6</td><td>啟用知識庫</td><td>參考 知識庫來源</td></tr><tr><td>7</td><td>Agent 協作</td><td>參考 Agent 協作</td></tr><tr><td>8</td><td>技能</td><td>參考 技能</td></tr><tr><td>9</td><td>參考記憶</td><td>啟用後，LLM 在回覆時會參考在記憶庫的記憶，記憶的儲存方式可參考 Agent Memory</td></tr><tr><td>10</td><td>對話記憶</td><td>參考 參數 內的對話記憶</td></tr><tr><td>11</td><td>工具</td><td>參考 工具</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="80">項目</th><th width="160">功能名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>節點名稱</td><td>輸入節點名稱，以利識別</td></tr><tr><td>2</td><td>推論參數</td><td>點擊齒輪開啟推論參數視窗：「參數」分頁可更換模型，並調整溫度、Top P、思考程度、最大 Token 數等；「指令」分頁可設定系統提示詞。詳見<a href="liao-tian-agent.md#tui-lun-can-shu">聊天 Agent - 推論參數</a></td></tr><tr><td>3</td><td>模型</td><td>顯示節點目前使用的語言模型。要更換模型時，點擊 2 的齒輪</td></tr><tr><td>4</td><td>上下文</td><td>輸入要交給模型處理的內容，輸入「/」可插入變數，例如 <code>start.query</code>（使用者的問題）</td></tr><tr><td>5</td><td>使用節點檔案</td><td>選擇 LLM 可以取用哪些前面節點的檔案。已選擇檔案時，齒輪右上角會顯示數量</td></tr><tr><td>6</td><td>知識</td><td>選擇可用的知識來源與檢索參數，詳見<a href="liao-tian-agent.md#zhi-shi-ku">聊天 Agent - 知識庫</a></td></tr><tr><td>7</td><td>工具</td><td>啟用並設定可用的工具，詳見<a href="liao-tian-agent.md#gong-ju">聊天 Agent - 工具</a></td></tr><tr><td>8</td><td>技能</td><td>讓 AI 能夠執行任務並呼叫工具，詳見<a href="../neng-li-zhi-nan/ji-neng.md">技能</a></td></tr><tr><td>9</td><td>協作</td><td>加入其他 Agent 協同處理，詳見<a href="liao-tian-agent.md#agent-xie-zuo">聊天 Agent - Agent 協作</a>。工作流程模板無法設定此項目，請在 Agent 的工作流程中設定</td></tr><tr><td>10</td><td>參考記憶</td><td>啟用後，LLM 回覆時會參考已儲存的記憶。記憶的儲存方式請參照<a href="ji-yi.md">記憶</a></td></tr><tr><td>11</td><td>Canvas</td><td>啟用後，此節點可使用 Canvas 呈現視覺化內容</td></tr><tr><td>12</td><td>GenBI</td><td>啟用後，使用者在對話中開啟「GenBI」時，此節點可產生 GenBI 儀表板。GenBI 與 Canvas 只能擇一啟用，開啟其中一個時，另一個會自動關閉。系統管理員開啟 GenBI 功能後才會顯示此項目，詳見<a href="../gong-zuo-zhi-nan/bi-yi-biao-ban.md">GenBI</a></td></tr><tr><td>13</td><td>綁定資料來源</td><td>綁定資料來源後，此節點才能查詢真實資料產生 GenBI 儀表板。開啟時若還沒綁定，會直接開啟選擇資料來源的視窗；之後可點擊右側齒輪更換</td></tr><tr><td>14</td><td>上下文視窗</td><td>啟用後，模型產生回答時會參考近期的歷史對話。「視窗大小」可設定 1～50，數值越大，可參考的對話越多，詳見<a href="liao-tian-agent.md#shang-xia-wen-shi-chuang">聊天 Agent - 上下文視窗</a></td></tr></tbody></table>
 
 ## **回覆**
 

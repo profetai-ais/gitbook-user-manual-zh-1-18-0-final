@@ -124,9 +124,9 @@ Agent 記憶來自使用者和這個 Agent 的對話，也可以[手動建立](j
 
 萃取會在背景執行，畫面會顯示「已開始萃取 N 段對話。完成後記憶列表會自動更新；也可以到「會話日誌」查看進度。」。完成後記憶清單會自動更新；有對話被略過或失敗時，提示會列出成功、略過、失敗各幾段，原因可以到會話日誌的「記憶萃取」欄查看。
 
-{% hint style="warning" %}
-**待補圖**：記憶頁「建立」下拉選單與「從對話萃取記憶」視窗，標註 1「建立」→「從對話」、2「指引（選填）」、3 對話清單、4「萃取」
-{% endhint %}
+![Agent 記憶：從對話建立](../.gitbook/assets/31-agent-memory-from-conversation-menu.png)
+
+![從對話萃取記憶](../.gitbook/assets/31-agent-memory-from-conversation-dialog.png)
 
 > 注意：
 >

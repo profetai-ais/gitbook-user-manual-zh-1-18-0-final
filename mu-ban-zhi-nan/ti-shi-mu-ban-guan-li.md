@@ -82,9 +82,9 @@ _字段_ 可視為提示詞中的變數，讓使用者依實際場景提供提�
 
 將滑鼠移到提示詞模板清單的任一列，點擊「使用中的 Agent」按鈕，可查看目前有哪些 Agent 綁定這個模板。視窗會列出每個 Agent 的發布狀態、名稱、建立者與使用的提示詞模板。
 
-{% hint style="warning" %}
-**待補圖**：提示詞模板清單列上的「使用中的 Agent」按鈕，以及打開後的視窗
-{% endhint %}
+![提示詞模板清單的使用中 Agent 按鈕](../.gitbook/assets/22-prompt-template-agent-in-use-button.png)
+
+![提示詞模板使用中的 Agent 視窗](../.gitbook/assets/22-prompt-template-agent-in-use-dialog.png)
 
 ### 停用或刪除前的提醒
 
