@@ -252,9 +252,7 @@ Agent 需要開啟「檔案處理」才能上傳檔案，請參照[聊天 Agent 
 * **PDF**：以全畫面預覽，操作方式與[知識庫參考的檔案預覽](ai-studio-gong-zuo-kong-jian-1.md#yu-lan-zhi-shi-ku-can-kao-de-dang-an)相同。
 * **其他格式**：目前不提供預覽，眼睛圖示會停用，滑過時顯示「此檔案目前不提供預覽」。
 
-{% hint style="warning" %}
-**待補圖**：對話檔案面板 → 參考檔案分頁，標註 1 狀態圖示、2 眼睛預覽圖示、3 右側操作
-{% endhint %}
+<figure><img src="../.gitbook/assets/conversation-file-panel.png" alt="對話檔案面板參考檔案分頁的狀態、預覽與操作"><figcaption><p>參考檔案的狀態、預覽與操作</p></figcaption></figure>
 
 ### 在同個對話中使用已上傳的檔案
 
