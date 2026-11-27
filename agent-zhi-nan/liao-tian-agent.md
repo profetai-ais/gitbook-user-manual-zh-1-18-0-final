@@ -52,7 +52,7 @@ description: 聊天 Agent 可讓使用者直接與大型語言模型互動，適
 | 輸出         | 每 100 萬個輸出 Token 的參考費用 |
 | 最大 Token 數 | 該模型支援的 Token 上限        |
 
-可使用的模型、功能標籤及費用資訊，會依系統管理員的設定而有所不同。各模型適合的使用情境可參考 [模型 - 各功能的模型建議](../xi-tong-she-ding-zhi-nan/mo-xing.md)。
+可使用的模型、功能標籤及費用資訊，會依系統管理員的設定而有所不同。各模型適合的使用情境可參考 [ModelHub - 各功能的模型建議](../xi-tong-she-ding-zhi-nan/mo-xing.md#ge-gong-neng-de-mo-xing-jian-yi)。
 
 #### 欄位顯示方式
 
@@ -101,7 +101,7 @@ description: 聊天 Agent 可讓使用者直接與大型語言模型互動，適
 
 實際可選的思考程度會依模型及系統設定而異。若系統管理員未替模型啟用某個等級，該選項不會出現在選單中。
 
-> 注意：上表只是常見的例子。選單中實際的選項、名稱，以及預先選取的等級，都由系統管理員在「模型」的「思考程度」設定，詳見 [模型](../xi-tong-she-ding-zhi-nan/mo-xing.md)。
+> 注意：上表只是常見的例子。選單中實際的選項、名稱，以及預先選取的等級，都由系統管理員在「ModelHub」中各模型的「思考程度」設定，詳見 [ModelHub - 思考程度](../xi-tong-she-ding-zhi-nan/mo-xing.md#si-kao-cheng-du)。
 
 #### 共用參數
 

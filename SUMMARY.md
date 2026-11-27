@@ -75,7 +75,7 @@
 
 ## 系統設定指南
 
-* [模型](xi-tong-she-ding-zhi-nan/mo-xing.md)
+* [ModelHub](xi-tong-she-ding-zhi-nan/mo-xing.md)
 * [配額](xi-tong-she-ding-zhi-nan/pei-e.md)
 * [API 金鑰](xi-tong-she-ding-zhi-nan/api-key.md)
 * [配置](xi-tong-she-ding-zhi-nan/pei-zhi.md)
