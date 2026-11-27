@@ -1,0 +1,490 @@
+# 技能
+
+## 簡介
+
+透過新增不同的 Skill，Agent 可以執行更多特定任務，例如取得外部資訊、串接工具、處理特定流程，或完成原本無法直接執行的操作。你可以依照需求為 Agent 配置合適的 Skill，讓它在回應與執行任務時更靈活，也更貼近實際使用情境。
+
+<figure><img src="../.gitbook/assets/skill_list_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+## 手動新增技能
+
+<figure><img src="../.gitbook/assets/skill_add_menu_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/skill_create_dialog_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+1. 到 Capability → Skill 技能分頁
+2. 點擊右上角 Add（新增），選擇「Skill」
+3. 選擇分類的群組（Category），亦可點擊右邊 + 號新增群組
+4. 左側為清單目錄（File Explorer），第一次新建技能時預設有一個不能刪除的 SKILL.md，但可再另外新增資料夾以及檔案，新增的方式可參考[新增資料夾或檔案](ji-neng.md#xin-zeng-zi-liao-jia-dang-an)
+5. 依照格式填入檔案內容
+6. 點擊 Create（建立）
+
+### 匯入檔案
+
+點擊左側清單上方的匯入檔案按鈕，並選擇要匯入的類型，分別有 Import files（匯入檔案）及 Import directory（匯入目錄）。
+
+<figure><img src="../.gitbook/assets/skill_import_files_menu_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+### 新增資料夾 / 檔案 <a href="#xin-zeng-zi-liao-jia-dang-an" id="xin-zeng-zi-liao-jia-dang-an"></a>
+
+點擊左側清單上方的按鈕，可選擇新增檔案或資料夾，根據選擇的類型輸入名稱。
+
+> 注意：新增檔案時需要另外新增副檔名，例如： readme.md。
+
+<figure><img src="../.gitbook/assets/skill_new_file_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+### 編輯 / 刪除資料夾或檔案
+
+將滑鼠懸停在準備編輯或刪除的資料上，右側會出現功能按鈕，使用者能根據需求做點擊使用
+
+<figure><img src="../.gitbook/assets/skill_file_edit_delete_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+### 未儲存的修改會自動暫存
+
+在技能編輯頁修改內容時，還沒儲存的修改會暫存在這台電腦的瀏覽器中。點擊 X 或「取消」會直接關閉，不會再跳出確認視窗。
+
+1. 下次開啟同一個技能時，會出現「有未儲存的變更」視窗，詢問「偵測到上次未儲存的變更，是否復原？」。
+2. 選擇復原，上次的修改會放回編輯器，確認內容後再儲存。
+3. 選擇不復原，會顯示已儲存的版本並清掉暫存，之後不再詢問。
+
+> 注意：
+>
+> * 暫存只存在目前使用的瀏覽器，換電腦或清除瀏覽器資料後就沒有了。
+> * 儲存成功後暫存會自動清除，再開啟時不會詢問。
+> * 若暫存之後有其他人儲存了新版本，開啟時會直接顯示最新版本，不會詢問復原，避免蓋掉對方的內容。
+
+## 匯入技能
+
+<figure><img src="../.gitbook/assets/skill_from_device_menu_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/skill_import_dialog_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+1. 到 Capability → Skill 技能分頁
+2. 點擊右上角 Add（新增），選擇「From Device」
+3. 將檔案拖曳到上傳區，或點擊 Choose File 選擇檔案（僅支援 **.zip, .md, .skill**）
+4. 選擇分類的群組，亦可點擊右上角「+ Category」新增群組
+5. 點擊 Import（匯入），完成建立
+
+## 從 SkillsMP 匯入技能
+
+### 啟用 SkillsMP 匯入選項
+
+<figure><img src="../.gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/key_management_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/key_management_skillsmp_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/skill_import_skillsmp_option_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+若要在 AIS 中顯示 SkillsMP 匯入選項，請先完成以下設定：
+
+1. 前往 SkillsMP 官方平台申請個人或企業帳號，建立一組 API 金鑰（API Key）
+   * 申請網址：[https://skillsmp.com/docs/api](https://skillsmp.com/docs/api)
+2. 回到 AIS，進入：System Setting → Key Management（系統設定 → 金鑰），詳見 [金鑰](../xi-tong-she-ding-zhi-nan/mi-yue-guan-li.md)
+3. 點選右上角 Create（新增）
+4. 在 Type（類型）欄位選擇：SkillsMP
+5. 將從 SkillsMP 取得的 API 金鑰貼入 API Key 欄位，點擊 Ok
+6. 完成新增後，技能頁的 Add 選單才會顯示「From SkillsMP」選項
+
+> 注意：SkillsMP 匯入功能需先完成 API 金鑰設定後才會顯示。若未在「金鑰」頁面中新增 SkillsMP 類型的 API 金鑰，系統將不會顯示 SkillsMP 匯入選項。
+
+#### 使用限制
+
+SkillsMP API 會依據是否使用 API 金鑰，套用不同的請求限制：
+
+1. 未使用 API 金鑰
+   * 每日最多可發送 50 次請求
+   * 每分鐘最多可發送 10 次請求
+   * 僅支援 關鍵字搜尋
+2. 已使用 API 金鑰
+   * 每日最多可發送 500 次請求
+   * 每分鐘最多可發送 30 次請求
+   * 支援 關鍵字搜尋
+3. 不支援萬用字元搜尋
+   * SkillsMP API 不支援使用萬用字元進行搜尋，例如：\*
+4. Quota 用量追蹤
+   * 每一次 API 回應都會包含相關的 response headers，可用於追蹤目前的 quota 使用狀況
+
+### 在 AIS 內使用 SkillsMP 匯入技能
+
+<figure><img src="../.gitbook/assets/skill_skillsmp_entry_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/skill_skillsmp_dialog_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+1. 到 Capability → Skill 技能分頁
+2. 點擊右上角 Add（新增），選擇「From SkillsMP」
+3. 在 Category 選擇群組
+4. 將滑鼠移到要匯入的技能上，點擊該列右側的「+」按鈕，也可以先用右上角的搜尋框輸入關鍵字找到技能
+
+點擊「+」後，技能會排進匯入佇列在背景匯入，不需要等待：
+
+* 可以連續點擊多個技能的「+」依序匯入，也可以直接關閉視窗。改選 Category 只會影響之後點擊的技能。
+* 排隊中的技能，該列會顯示虛線圓圈；匯入中則顯示轉圈。
+* 技能清單最上方會列出你排隊中、匯入中與匯入失敗的項目。排隊中與失敗的項目可以點擊「×」移除；匯入中的項目無法移除。
+* 匯入完成或失敗時，畫面會顯示「技能 名稱 匯入成功」或「技能 名稱 匯入失敗」。
+* 同時排隊的數量有上限，超過時會顯示「匯入佇列已滿，請等目前的匯入完成」。
+
+名稱和現有的技能重複時，會跳出改名視窗，並預先填好建議的名稱（例如「原名稱-1」）。修改「名稱」欄位後點擊「匯入」；名稱格式不符或仍然重複時，錯誤會顯示在欄位下方。
+
+匯入失敗的項目，會在技能清單該列的最右側顯示原因：
+
+| 顯示的原因           | 處理方式                            |
+| --------------- | ------------------------------- |
+| 名稱已被使用，請移除後重新匯入 | 移除這一列，再重新匯入並改用其他名稱              |
+| 匯入逾時，請稍後重新匯入    | 移除這一列，稍後再匯入一次                   |
+| 無法從來源下載技能       | SkillsMP 暫時無法下載，請稍後再試           |
+| 技能內容格式不符        | 這個技能的內容不符合 AI Studio 的技能格式，無法匯入 |
+| 沒有建立技能的權限       | 請洽管理員開啟技能的建立權限                  |
+| Category 已不存在   | 選用的群組已被刪除，請改選其他群組後重新匯入          |
+| 匯入中斷，請移除後重新匯入   | 移除這一列，再重新匯入                     |
+
+{% hint style="warning" %}
+**待補圖**：從 SkillsMP 匯入技能視窗，標註 1 排隊中的虛線圓圈、2 匯入中的轉圈；技能清單置頂的匯入項目，標註 3 失敗原因、4「×」移除
+{% endhint %}
+
+## 搜尋技能
+
+<figure><img src="../.gitbook/assets/image (78).png" alt=""><figcaption></figcaption></figure>
+
+技能清單的搜尋欄除了可以輸入技能名稱，也可以輸入群組（Category）名稱，搜尋結果會顯示技能所屬的群組，方便辨識同名的技能。
+
+### 依來源篩選
+
+技能清單的「來源」欄顯示每個技能是怎麼來的，也可以在篩選面板選擇「來源」，只列出某一種來源的技能。
+
+![技能來源欄](../.gitbook/assets/03a-skill-source-column.jpg)
+
+![技能來源篩選](../.gitbook/assets/03b-skill-source-filter.jpg)
+
+| 來源       | 說明                                     |
+| -------- | -------------------------------------- |
+| 手動上傳     | 手動新增，或從裝置匯入的技能                         |
+| Git      | 從 Git 儲存庫匯入的技能                         |
+| 系統       | 系統內建的技能                                |
+| SkillsMP | 從 SkillsMP 匯入的技能                       |
+| Agent 記憶 | 由 Agent 記憶轉換而成的技能                      |
+| Agent 產生 | 由 ProfetAI Skill Builder 等 Agent 產生的技能 |
+
+沒有來源資料的舊技能會顯示「-」。
+
+## 批次調整分類
+
+<figure><img src="../.gitbook/assets/image (83).png" alt=""><figcaption></figcaption></figure>
+
+在技能清單勾選多個技能後，可一次變更它們的分類群組，不需要逐一編輯。
+
+## 批次刪除技能
+
+<figure><img src="../.gitbook/assets/image (84).png" alt=""><figcaption></figcaption></figure>
+
+勾選多個技能後，可使用清單左上角的刪除按鈕一次刪除。若其中有技能正被 Agent 使用，系統會先列出受影響的 Agent，確認後才會刪除，詳見下方「停用、刪除或修改前的提醒」。
+
+## 查看使用中的 Agent
+
+<figure><img src="../.gitbook/assets/skill-agent-in-use-button.png" alt=""><figcaption></figcaption></figure>
+
+將滑鼠移到技能清單的任一列，點擊「使用中的 Agent」按鈕，可查看目前有哪些 Agent 使用這個技能。視窗會列出每個 Agent 的發布狀態、名稱、建立者與使用的技能。
+
+<figure><img src="../.gitbook/assets/skill-agent-in-use-dialog.png" alt=""><figcaption></figcaption></figure>
+
+> 注意：「使用中的 Agent」按鈕會依你對該技能的編輯或刪除權限顯示。
+
+### 停用、刪除或修改前的提醒
+
+<figure><img src="../.gitbook/assets/skill-affected-agents.png" alt=""><figcaption></figcaption></figure>
+
+技能正被 Agent 使用時，進行下列動作前，系統會先列出「受影響的 Agent」，並提醒這個動作可能影響這些 Agent 的回應或相關任務的執行，確認後才會繼續：
+
+| 動作            | 系統行為                |
+| ------------- | ------------------- |
+| 停用（單筆或批次）     | 列出受影響的 Agent，確認後才停用 |
+| 刪除（單筆或批次）     | 列出受影響的 Agent，確認後才刪除 |
+| 在技能編輯頁修改內容並儲存 | 列出受影響的 Agent，確認後才儲存 |
+| 啟用            | 不會檢查，直接啟用           |
+
+沒有 Agent 使用時，停用會直接完成，不會再跳出確認；刪除則顯示一般的刪除確認。若系統暫時查不到是否有 Agent 使用（例如連線逾時），停用前仍會提醒「可能有 Agent 使用」，確認後才停用。
+
+技能被刪除後，系統會自動把它從所有 Agent 的設定中移除，不需要先到各個 Agent 解除綁定。以下情況例外：
+
+* 工作流程節點中的引用不會自動移除，刪除後請到相關的工作流程檢查並更換。
+* 被系統 Canvas 設定使用的技能無法刪除。
+
+## **SKILL.md 命名規範**
+
+**名稱：**
+
+* 最多 64 個字元
+* 只能包含小寫英文字母、數字與連字號
+* 不可包含 XML 標籤
+* 僅允許使用半形字元
+
+**描述：**
+
+* 不可留空
+* 最多 1024 個字元
+* 不可包含 XML 標籤
+* 僅允許使用半形字元
+* 應說明這個 Skill 的功能，以及適合在什麼情況下使用
+
+## 檢視安全等級
+
+每一筆技能匯入後，系統都會自動掃描一遍，並給予不同的安全等級分類，顯示在清單的 Security 欄位。使用者可點擊圖標檢視詳細內容，包含防護等級、問題描述、建議修正方式與觸發的規則。
+
+<figure><img src="../.gitbook/assets/skill_security_icons_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/skill_security_detail_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+### 疑似誤報
+
+系統管理員在「系統設定 → 配置 → 能力」選了「技能掃描判斷模型」時，掃描後會再逐條判斷每個問題是不是誤報。系統認為可能是誤報的問題，會在掃描結果中標示「疑似誤報」，將滑鼠移到標籤上可查看信心值。
+
+* 標示疑似誤報的問題仍會列在掃描結果中，不會被刪除。
+* 中風險以下的疑似誤報，不會讓技能被停用；高風險以上的問題即使標示疑似誤報，技能仍會被停用。
+
+### 安全等級判定
+
+目前安全等級的判定是依據 **OWASP Top 10 for LLM** 相關規範進行檢查與評估。
+
+參考資料：[https://genai.owasp.org/llm-top-10/](https://genai.owasp.org/llm-top-10/)
+
+### 技能掃描規則
+
+技能掃描規則用於設定技能掃描時使用的模型與檢查規則。此功能可協助系統在技能建立或匯入時，檢查技能內容是否符合平台規範，降低不安全設定、異常行為或不符合預期內容被使用的風險。
+
+此功能預設為啟用狀態。若無特殊需求，建議保留系統預設設定。
+
+> 若有設定的需求，**AI Studio 管理員**可依照以下路徑進入設定頁面：
+>
+> 系統設定 → 配置 → 技能掃描設定
+
+### 技能啟用防護
+
+<figure><img src="../.gitbook/assets/image (85).png" alt=""><figcaption></figcaption></figure>
+
+若管理員在「系統設定 → 配置」啟用了技能啟用防護，被評為高風險的技能將無法啟用，其他安全等級的技能則可正常啟用。
+
+### 無法使用的技能提示
+
+<figure><img src="../.gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
+
+只有實際被停用的技能，才會出現在技能風險提示視窗中，並顯示「此技能因被評為 {風險等級} 風險而無法使用」。
+
+* 多個技能被停用時，會全部列在提示視窗中，各自顯示自己的風險等級。
+* 被評為高風險、但仍為啟用狀態的技能，可以正常使用，不會出現在提示視窗中，也不會顯示風險提醒。
+* 沒有任何技能被停用時，不會跳出提示視窗。
+
+## AI 協助生成技能
+
+技能可以用兩種方式請 AI 幫忙：
+
+<table><thead><tr><th width="172"></th><th>用對話建立／修改技能</th><th>在技能編輯頁用 AI 改寫</th></tr></thead><tbody><tr><td>適合</td><td>從零建立一個技能，或大幅調整既有技能</td><td>微調既有技能的某個檔案或某段文字</td></tr><tr><td>在哪裡操作</td><td>工作空間對話＋右側草稿面板</td><td>技能編輯頁</td></tr><tr><td>AI 改動範圍</td><td>整個技能</td><td>目前開啟的那個檔案，或選取的那段文字</td></tr></tbody></table>
+
+{% hint style="info" %}
+只有管理員與領域使用者可以使用 ProfetAI Skill Builder。
+{% endhint %}
+
+### 從 Agent 對話建立或改善技能
+
+<figure><img src="../.gitbook/assets/image (97).png" alt=""><figcaption></figcaption></figure>
+
+當你與 Agent 的討論產生了值得重複使用的流程、做法或專業知識時，可以直接在原對話中呼叫 **@ProfetAI Skill Builder**。Skill Builder 會在同一段對話中接手，把剛才的討論整理成新的技能，或改善既有的技能，不需要另開對話。
+
+#### 操作方式
+
+1. 在 Agent 對話的輸入框輸入「@」，選擇 **ProfetAI Skill Builder**，描述想做成什麼樣的技能後送出。
+2. 對話中會顯示「已整理好剛才和「Agent 名稱」的討論（最近 N 輪），可以交給 Skill Builder 做成技能。」，接著由 Skill Builder 在同一段對話中回覆。輸入框上方會顯示「ProfetAI Skill Builder 接手中」與「結束」按鈕。
+3. Skill Builder 建立技能後，對話中會出現草稿卡。點擊草稿卡可在右側檢視與修改，操作方式與下方「用對話建立技能」相同。
+4. 技能儲存後，對話會自動交還給原本的 Agent，並顯示「技能「名稱」vN 已存好，回到原 Agent。」。
+
+* 要提前結束，點擊「結束」；閒置超過 24 小時也會自動交還給原 Agent。
+* 接手期間的訊息都會交給 Skill Builder。要和原本的 Agent 對話，請先點擊「結束」。
+* 交還後若要再修改，在同一段對話再 @ 一次 Skill Builder，會接著修改同一份草稿。
+* 多人對話不能使用 @ProfetAI Skill Builder。
+
+{% hint style="info" %}
+此功能適合將已經討論成熟、日後可能重複使用的知識或流程整理成技能。儲存前請先確認草稿內容。
+{% endhint %}
+
+{% hint style="warning" %}
+**待補圖**：原對話中 @ProfetAI Skill Builder 接手，標註 1 交接訊息、2「ProfetAI Skill Builder 接手中」與「結束」、3 草稿卡、4 交還卡
+{% endhint %}
+
+### 用對話建立技能
+
+#### 進入
+
+<figure><img src="../.gitbook/assets/skill-add-with-agent.png" alt=""><figcaption></figcaption></figure>
+
+1. 進入技能頁，點擊右上角「新增」。
+2. 選擇「透過 Agent」，系統會把 ProfetAI Skill Builder 加入工作空間，並帶你進入對話。
+
+> 看不到「透過 Agent」代表這個環境還沒開放，請洽管理員。
+
+<figure><img src="../.gitbook/assets/skill-builder-welcome.png" alt=""><figcaption></figcaption></figure>
+
+ProfetAI Skill Builder 歡迎頁面的快速提問，會依你目前的介面語言顯示。
+
+#### 用對話描述需求
+
+<figure><img src="../.gitbook/assets/skill-builder-draft-card.png" alt=""><figcaption></figcaption></figure>
+
+1. 在輸入框用文字告訴 Agent 想要什麼技能，或想怎麼修改。Agent 可能會先整理技能的設計內容請你確認，確認後才開始建立。
+2. 建立完成後，對話中會出現一張草稿卡，上面有技能名稱和版本號（例如「草稿 - 版本 1」）。之後每次修改都會產生新的草稿版本，同一份草稿只會顯示最新的那張卡。
+
+#### 檢視與微調草稿
+
+點擊草稿卡會打開右側的草稿面板，面板不會自動打開。
+
+<figure><img src="../.gitbook/assets/skill-builder-draft-panel.png" alt=""><figcaption></figcaption></figure>
+
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">區域</th><th>功能</th></tr></thead><tbody><tr><td>1</td><td>版本選單</td><td>切換到其他草稿版本</td></tr><tr><td>2</td><td>檔案樹</td><td>新增、改名、刪除檔案</td></tr><tr><td>3</td><td>編輯器</td><td>直接修改檔案內容</td></tr><tr><td>4</td><td>右上按鈕</td><td>前往技能（儲存過之後才會出現）、下載 ZIP、關閉</td></tr><tr><td>5</td><td>分隔線</td><td>左右拖曳，調整對話區與草稿面板的寬度</td></tr></tbody></table>
+
+{% hint style="info" %}
+Agent 回覆期間，面板會顯示「ProfetAI Skill Builder 正在編輯 Skill…」並暫時鎖住，不能編輯。\
+不會自動存檔。手動改過的內容要點擊「儲存」才會保存。
+{% endhint %}
+
+#### 儲存為正式技能
+
+在版本選單選好要用的版本，點擊面板右下角的「儲存」。
+
+第一次儲存時會出現「設定這個技能的權限」視窗。儲存後你就是這個技能的管理員，也可以在這裡一併分享給其他人；不分享也可以直接儲存，之後再到技能的成員管理調整。
+
+<figure><img src="../.gitbook/assets/skill-builder-permissions.png" alt=""><figcaption></figcaption></figure>
+
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>搜尋對象</td><td>搜尋要分享的組織、公司、部門、角色或使用者</td></tr><tr><td>2</td><td>角色權限</td><td>選擇要給對方的技能角色</td></tr><tr><td>3</td><td>新增</td><td>把選好的對象加入分享清單</td></tr><tr><td>4</td><td>儲存</td><td>儲存為正式技能</td></tr></tbody></table>
+
+儲存完成後：
+
+<figure><img src="../.gitbook/assets/skill-builder-saved.png" alt=""><figcaption></figcaption></figure>
+
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>儲存提示</td><td>畫面上方會顯示「已保存至技能 {名稱}。」</td></tr><tr><td>2</td><td>前往技能</td><td>儲存後才會出現，點擊會另開分頁，帶你到該技能的頁面</td></tr></tbody></table>
+
+* 儲存後面板不會關閉，可以繼續對話、繼續修改、再儲存一次。同一份草稿不管儲存幾次，都會存到同一個技能。
+* 再次儲存時會出現「這個草稿已經儲存過」的提示，點擊「確認」後，會用目前選取的版本取代技能的內容。
+
+#### 有未存修改時
+
+以下動作會先請你確認，避免修改遺失：
+
+* 關閉面板（點擊 X 或「取消」）
+* 切換到別的對話
+* 點另一張草稿卡
+* 送出新訊息：可以選「儲存後送出」或「直接發送」
+
+{% hint style="warning" %}
+直接關閉瀏覽器分頁不會提醒，未存的修改會遺失。
+{% endhint %}
+
+### 在技能編輯頁用 AI 改寫
+
+#### 方式 A：改寫目前開啟的檔案
+
+<figure><img src="../.gitbook/assets/image (767).png" alt=""><figcaption></figcaption></figure>
+
+1. 在左側檔案樹點選一個文字檔，例如 SKILL.md 或 references/xxx.md。
+2. 在編輯器底部的輸入框（顯示「Please help me rewrite it…」）寫下要怎麼改（例：「改得更精簡」「補上使用範例」），然後送出。
+3. 等待期間編輯器會顯示「改寫中…」，這時不能編輯。完成後，AI 的修改會直接寫回編輯器。
+
+重點：
+
+1. AI 只會改你目前開啟的那一個檔案，不會動到其他檔案。
+2. 如果沒有選檔案，或選到的是資料夾、圖片等非文字檔，輸入框會停用，並顯示「請先點選一個檔案」。
+3. AI 認為不需要修改時，會顯示「AI 未提出任何變更」。
+
+#### 方式 B：改寫選取的文字
+
+<figure><img src="../.gitbook/assets/image (768).png" alt=""><figcaption></figcaption></figure>
+
+1. 在編輯器中反白一段文字，旁邊會跳出輸入框。
+2. 輸入改寫要求並送出，AI 只會替換你反白的那一段。
+
+#### 共通注意事項
+
+* 改寫結果還沒存檔，要按頁面上的 儲存 才會保存。
+* 對結果不滿意，可以用編輯器底部的 復原／重做 按鈕切換。
+* 等待 AI 回覆期間如果內容被改過（包括其他檔案），系統會捨棄這次結果，並提示「內容已變更，請重新選取要改寫的文字。」，避免覆蓋你新改的內容。這時請重新送出一次。
+
+## 版本紀錄
+
+AI Studio 會保留技能的版本紀錄，方便使用者查看過去的技能內容，並在需要時將技能還原至指定版本。使用者可在技能清單中點選技能名稱進入詳細頁面，頁面左上角會顯示目前的版本號（例如 Version 3）。
+
+### 查看版本紀錄
+
+<figure><img src="../.gitbook/assets/skill_detail_version_button_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+點選右上角的 Version 按鈕可開啟版本紀錄視窗。右側會顯示各版本的版本號、建立時間與建立者資訊；點選任一版本後，左側與中央區域會顯示該版本的檔案清單與 Skill 內容預覽。
+
+### 還原版本
+
+<figure><img src="../.gitbook/assets/skill_version_history_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+若需要將技能還原至過去版本，可在視窗中選擇要還原的版本，確認內容後點選 **Restore（還原）**。還原後，系統會將目前技能內容更新為所選版本的內容。建議在還原前先確認版本內容是否正確，以避免覆蓋目前的編輯結果。
+
+> 注意：還原版本會影響目前技能的內容，執行前請先確認選取的版本與內容是否符合需求。若多人共同維護同一個技能，建議在還原前先與相關維護者確認。
+
+### 版本保留機制
+
+每個技能最多可保留 **20** 筆版本紀錄。
+
+當建立第 **21** 個版本時，系統會自動刪除**最舊**的版本，並保留最新的 20 筆版本紀錄。
+
+**範例：**
+
+若目前已有 **Version 1** 至 **Version 20** 共 20 筆版本紀錄，當您建立 **Version 21** 時，系統會自動刪除 **Version 1**，最終保留 **Version 2** 至 **Version 21**。
+
+## 使用技能
+
+使用位置分別有兩處：
+
+* **Agent → 設定區的 Skill**：點擊 Skill 右側的齒輪，在彈出的 Skill 視窗勾選要使用的技能。此視窗的變更會自動儲存。
+
+<figure><img src="../.gitbook/assets/agent_skill_setting_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/agent_skill_config_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+* **工作流程 Agent → Workflow → LLM Node → Skill**：點選 LLM 節點，在右側設定面板開啟 Skill，並點擊齒輪後用「+ Add」加入技能。
+
+<figure><img src="../.gitbook/assets/workflow_llm_skill_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/workflow_skill_config_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+在 Skill 視窗中，可輸入技能名稱或群組名稱搜尋，結果會顯示技能所屬的群組。
+
+## 權限
+
+清單權限說明請參照 模組權限角色介紹- 技能清單權限。
+
+權限設定說明請參照 權限操作功能介紹- Root 權限。
+
+### 技能權限
+
+角色權限說明請參照 模組權限角色介紹- 技能權限。
+
+權限設定說明請參照 權限操作功能介紹- Object 角色權限。
+
+## 常見問題
+
+<details>
+
+<summary>為什麼無法在 Agent 的技能清單內找到對應的技能?</summary>
+
+技能是否顯示，需同時符合以下兩項條件：
+
+1. **具備使用權限**\
+   使用者或所屬組織已加入該技能的使用權限範圍。
+2. **技能已啟用**\
+   技能必須處於啟用狀態；若尚未啟用，將不會顯示在技能清單內。
+
+若技能未顯示，請依序確認「使用權限」及「啟用狀態」。這裡判斷的是技能本身的設定，與所在工作空間無直接關係。
+
+</details>
+
+<details>
+
+<summary>從 SkillsMP 匯入時出現「名稱已被使用」</summary>
+
+AI Studio 裡已經有同名的技能。請在改名視窗的「名稱」欄位輸入新的名稱（需符合 [SKILL.md 命名規範](ji-neng.md#skill.md-ming-ming-gui-fan)），再點擊「匯入」。若技能清單中的匯入項目顯示「名稱已被使用，請移除後重新匯入」，請先點擊「×」移除，再重新匯入並改用其他名稱。
+
+</details>

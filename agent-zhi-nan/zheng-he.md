@@ -1,0 +1,459 @@
+# 整合
+
+## **Web App**
+
+Agent 可以嵌入到網頁中以提供問答服務，如下所示：
+
+<figure><img src="../.gitbook/assets/image (191).png" alt=""><figcaption></figcaption></figure>
+
+若要將 Agent 嵌入網站，請使用此功能產生前端嵌入程式碼。
+
+### 建立 Web App
+
+<figure><img src="../.gitbook/assets/web-app-create-1.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/create-web-app.png" alt=""><figcaption></figcaption></figure>
+
+1. 在 Agent 功能選單中點擊「整合」。
+2. 選擇「Web App」分頁。
+3. 點擊右上角的「創建」。
+4. 完成下列設定：
+
+| 設定             | 說明                                                                                                 |
+| -------------- | -------------------------------------------------------------------------------------------------- |
+| **名稱**         | 輸入 Web App 名稱，方便在清單中辨識用途。可點擊欄位右側的按鈕設定多語言名稱，請參閱 [多國語言設定](guan-li-agent.md#duo-guo-yu-yan-she-ding)。 |
+| **描述**         | 輸入 Web App 的用途說明。可點擊欄位右側的按鈕設定多語言描述，請參閱 [多國語言設定](guan-li-agent.md#duo-guo-yu-yan-she-ding)。         |
+| **Token 用量歸屬** | 固定為「創建者」，無法變更。透過此 Web App 產生的 Token 用量都計入建立者。                                                      |
+| **權限歸屬**       | 固定為「創建者」，無法變更。Web App 執行時套用建立者的使用者權限。                                                              |
+| **允許分享**       | 開啟後，Agent 可依使用者要求為對話及其中的檔案建立分享連結；連結建立時只有擁有者能開啟。                                                    |
+
+5. 點擊「儲存」完成建立。
+
+> Web App 目前不支援「指定使用者」，Token 用量與權限都會歸屬於建立該 Web App 的開發者，詳細說明請參閱 [Token 計量歸屬](zheng-he.md#token-ji-liang-gui-shu)。
+
+### 管理 Web App
+
+<figure><img src="../.gitbook/assets/image (653).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/image (654).png" alt=""><figcaption></figcaption></figure>
+
+建立完成的 Web App 會顯示於清單中，可查看其啟用狀態、名稱、建立者、最後修改時間、到期日與描述。
+
+* 綠色狀態表示 Web App 已啟用。
+* 將滑鼠移到 Web App 列上，可使用「呼叫紀錄」、「編輯」、「設定到期日」與「刪除」功能。
+* 點擊 Web App 名稱可開啟詳細資訊頁面：
+  * **Embed：** 查看並複製嵌入程式碼。
+  * **Settings：** 設定語言、每分鐘請求上限（RPM）、每分鐘 Token 上限（TPM）與到期日。
+
+> 每個 Agent 可以建立多個 Web App，各自擁有獨立的 API 金鑰與嵌入程式碼，方便分別管理不同網站的到期日與使用限制。
+
+## Agent API
+
+Agent API 是用於驗證身分的存取金鑰，讓系統在呼叫 Agent API 時，能辨識請求來源並套用對應的權限與使用配額。請妥善保管您的 Agent API，避免外流；若您懷疑金鑰已被洩漏，建議立即更換並更新所有已使用該金鑰的整合設定。
+
+### 建立 Agent API
+
+<figure><img src="../.gitbook/assets/agent-api-create-1.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/create-agent-api.png" alt=""><figcaption></figcaption></figure>
+
+1. 在 Agent 功能選單中點擊「整合」。
+2. 選擇「Agent API」分頁。
+3. 點擊右上角的「創建」。
+4. 完成下列設定：
+
+| 設定             | 說明                                                                                                                         |
+| -------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **Agent ID**   | 系統自動帶入目前 Agent 的 ID，無法修改。                                                                                                  |
+| **名稱**         | 輸入 Agent API 名稱，方便在清單中辨識用途。                                                                                                |
+| **Token 用量歸屬** | 指定透過此 Agent API 呼叫所產生的 Token 用量歸屬。                                                                                         |
+| **權限歸屬**       | 指定透過此 Agent API 呼叫 Agent 時套用的使用者權限。                                                                                        |
+| **Rate Limit** | 開啟後，可在「每分鐘請求上限（RPM）」設定每分鐘允許的請求數。                                                                                           |
+| **到期日**        | 如有需要，可設定 Agent API 的到期日。到期日當天整天都可以使用，當天 23:59:59 之後才失效；也可以選今天。                                                             |
+| **視覺化回覆**      | 預設關閉，可依需要開啟。開啟後，經此 Agent API 取得的回覆可能包含 HTML 標籤，呼叫端需要能渲染 HTML。詳見 [聊天 Agent - 視覺化回覆](liao-tian-agent.md#shi-jue-hua-hui-fu)。 |
+| **允許分享**       | 開啟後，Agent 可依使用者要求為對話及其中的檔案建立分享連結；連結建立時只有擁有者能開啟。                                                                            |
+
+Token 用量歸屬與權限歸屬均提供以下選項：
+
+* **創建者：** 使用 Agent API 建立者作為歸屬對象。
+* **指定使用者：** 呼叫時在請求中帶入使用者 ID，以該使用者作為歸屬對象，詳見[代指定使用者呼叫](zheng-he.md#dai-zhi-ding-shi-yong-zhe-hu-jiao)。
+
+Token 用量歸屬與權限歸屬可以分別設定。例如權限歸屬維持「創建者」、Token 用量歸屬選「指定使用者」，就能用建立者的權限執行，把 Token 用量計入實際使用的人。被指定的使用者需要有這個 Agent 的使用權限。
+
+5. 點擊「儲存」完成建立。
+
+### 儲存 Agent ID 與 API 金鑰
+
+<figure><img src="../.gitbook/assets/image (655).png" alt=""><figcaption></figcaption></figure>
+
+Agent API 建立完成後，系統會立即顯示：
+
+* **Agent ID**
+* **API 金鑰（API Key）**
+
+請在此畫面中複製相關資訊，或點擊「Download JSON」下載並妥善保存。
+
+> 完整的 API 金鑰只會在建立完成時顯示一次。關閉畫面後，將無法再次查看完整金鑰。確認已完成複製或下載後，再點擊「確認」。
+
+API 金鑰可用來呼叫對應的 Agent，應視為敏感資訊妥善保管，不要放在公開的程式碼、文件或前端頁面中。
+
+### 管理 Agent API
+
+建立完成的 Agent API 會顯示於清單中，可查看其啟用狀態、名稱與 API 金鑰（僅顯示部分字元）。
+
+* 綠色狀態表示 Agent API 已啟用。
+
+### 複製 Endpoint
+
+Endpoint 是 Agent API 的服務入口位置（URL）。系統會將 API 請求送往此位置以執行對應的功能。請依使用情境選擇正確的 Endpoint（例如測試環境或正式環境），避免將請求送往錯誤環境或導致連線失敗。
+
+Endpoint 的複製按鈕位於搜尋框旁邊，點擊複製按鈕即可複製 URL。請留意複製 URL 時所在的環境。
+
+<figure><img src="../.gitbook/assets/image (199).png" alt=""><figcaption></figcaption></figure>
+
+### 代指定使用者呼叫 <a href="#dai-zhi-ding-shi-yong-zhe-hu-jiao" id="dai-zhi-ding-shi-yong-zhe-hu-jiao"></a>
+
+Token 用量歸屬或權限歸屬選擇「指定使用者」時，呼叫 Agent API 需要在請求的 `metadata` 帶入使用者。可以填**該使用者在 AI Studio 畫面右上角顯示的使用者帳號**，也可以填使用者 ID（UUID）：
+
+| 欄位                            | 何時必填               | 說明                                                                    |
+| ----------------------------- | ------------------ | --------------------------------------------------------------------- |
+| `metadata.permission_user_id` | 權限歸屬為「指定使用者」       | 本次呼叫套用這位使用者的權限。這位使用者必須有這個 Agent 的使用權限                                 |
+| `metadata.usage_user_id`      | Token 用量歸屬為「指定使用者」 | 本次呼叫的 Token 用量與額度計入這位使用者。可填權限歸屬的使用者、Agent API 建立者，或其他有這個 Agent 使用權限的人 |
+
+請求內容範例（只列出 `metadata`，請與其他請求內容一起送出）：
+
+```json
+{
+  "metadata": {
+    "permission_user_id": "<使用者帳號>",
+    "usage_user_id": "<使用者帳號>"
+  }
+}
+```
+
+呼叫失敗時會回傳下列錯誤：
+
+| HTTP 狀態碼 | 錯誤代碼                                                   | 原因                                                          |
+| -------- | ------------------------------------------------------ | ----------------------------------------------------------- |
+| 400      | `permission_user_id_required`／`usage_user_id_required` | 對應的歸屬選擇「指定使用者」，但請求沒有帶入使用者 ID                                |
+| 403      | `assistant_permission_denied`                          | 權限歸屬的使用者沒有這個 Agent 的使用權限                                    |
+| 403      | `usage_user_not_allowed`                               | Token 用量歸屬的使用者不是權限歸屬的使用者、不是 Agent API 建立者，也沒有這個 Agent 的使用權限 |
+| 503      | `user_lookup_failed`                                   | 系統暫時查不到填入的帳號，請稍後再試                                          |
+
+> 注意：
+>
+> * 額度檢查看的是 Token 用量歸屬的使用者，這位使用者的額度用完時，呼叫會被擋下。
+> * 系統保留的身分（例如 `SYSTEM`）不能填在這兩個欄位。
+> * 升級前建立的 Agent API 仍相容舊的 `metadata.user_id` 欄位；新建立的 Agent API 請改用上述兩個欄位。
+
+### 注意事項
+
+* API 金鑰只會完整顯示一次，建立後請立即複製或下載。
+* 不要在公開環境中揭露 API 金鑰。
+* 分享 Request、錯誤紀錄或畫面截圖前，請先遮蔽 API 金鑰。
+* Rate Limit 關閉時，仍可能受到系統層級的請求限制。
+
+## Webhook
+
+Webhook 可讓外部系統主動將事件或資料傳送給 Agent，例如訂單狀態、系統通知或其他服務事件，再由 Agent 進行處理與回應。
+
+Webhook 會自動與建立時所在的 Agent 綁定，因此外部系統不需要另外指定 Agent，只需將事件送往系統產生的 Webhook 端點即可。
+
+### 建立 Webhook
+
+<figure><img src="../.gitbook/assets/image (647).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/image (648).png" alt=""><figcaption></figcaption></figure>
+
+1. 選擇「整合 > Webhook」。
+2. 點擊右上角的「創建」。
+3. 完成下列設定：
+
+| 設定             | 說明                              |
+| -------------- | ------------------------------- |
+| **名稱**         | 輸入 Webhook 名稱，方便在清單中辨識用途。       |
+| **Token 用量歸屬** | 指定本次 Webhook 執行所產生的 Token 用量歸屬。 |
+| **權限歸屬**       | 指定 Webhook 執行時套用的使用者權限。         |
+
+Token 用量歸屬與權限歸屬均提供以下選項：
+
+* **創建者：** 使用 Webhook 建立者作為歸屬對象。
+* **指定使用者：** 傳送事件時在請求的 `metadata` 帶入使用者 ID，以該使用者作為歸屬對象，詳見下方[請求內容欄位](zheng-he.md#qing-qiu-nei-rong-lan-wei)。
+
+Token 用量歸屬與權限歸屬可以分別設定，規則與 Agent API 相同，詳見[代指定使用者呼叫](zheng-he.md#dai-zhi-ding-shi-yong-zhe-hu-jiao)。
+
+4. 點擊「創建」完成建立。
+
+> 建立時不需要自行輸入金鑰。Webhook 金鑰由系統產生，會在建立完成後顯示。
+
+### 儲存 Webhook 端點與金鑰 <a href="#chu-cun-webhook-url-yu-keyendpoint" id="chu-cun-webhook-url-yu-keyendpoint"></a>
+
+<figure><img src="../.gitbook/assets/image (64).png" alt=""><figcaption></figcaption></figure>
+
+Webhook 建立完成後，系統會立即顯示：
+
+* **Webhook 端點**
+* **Webhook 金鑰**
+
+請在此畫面中複製相關資訊，或點擊「Download JSON」下載並妥善保存。
+
+> 完整的 Webhook 金鑰只會在建立完成時顯示一次。關閉畫面後，將無法再次查看完整金鑰。確認已完成複製或下載後，再點擊「確認」。
+
+Webhook 金鑰可用來呼叫對應的 Agent，應視為敏感資訊妥善保管，不要放在公開的程式碼、文件或前端頁面中。
+
+### 管理 Webhook
+
+建立完成的 Webhook 會顯示於清單中，可查看其啟用狀態、名稱、建立者與最後修改時間。
+
+* 綠色狀態表示 Webhook 已啟用。
+* 將滑鼠移到 Webhook 列上，可開啟「呼叫紀錄」查看外部系統的呼叫情形。
+* 點擊 Webhook 名稱，可開啟詳細資訊並查看「請求」與「回應」規格。
+
+### 傳送事件至 Agent
+
+開啟 Webhook 詳細資訊並選擇「請求」，即可查看外部系統傳送事件時所需的資訊。
+
+### 請求設定
+
+* **方法：** `POST`
+* **Endpoint：** Webhook 詳細資訊中顯示的完整 Webhook 端點
+* **標頭：** `Bearer <Webhook Key>`
+* **Content-Type：** `application/json`
+
+請求標頭範例：
+
+```http
+Authorization: Bearer <Webhook Key>
+Content-Type: application/json
+```
+
+請求內容範例（詳細資訊頁的範例中，每個欄位都附有註解說明）：
+
+```json
+{
+  // Unique identifier for the external event. Use a different UUID for each webhook event.
+  "event_id": "evt_550e8400-e29b-41d4-a716-446655440000",
+
+  // ID of the Agent session that should receive this event.
+  "session_id": "session_12345678-abcd-4321-abcd-1234567890ab",
+
+  // Event type. "incoming" indicates an event sent from an external system to the Agent.
+  "type": "incoming",
+
+  // Event content passed to the Agent, such as an order update, notification, or alert.
+  "content": "訂單 O-123 已完成付款",
+
+  // Additional information related to the event.
+  "metadata": {
+    // Required when Access Owner is By assigned user.
+    "permission_user_id": "<使用者帳號>",
+    // Required when Token Usage Owner is By assigned user.
+    "usage_user_id": "<使用者帳號>"
+  }
+}
+```
+
+> 註解僅供說明，實際送出的請求內容須為標準 JSON，請先移除註解。
+
+### 請求內容欄位
+
+| 欄位                            | 說明                                                                                         |
+| ----------------------------- | ------------------------------------------------------------------------------------------ |
+| `event_id`                    | 外部事件的唯一識別碼，每個事件請使用不同的值，也可用於後續查詢事件處理結果。                                                     |
+| `session_id`                  | 接收此事件的 Agent Session 識別碼。                                                                  |
+| `type`                        | 訊息類型。傳入 Agent 的事件使用 `incoming`。                                                            |
+| `content`                     | 傳送給 Agent 的主要事件內容，例如訂單更新、通知或警示。                                                            |
+| `metadata`                    | 與事件相關的附加資訊。                                                                                |
+| `metadata.permission_user_id` | 權限歸屬為「指定使用者」時必填。本次執行套用這位使用者的權限，這位使用者必須有這個 Agent 的使用權限。                                     |
+| `metadata.usage_user_id`      | Token 用量歸屬為「指定使用者」時必填。本次執行的 Token 用量與額度計入這位使用者。可填權限歸屬的使用者、Webhook 建立者，或其他有這個 Agent 使用權限的人。 |
+
+### 查看 Webhook 處理結果
+
+Webhook 的處理分為「接受事件」與「查詢結果」兩個階段。
+
+#### 1. 接受事件
+
+外部系統送出 `POST` 請求後，若系統成功接受事件，會回傳 `202 Accepted`：
+
+```json
+{
+  "event_id": "external-event-uuid",
+  "invocation_id": "whi_01HYX...",
+  "session_id": "session-uuid",
+  "status": "accepted"
+}
+```
+
+`accepted` 表示系統已成功接收並受理事件，不代表 Agent 已完成處理。
+
+#### 2. 查詢處理狀態
+
+外部系統可使用下列 Endpoint 查詢事件的處理進度：
+
+```http
+GET /v1/agent-webhooks/{webhookId}/events/{eventId}
+```
+
+處理中的回應範例：
+
+```json
+{
+  "event_id": "external-event-uuid",
+  "invocation_id": "whi_01HYX...",
+  "status": "processing"
+}
+```
+
+`processing` 表示 Agent 正在處理事件。
+
+處理完成的回應範例：
+
+```json
+{
+  "event_id": "external-event-uuid",
+  "invocation_id": "whi_01HYX...",
+  "status": "completed",
+  "message": {
+    "id": "msg_01HYX...",
+    "session_id": "session-uuid",
+    "type": "outgoing",
+    "content": "Agent 回覆內容",
+    "created_at": 1757400000
+  }
+}
+```
+
+`completed` 表示 Agent 已完成處理，結果會顯示在 `message` 中。
+
+### 回應欄位
+
+<table data-search="false"><thead><tr><th>欄位</th><th>說明</th></tr></thead><tbody><tr><td><code>event_id</code></td><td>對應原始 Request 的事件識別碼。</td></tr><tr><td><code>invocation_id</code></td><td>系統為本次 Agent 執行產生的識別碼。</td></tr><tr><td><code>session_id</code></td><td>本次事件所屬的 Session 識別碼。</td></tr><tr><td><code>status</code></td><td>目前處理狀態，例如 <code>accepted</code>、<code>processing</code> 或 <code>completed</code>。</td></tr><tr><td><code>message</code></td><td>Agent 完成處理後產生的回覆資訊。</td></tr><tr><td><code>message.id</code></td><td>Agent 回覆訊息的識別碼。</td></tr><tr><td><code>message.type</code></td><td>回覆訊息類型；Agent 送出的訊息為 <code>outgoing</code>。</td></tr><tr><td><code>message.content</code></td><td>Agent 產生的回覆內容。</td></tr><tr><td><code>message.created_at</code></td><td>回覆訊息的建立時間。</td></tr></tbody></table>
+
+### 注意事項
+
+* Webhook 金鑰只會完整顯示一次，建立後請立即複製或下載。
+* 不要在公開環境中揭露 Webhook 端點與 Webhook 金鑰。
+* 分享 Request、錯誤紀錄或畫面截圖前，請先遮蔽金鑰與驗證資訊。
+* Rate Limit 關閉時，仍可能受到系統層級的請求限制。
+* 收到 `accepted` 後，應透過查詢 Endpoint 確認後續處理狀態，不要將其視為 Agent 已完成回覆。
+
+## A2A
+
+把 Agent 公開給外部系統，讓對方透過 A2A（Agent-to-Agent）協定發問。建立公開入口後，把「端點」與金鑰交給對方，對方的系統就能直接呼叫這個 Agent。若要讓自己的 Agent 反過來呼叫外部 Agent，請參照 [A2A](../neng-li-zhi-nan/a2a.md)。
+
+> 注意：公開前，系統管理員需先在「系統設定 → 配置」填寫「A2A 對外網址」，詳見[配置 - A2A 對外網址與允許連線的主機](../xi-tong-she-ding-zhi-nan/pei-zhi.md#a2a-dui-wai-wang-zhi-yu-yun-xu-lian-xian-de-zhu-ji)。
+
+### 開啟 A2A 分頁
+
+<figure><img src="../.gitbook/assets/B01-integration-a2a.png" alt=""><figcaption></figcaption></figure>
+
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>整合</td><td>Agent 設定頁左側的最後一個圖示</td></tr><tr><td>2</td><td>A2A 分頁</td><td>與 Web App、Agent API、Webhook 並列</td></tr><tr><td>3</td><td>建立</td><td>替這個 Agent 建立一個對外公開的 A2A 入口。同一個 Agent 可以建立多個入口，例如給不同的合作夥伴各用一組驗證</td></tr><tr><td>4</td><td>⋮ 更多</td><td>查看這個 Agent 所有 A2A 入口合在一起的呼叫紀錄</td></tr><tr><td>5</td><td>已公開的入口</td><td>「端點」就是要交給對方的網址；「版本」是目前上線的發布版本</td></tr></tbody></table>
+
+### 建立 A2A 公開入口
+
+1. 點擊「建立」。
+2. 點擊左下角「自動生成」，讓 AI 先擬好名稱、描述與技能範例，再自行修改。也可以全部手動填寫。
+3. 選擇驗證方式。
+4. 點擊「建立」，系統會同時發布。選擇 API Key 時，畫面會跳出只顯示一次的金鑰視窗。
+5. 把清單上的「端點」與金鑰交給對方。
+
+<figure><img src="../.gitbook/assets/B02-create-public-entry.png" alt=""><figcaption></figcaption></figure>
+
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">欄位</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>名稱、描述</td><td>對方看到的名稱與介紹，會寫進 Agent Card。描述要寫清楚這個 Agent 能做什麼、不能做什麼，對方的 Agent 會依這段內容判斷要不要找它幫忙。點擊右側地球按鈕可設定多國語言</td></tr><tr><td>2</td><td>技能範例</td><td>左邊是技能代號，右邊是範例提問，最多 5 筆</td></tr><tr><td>3</td><td>驗證方式</td><td>對方呼叫時要帶的憑證，詳見下方「驗證方式」</td></tr><tr><td>4</td><td>自動生成</td><td>讓 AI 依這個 Agent 的工具、知識庫與技能填寫項目 1、2，約需等待 20～30 秒，產生後仍可手動修改</td></tr><tr><td>5</td><td>建立</td><td>建立的同時就會發布，對外立即生效</td></tr></tbody></table>
+
+「自動生成」需要系統管理員先在「系統設定 → 配置」開啟「A2A Agent Card 建議」。未開啟時，視窗上方會顯示「請管理員先到系統設定 → A2A Agent Card 建議開啟此功能。」，開啟後再點擊一次即可。
+
+### 驗證方式
+
+<figure><img src="../.gitbook/assets/B04-authentication-options.png" alt=""><figcaption></figcaption></figure>
+
+| 驗證方式        | 對方呼叫時要帶                  | 金鑰由誰決定                                |
+| ----------- | ------------------------ | ------------------------------------- |
+| API Key     | `x-api-key: <金鑰>` 標頭     | AI Studio 自動產生，建立時只顯示一次，請立即複製         |
+| HTTP Basic  | `Authorization: Basic …` | 在表單中自訂帳號與密碼                           |
+| HTTP Bearer | 對方身分驗證服務簽發的 JWT          | 對方的身分驗證服務；填寫 Issuer 等資訊讓 AI Studio 驗證 |
+
+選擇 HTTP Bearer 時，需填寫 Issuer、JWKS URL、Audience（必填）與 Scopes（選填），請向對方的資安或系統管理員索取。
+
+<figure><img src="../.gitbook/assets/B05-http-bearer-fields.png" alt=""><figcaption></figcaption></figure>
+
+選擇 API Key 並建立後，會跳出「API 金鑰」視窗：
+
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>金鑰與複製</td><td>點擊右側按鈕複製金鑰。這是唯一一次看得到原文的機會</td></tr><tr><td>2</td><td>提醒</td><td>對方呼叫時要把金鑰放在 <code>x-api-key</code> 標頭</td></tr><tr><td>3</td><td>確認</td><td>點擊後視窗關閉，之後只會顯示「已設定」</td></tr></tbody></table>
+
+### 編輯與更換金鑰
+
+<figure><img src="../.gitbook/assets/B07-edit-key.png" alt=""><figcaption></figcaption></figure>
+
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>已設定</td><td>金鑰原文只在建立當下顯示一次，之後只看得到「已設定」</td></tr><tr><td>2</td><td>換金鑰</td><td>產生新金鑰，舊金鑰立刻失效。新金鑰同樣只顯示一次，請馬上交給對方</td></tr><tr><td>3</td><td>啟用</td><td>關閉後外部就呼叫不到，設定與紀錄都會保留</td></tr></tbody></table>
+
+> 金鑰忘了複製怎麼辦：原文無法再查看，只能點擊「換金鑰」產生新的金鑰。舊金鑰會立刻失效，所有使用舊金鑰的系統都要一起更換。
+
+### 版本歷史
+
+每次儲存都會發布一個新版本，改錯時可以從版本歷史還原。
+
+<figure><img src="../.gitbook/assets/B08-entry-operations.png" alt=""><figcaption></figcaption></figure>
+
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>版本歷史</td><td>查看各版本內容，並可還原</td></tr><tr><td>2</td><td>呼叫紀錄</td><td>只看這個入口的呼叫</td></tr><tr><td>3</td><td>編輯</td><td>修改設定、更換金鑰或關閉「啟用」</td></tr><tr><td>4</td><td>刪除</td><td>刪除後，對方再呼叫會失敗</td></tr></tbody></table>
+
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>版本內容</td><td>這個版本對外公開的 Agent Card 內容</td></tr><tr><td>2</td><td>選取的版本</td><td>點擊即可在左邊查看內容</td></tr><tr><td>3</td><td>當前</td><td>現在對外生效的版本</td></tr><tr><td>4</td><td>還原</td><td>把選取的版本放回草稿並重新發布，對外立即生效</td></tr></tbody></table>
+
+若要刪除某個版本，點擊該版本右上角的「⋮」→「刪除」。刪除後無法復原，「當前」版本無法刪除。
+
+### 呼叫紀錄
+
+想知道外部有沒有在使用、用得是否順利，可查看呼叫紀錄。呼叫紀錄有兩個入口：
+
+* 清單右上角「⋮」→「呼叫紀錄」：查看這個 Agent 所有 A2A 入口的紀錄。
+* 每一列的「呼叫紀錄」：只看該入口的紀錄。
+
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">欄位</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>工具列</td><td>調整顯示欄位、重新整理，或依狀態、時間篩選</td></tr><tr><td>2</td><td>狀態</td><td>處理中、已完成、失敗或拒絕。「拒絕」多半是驗證沒有通過</td></tr><tr><td>3</td><td>呼叫者</td><td>對方使用哪種驗證方式呼叫</td></tr><tr><td>4</td><td>執行時長</td><td>從收到請求到回覆完成的時間</td></tr></tbody></table>
+
+將滑鼠移到某一列，點擊右側的「檢視對話」，可開啟這次呼叫的完整問答：
+
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>Session／摘要</td><td>切換完整對話或摘要</td></tr><tr><td>2</td><td>對方送來的問題</td><td>外部系統送出的問題內容</td></tr><tr><td>3</td><td>Agent 的回答</td><td>Agent 回覆的內容，下方可查看用量與費用</td></tr><tr><td>4</td><td>下載</td><td>下載這段對話</td></tr></tbody></table>
+
+### A2A 常見問題
+
+<details>
+
+<summary>公開時出現「系統尚未設定對外網址」</summary>
+
+請管理員到「系統設定 → 配置」，在「A2A 對外網址」填入外部連得到的網址。
+
+</details>
+
+<details>
+
+<summary>對方說呼叫被拒絕</summary>
+
+開啟呼叫紀錄查看，狀態為「拒絕」通常是驗證沒有通過：金鑰放錯標頭（API Key 要放在 `x-api-key`）、用了已更換的舊金鑰，或入口已停用。
+
+</details>
+
+## Token 計量歸屬
+
+透過 Web App、Agent API 或 Webhook 呼叫 Agent 時，產生的 Token 用量可以決定要計入誰的配額。各整合方式支援的歸屬方式如下：
+
+| 整合方式      | 由開發者負擔 | 由呼叫的使用者負擔 |
+| --------- | ------ | --------- |
+| Web App   | ✓      | —         |
+| Agent API | ✓      | ✓         |
+| Webhook   | ✓      | ✓         |
+
+| 方式        | 對應選項  | 說明                                                                                                                                                   |
+| --------- | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 由開發者負擔    | 創建者   | 所有透過此整合的呼叫，Token 用量都計入建立該 Web App、Agent API 或 Webhook 的開發者。                                                                                          |
+| 由呼叫的使用者負擔 | 指定使用者 | 呼叫時在請求中帶入使用者 ID（`metadata.usage_user_id`），Token 用量會計入該使用者的配額。該使用者需要有這個 Agent 的使用權限，帶入方式請參閱[代指定使用者呼叫](zheng-he.md#dai-zhi-ding-shi-yong-zhe-hu-jiao)。 |
+
+> Web App 目前僅支援由開發者負擔，所有透過 Web App 產生的 Token 用量都會計入建立該 Web App 的開發者。
+
+## 透過整合呼叫時委派子 Agent
+
+透過 Web App、Agent API 或 Webhook 呼叫 Agent 時，Agent 只會把工作委派給在「協作」中綁定的子 Agent。沒有綁定任何子 Agent 時，Agent 不會把工作交給其他 Agent。
+
+> 注意：
+>
+> * 在工作空間一般對話時不受此限制：沒有綁定子 Agent 時，Agent 仍可呼叫使用者自己有權限的 Agent。
+> * 原本透過 Web App、Agent API 或 Webhook、在沒有綁定子 Agent 的情況下把工作交給其他 Agent 的整合，升級後會無法委派。請到該 Agent 的「協作」綁定要委派的子 Agent。
