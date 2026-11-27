@@ -35,7 +35,7 @@
 * [工作流程節點設定](agent-zhi-nan/gong-zuo-liu-cheng-jie-dian-she-ding.md)
 * [記憶](agent-zhi-nan/ji-yi.md)
 * [排程](agent-zhi-nan/pai-cheng.md)
-* [對話日誌](agent-zhi-nan/dui-hua-ri-zhi.md)
+* [會話日誌](agent-zhi-nan/dui-hua-ri-zhi.md)
 * [權限](agent-zhi-nan/quan-xian.md)
 * [整合](agent-zhi-nan/zheng-he.md)
 * [Agent API 整合](agent-zhi-nan/agent-api-zheng-he.md)

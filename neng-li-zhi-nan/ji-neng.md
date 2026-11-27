@@ -65,6 +65,12 @@
 4. 選擇分類的群組，亦可點擊右上角「+ Category」新增群組
 5. 點擊 Import（匯入），完成建立
 
+> 注意：
+>
+> * 技能包壓縮後超過管理員設定的「技能包總大小上限」時，會顯示「技能包壓縮後超過允許的大小，請洽管理員調高上限」，技能不會建立。可以把大型資料檔移出技能包再匯入，或請管理員調高上限，詳見[配置 - 技能包上傳限制](../xi-tong-she-ding-zhi-nan/pei-zhi.md#ji-neng-bao-shang-chuan-xian-zhi)。
+> * 在技能編輯頁或 Skill Builder 新增、修改檔案後超過上限時，也無法儲存，原本的技能內容不變。
+> * 整包超過 50 MB 的技能無法在 Skill Builder 中修改。
+
 ## 從 SkillsMP 匯入技能
 
 ### 啟用 SkillsMP 匯入選項
@@ -301,6 +307,7 @@ SkillsMP API 會依據是否使用 API 金鑰，套用不同的請求限制：
 * 接手期間的訊息都會交給 Skill Builder。要和原本的 Agent 對話，請先點擊「結束」。
 * 交還後若要再修改，在同一段對話再 @ 一次 Skill Builder，會接著修改同一份草稿。
 * 多人對話不能使用 @ProfetAI Skill Builder。
+* Agent 設定頁的調適預覽也可以 @ProfetAI Skill Builder，操作方式相同。點擊草稿卡打開右側編輯區時，左側的設定欄會自動收起。
 
 {% hint style="info" %}
 此功能適合將已經討論成熟、日後可能重複使用的知識或流程整理成技能。儲存前請先確認草稿內容。

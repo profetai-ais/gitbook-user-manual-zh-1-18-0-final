@@ -94,11 +94,11 @@ description: 點擊知識庫頁面中的知識卡片即可進入設定頁面。
 
 數據集支援上傳多種檔案格式，您可依資料類型選擇適合的檔案進行匯入。
 
-<table><thead><tr><th width="195">資料類型</th><th>支援格式</th></tr></thead><tbody><tr><td><strong>文字檔</strong></td><td><code>.txt</code>、<code>.md</code>、<code>.csv</code>、<code>.json</code>、<code>.html</code>、<code>.htm</code>、<code>.yaml</code>、<code>.yml</code>、<code>.xml</code>、<code>.log</code>、<code>.text</code></td></tr><tr><td><strong>文件檔</strong></td><td><code>.pdf</code>、<code>.doc</code>、<code>.docx</code>、<code>.ppt</code>、<code>.pptx</code>、<code>.xls</code>、<code>.xlsx</code></td></tr><tr><td><strong>圖片</strong></td><td><code>.jpg</code>、<code>.jpeg</code>、<code>.png</code>、<code>.gif</code>、<code>.bmp</code>、<code>.webp</code></td></tr><tr><td><strong>音訊</strong></td><td><code>.m4a</code>、<code>.mp3</code>、<code>.wav</code>、<code>.webm</code>、<code>.ogg</code>、<code>.aac</code>、<code>.flac</code></td></tr><tr><td><strong>影片</strong></td><td><code>.mp4</code>、<code>.mov</code>、<code>.avi</code>、<code>.mkv</code>、<code>.3gp</code></td></tr><tr><td><strong>壓縮檔</strong></td><td><code>.zip</code>、<code>.tar</code>、<code>.gz</code>、<code>.tgz</code>、<code>.7z</code></td></tr></tbody></table>
+<table><thead><tr><th width="195">資料類型</th><th>支援格式</th></tr></thead><tbody><tr><td><strong>文字檔</strong></td><td><code>.txt</code>、<code>.md</code>、<code>.csv</code>、<code>.json</code>、<code>.html</code>、<code>.htm</code>、<code>.yaml</code>、<code>.yml</code>、<code>.xml</code>、<code>.log</code>、<code>.text</code></td></tr><tr><td><strong>文件檔</strong></td><td><code>.pdf</code>、<code>.doc</code>、<code>.docx</code>、<code>.ppt</code>、<code>.pptx</code>、<code>.xls</code>、<code>.xlsx</code>、<code>.xlsm</code>、<code>.xltx</code>、<code>.xltm</code></td></tr><tr><td><strong>圖片</strong></td><td><code>.jpg</code>、<code>.jpeg</code>、<code>.png</code>、<code>.gif</code>、<code>.bmp</code>、<code>.webp</code></td></tr><tr><td><strong>音訊</strong></td><td><code>.m4a</code>、<code>.mp3</code>、<code>.wav</code>、<code>.webm</code>、<code>.ogg</code>、<code>.aac</code>、<code>.flac</code></td></tr><tr><td><strong>影片</strong></td><td><code>.mp4</code>、<code>.mov</code>、<code>.avi</code>、<code>.mkv</code>、<code>.3gp</code></td></tr><tr><td><strong>壓縮檔</strong></td><td><code>.zip</code>、<code>.tar</code>、<code>.gz</code>、<code>.tgz</code>、<code>.7z</code></td></tr></tbody></table>
 
 > **注意**
 >
-> * 實際可以上傳的副檔名，由系統管理員在 **系統設定 → 配置 → 知識庫** 的「知識庫上傳限制」設定。升級前就儲存過上傳限制的環境，`.json`、`.yaml`、`.yml`、`.xml`、`.log`、`.text` 需要管理員在設定頁勾選後才能上傳。
+> * 實際可以上傳的副檔名，由系統管理員在 **系統設定 → 配置 → 知識庫** 的「知識庫上傳限制」設定。升級前就儲存過上傳限制的環境，`.json`、`.yaml`、`.yml`、`.xml`、`.log`、`.text`、`.xlsm`、`.xltx`、`.xltm` 需要管理員在設定頁勾選後才能上傳。
 > * 上述文字檔請使用 UTF-8 編碼。
 > * 建議上傳可讀取且內容完整的檔案，以獲得較佳的知識擷取效果。
 > * 若上傳壓縮檔，系統將自動解壓縮並匯入其中支援的檔案格式；不支援的檔案將會略過。
@@ -137,7 +137,7 @@ description: 點擊知識庫頁面中的知識卡片即可進入設定頁面。
 
 ## Excel 與 CSV 檔案的解析方式 <a href="#excel-dang-an-de-jie-xi-fang-shi" id="excel-dang-an-de-jie-xi-fang-shi"></a>
 
-上傳到數據集的 Excel 或 CSV 檔案（`.xls`、`.xlsx`、`.csv`），系統會同時處理成兩種形式，Agent 再依問題的類型選擇用哪一種回答：
+上傳到數據集的 Excel 或 CSV 檔案（`.xls`、`.xlsx`、`.xlsm`、`.xltx`、`.xltm`、`.csv`），系統會同時處理成兩種形式，Agent 再依問題的類型選擇用哪一種回答：
 
 | 處理成   | 適合回答的問題     | 問題範例               |
 | ----- | ----------- | ------------------ |
@@ -145,6 +145,8 @@ description: 點擊知識庫頁面中的知識卡片即可進入設定頁面。
 | 表格資料  | 需要計算數字的問題   | 「今年第一季東區的營收總和是多少？」 |
 
 文字資料塊和其他文件一樣，依上方「新增數據集時的數據處理」的設定切分；表格資料則由系統從檔案中辨識出表格，專門用來計算。
+
+> 注意：`.xlsm`、`.xltm` 裡的巨集不會載入，也不會執行，系統只讀取儲存格的內容。
 
 ### 系統如何讀取表格 <a href="#xi-tong-ru-he-du-qu-biao-ge" id="xi-tong-ru-he-du-qu-biao-ge"></a>
 
