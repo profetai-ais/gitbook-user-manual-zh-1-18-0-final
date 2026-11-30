@@ -62,7 +62,7 @@ Copilot 的使用方式請參照 [AI Studio Copilot](../ping-tai-zhi-nan/ai-stud
 
 <figure><img src="../.gitbook/assets/image (717).png" alt=""><figcaption></figcaption></figure>
 
-可從會話日誌中選取一筆或多筆對話，把對話裡使用者糾正 Agent、或教 Agent 以後要怎麼做的內容，萃取成這個 Agent 的記憶。不需要等每天的自動萃取，適合剛教完 Agent 一套做法、想馬上讓它記住的時候。哪些內容會變成記憶，請參照[記憶 - Agent 記憶來源](ji-yi.md#agent-ji-yi-lai-yuan)。也可以在記憶頁點擊「建立」選擇「從對話」，請參照[記憶 - 從對話萃取記憶](ji-yi.md#cong-dui-hua-cui-qu-ji-yi)。
+可從會話日誌中選取一筆或多筆對話，把對話裡使用者糾正 Agent、或教 Agent 以後要怎麼做的內容，萃取成這個 Agent 的記憶。不需要等每天的自動萃取，適合剛教完 Agent 一套做法、想馬上讓它記住的時候。哪些內容會變成記憶，請參照[記憶 - Agent 記憶來源](ji-yi.md#agent-ji-yi-lai-yuan)。也可以在記憶頁點擊「新增」選擇「從對話」，請參照[記憶 - 從對話萃取記憶](ji-yi.md#cong-dui-hua-cui-qu-ji-yi)。
 
 ![會話日誌的記憶萃取工具列與視窗](../.gitbook/assets/16-conversation-log-memory-extract-dialog.jpg)
 
