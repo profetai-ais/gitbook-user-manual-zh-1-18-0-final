@@ -183,11 +183,7 @@ description: 對話監控集中列出所有 Agent 的對話訊息，協助管理
 > * 對話內容會送到評審模型，每次送審都會產生費用。送審內容可在「對話風險檢查」調整。
 > * 風險審核的結果由 AI 判斷，可能誤判，請搭配對話內容自行確認。
 
-<figure><img src="../.gitbook/assets/risk-review-list.png" alt="對話監控的風險欄、風險等級說明與工具列風險審核按鈕"><figcaption><p>對話監控的風險欄與風險審核操作</p></figcaption></figure>
-
-{% hint style="warning" %}
-**待補圖**：「風險」視窗，標註 1 風險清單、2 理由、3 引用的段落
-{% endhint %}
+<figure><img src="../.gitbook/assets/risk-review-list.png" alt=""><figcaption></figcaption></figure>
 
 ## 查看完整對話
 

@@ -252,7 +252,7 @@ Agent 需要開啟「檔案處理」才能上傳檔案，請參照[聊天 Agent 
 * **PDF**：以全畫面預覽，操作方式與[知識庫參考的檔案預覽](ai-studio-gong-zuo-kong-jian-1.md#yu-lan-zhi-shi-ku-can-kao-de-dang-an)相同。
 * **其他格式**：目前不提供預覽，眼睛圖示會停用，滑過時顯示「此檔案目前不提供預覽」。
 
-<figure><img src="../.gitbook/assets/conversation-file-panel.png" alt="對話檔案面板參考檔案分頁的狀態、預覽與操作"><figcaption><p>參考檔案的狀態、預覽與操作</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/conversation-file-panel.png" alt=""><figcaption></figcaption></figure>
 
 ### 在同個對話中使用已上傳的檔案
 
@@ -366,9 +366,9 @@ Agent 回覆若引用了外部網頁、知識庫或檔案，回覆中會顯示�
 > * 預覽和下載的是被引用的那一頁，不是整份原始檔案。
 > * 整份檔案無法顯示時，畫面會顯示「PDF 預覽無法顯示。」，可改用下載查看；只有某一頁無法顯示時，該頁會顯示「這一頁無法顯示。」，其他頁照常。
 
-{% hint style="warning" %}
-**待補圖**：知識庫參考 → 數據來源，標註 1 帶頁碼的檔名、2 眼睛圖示；PDF 全畫面預覽，標註 1 檔名、2 關閉、3 換頁、4 縮放、5 下載
-{% endhint %}
+<figure><img src="../.gitbook/assets/kb-source.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/kb-preview.png" alt=""><figcaption></figcaption></figure>
 
 ### 知識庫中的圖片
 

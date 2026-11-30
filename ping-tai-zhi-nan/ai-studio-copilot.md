@@ -111,11 +111,7 @@ Copilot 會先比對已知問題與產品文件，再提供可能原因及處理
 
 儲存、刪除等操作失敗時，錯誤提示會出現在畫面上方中央，詳見[AI Studio 介面基礎介紹 - 提示訊息](../ru-men-zhi-nan/ji-chu-jie-mian-jie-shao.md)。
 
-<figure><img src="../.gitbook/assets/image (583).png" alt=""><figcaption></figcaption></figure>
-
-{% hint style="warning" %}
-**待補圖**：上圖為舊版左下角的提示位置，需改拍畫面上方中央的錯誤提示，標註 1「Ask Copilot」
-{% endhint %}
+<figure><img src="../.gitbook/assets/ask-copilot-error-final.jpg" alt=""><figcaption></figcaption></figure>
 
 1. 在錯誤提示上點擊「Ask Copilot」，畫面右側會開啟 Copilot，並自動帶入你原本的問題與錯誤訊息。
 2. Copilot 會分析可能的原因並提供處理建議。

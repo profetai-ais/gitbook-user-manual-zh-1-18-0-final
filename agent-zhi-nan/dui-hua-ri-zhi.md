@@ -56,9 +56,7 @@ Copilot 的使用方式請參照 [AI Studio Copilot](../ping-tai-zhi-nan/ai-stud
 > * 健診結果由 AI 產生，僅供參考。
 > * 健診使用的模型由管理員在「系統設定 → 配置 → 系統設定」的「AI 對話健診」設定，留空時使用預設聊天模型。
 
-{% hint style="warning" %}
-**待補圖**：「查看日誌」視窗的「健診」分頁，標註 1「開始健診」、2 問題的嚴重程度、3「問題定位」「根因分析」「改善建議」、4「在日誌中查看」
-{% endhint %}
+![](../.gitbook/assets/conversation-diagnosis-correct.jpg)
 
 ## 萃取記憶
 
@@ -102,9 +100,7 @@ Copilot 的使用方式請參照 [AI Studio Copilot](../ping-tai-zhi-nan/ai-stud
 
 點擊結果圖示，右側會打開「記憶萃取」面板：
 
-<figure><img src="../.gitbook/assets/memory-extract.png" alt="記憶萃取面板的摘要、快篩分數、狀態、修改日期與記憶清單"><figcaption><p>記憶萃取結果</p></figcaption></figure>
-
-> 圖中第 2 項顯示為「—」，因目前 DEV 未設定判斷模型；設定判斷模型後會顯示快篩分數。
+<figure><img src="../.gitbook/assets/memory-extract.png" alt=""><figcaption></figcaption></figure>
 
 * **摘要**：這次萃取的結果，或沒有產生記憶的原因。
 * **快篩分數**：顯示為「快篩分數 1（門檻 2.0）」這樣的格式，只有系統設定了判斷模型時才會出現。萃取前，系統會先快速看過使用者說的話，打 0～4 分，分數越高代表越明確有糾正或教學；低於門檻的對話會略過，不再做完整萃取。

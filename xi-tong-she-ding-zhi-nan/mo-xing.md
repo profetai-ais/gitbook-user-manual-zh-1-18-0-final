@@ -254,9 +254,7 @@ API 金鑰、AWS 憑證及服務帳戶憑證均屬敏感資訊，請勿放入操
 
 ### 模型 API
 
-{% hint style="warning" %}
-**待補圖**：模型詳細頁 → 整合 → 模型 API，標註 1 端點、2「接入方法」、3「建立」、4 金鑰清單、5 勾選後的批次啟用／停用
-{% endhint %}
+<figure><img src="../.gitbook/assets/model-api.png" alt="模型 API 金鑰管理"><figcaption></figcaption></figure>
 
 <table data-search="false"><thead><tr><th width="90">項目</th><th width="157">名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>端點</td><td>開發工具要連線的網址，可直接複製</td></tr><tr><td>2</td><td>接入方法</td><td>依開發工具顯示設定步驟與可複製的片段，詳見下方「接入方法」。還沒有金鑰時無法點擊</td></tr><tr><td>3</td><td>建立</td><td>建立新的模型 API 金鑰，詳見下方「建立模型 API 金鑰」</td></tr><tr><td>4</td><td>金鑰清單</td><td>列出這個模型的金鑰，包含啟用狀態、名稱、用途、遮罩後的金鑰、用量歸屬、護欄、本期已用 / 上限與最後使用時間。「護欄」欄分「輸入」「輸出」兩行，各顯示「關閉」「生效」或「未生效」。RPM、到期時間、下次重置三欄預設隱藏，可在欄位設定中開啟</td></tr><tr><td>5</td><td>批次啟用／停用</td><td>勾選多支金鑰後，可在工具列一次啟用或停用。勾選的金鑰中有已撤銷的，會先提示「將處理 N 筆，略過 M 筆已撤銷的金鑰」</td></tr></tbody></table>
 
@@ -282,9 +280,9 @@ API 金鑰、AWS 憑證及服務帳戶憑證均屬敏感資訊，請勿放入操
 金鑰只會顯示一次，關閉視窗後就無法再查看。請在關閉前複製或下載保存；忘記保存時，只能重置金鑰取得新的金鑰。
 {% endhint %}
 
-{% hint style="warning" %}
-**待補圖**：「建立模型 API 金鑰」視窗（展開進階設定），標註 1「基本資訊」、2「用量歸屬」、3「護欄」、4「進階設定」；建立後的「模型 API 金鑰」視窗，標註 1 API 金鑰與複製、2「下載 JSON」、3「接入方法」
-{% endhint %}
+<figure><img src="../.gitbook/assets/create-model-api-key.png" alt="建立模型 API 金鑰設定"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/model-api-key-result.png" alt="模型 API 金鑰建立結果（敏感值已遮蔽）"><figcaption></figcaption></figure>
 
 | 區塊         | 欄位      | 說明                                                              |
 | ---------- | ------- | --------------------------------------------------------------- |
@@ -294,7 +292,7 @@ API 金鑰、AWS 憑證及服務帳戶憑證均屬敏感資訊，請勿放入操
 | 用量歸屬       | 用量歸屬    | 必填。「依建立者」用量一律算在建立者；「依使用者」由開發工具帶上使用者的 AIS 帳號，用量算在該使用者，詳見下方「身分上報」 |
 | 用量歸屬       | 未上報處理   | 選「依使用者」才出現，設定開發工具沒有帶上使用者時怎麼處理：「沿用系統設定」（預設）、「放行並標為未知使用者」或「要求上報」  |
 | 護欄         | 輸入護欄    | 新建金鑰預設開啟。開啟後，每次請求最新一輪的使用者輸入會先經過系統護欄檢查，詳見下方「護欄」                  |
-| 護欄         | 輸出護欄    | 預設關閉。開啟後，模型的回應會整段緩衝、檢查通過才送出，回應沒有逐字出現的效果，長回合要等整段生成完才看得到          |
+| 護欄         | 輸出護欄    | 預設關閉。開啟後，**模型的回應會整段緩衝、檢查通過才送出，回應沒有逐字出現的效果，長回合要等整段生成完才看得到**      |
 | 進階設定（預設收起） | RPM     | 必填，每分鐘最多幾次請求                                                    |
 | 進階設定（預設收起） | 同時請求數上限 | 留空代表不限制                                                         |
 | 進階設定（預設收起） | 到期時間    | 金鑰到期的日期與時間，留空代表不會到期                                             |
@@ -380,9 +378,11 @@ export ANTHROPIC_CUSTOM_HEADERS="X-AIS-User: <你的 AIS 帳號>"
 
 「紀錄」子分頁列出每一次呼叫，新的在前。可依請求時間、金鑰、歸屬對象、狀態、護欄結果、護欄方向（輸入或輸出）或請求編號篩選。請求被擋下或發生錯誤時，錯誤訊息會附上請求編號，貼進「請求編號」篩選即可找到那一筆。
 
-{% hint style="warning" %}
-**待補圖**：模型詳細頁 → 整合 → 紀錄，標註 1 篩選、2「使用者」欄、3「護欄」欄、4「詳細」；「呼叫紀錄詳細」視窗，標註 1「Metadata」「護欄事件」「內容」分頁、2「在 Conversation 開啟」
-{% endhint %}
+<figure><img src="../.gitbook/assets/model-api-logs.png" alt="模型 API 呼叫紀錄"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/call-log-details-tabs.png" alt="呼叫紀錄詳細分頁（識別碼已遮蔽）"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/call-log-details-conversation.png" alt="從呼叫紀錄開啟 Conversation（識別碼已遮蔽）"><figcaption></figcaption></figure>
 
 「使用者」欄依金鑰類型顯示：上報的使用者名稱、「建立者（姓名）」（依建立者的金鑰），或「未知使用者」（依使用者的金鑰但沒有上報）。
 

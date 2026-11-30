@@ -109,9 +109,7 @@ Agent 正被其他 Agent 當作子 Agent 使用時，仍然可以刪除。刪除
 | 權限擁有者     | 匯入後這些項目的擁有者                                                                                 |
 | 權限成員（選填）  | 一併加入的成員，並選擇成員權限：「Function 管理員」可管理成員與所有設定；「Function 協作者」可管理與編輯，但無法刪除；「Function 使用者」只能在工作區中使用 |
 
-{% hint style="warning" %}
-**待補圖**：匯入視窗的「套件匯入」分頁，標註 1「檔案匯入／套件匯入」分頁、2「設定」步驟的「衝突處理」、3「預覽」步驟的「匯入預覽」
-{% endhint %}
+<figure><img src="../.gitbook/assets/agent-package-import.png" alt=""><figcaption></figcaption></figure>
 
 ## 發布 Agent
 

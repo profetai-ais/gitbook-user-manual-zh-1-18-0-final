@@ -145,9 +145,7 @@ SkillsMP API 會依據是否使用 API 金鑰，套用不同的請求限制：
 | Category 已不存在   | 選用的群組已被刪除，請改選其他群組後重新匯入          |
 | 匯入中斷，請移除後重新匯入   | 移除這一列，再重新匯入                     |
 
-{% hint style="warning" %}
-**待補圖**：從 SkillsMP 匯入技能視窗，標註 1 排隊中的虛線圓圈、2 匯入中的轉圈；技能清單置頂的匯入項目，標註 3 失敗原因、4「×」移除
-{% endhint %}
+![](../.gitbook/assets/skillsmp-import-correct.jpg)
 
 ## 搜尋技能
 
@@ -313,9 +311,7 @@ SkillsMP API 會依據是否使用 API 金鑰，套用不同的請求限制：
 此功能適合將已經討論成熟、日後可能重複使用的知識或流程整理成技能。儲存前請先確認草稿內容。
 {% endhint %}
 
-{% hint style="warning" %}
-**待補圖**：原對話中 @ProfetAI Skill Builder 接手，標註 1 交接訊息、2「ProfetAI Skill Builder 接手中」與「結束」、3 草稿卡、4 交還卡
-{% endhint %}
+<figure><img src="../.gitbook/assets/skill-builder.png" alt=""><figcaption></figcaption></figure>
 
 ### 用對話建立技能
 

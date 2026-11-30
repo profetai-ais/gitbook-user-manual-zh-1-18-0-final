@@ -138,9 +138,7 @@ GenBI 清單頁沒有新增按鈕，儀表板一律從工作空間的對話中�
 
 ### 建議提問 <a href="#jian-yi-ti-wen" id="jian-yi-ti-wen"></a>
 
-{% hint style="warning" %}
-**待補圖**：開啟詢問面板後，輸入框上方的建議提問，以及輸入框裡跟這份儀表板有關的提示文字
-{% endhint %}
+<figure><img src="../.gitbook/assets/genbi-ask-panel.jpg" alt=""><figcaption></figcaption></figure>
 
 開啟詢問面板時，系統會依這份儀表板的內容產生 3～5 個建議提問，輸入框的提示文字也會換成跟這份儀表板有關的例子。
 
@@ -173,9 +171,7 @@ Agent 的修改不會立即生效，而是產生「提議」：
 
 需求摘要記下一份儀表板要達成的目標與需求。Agent 在這份儀表板的每一輪對話都會讀到它，所以來回修改好幾輪之後，Agent 仍記得最初要做什麼，也不會改掉之前講好的條件。
 
-{% hint style="warning" %}
-**待補圖**：儀表板內頁頁首右上角的「需求摘要」圖示（標靶形狀）與打開後的右側面板，標註 1「編輯」、2「版本歷史」、3「目標」、4「需求」、5「已定案的決策」、6「不做的事」
-{% endhint %}
+<figure><img src="../.gitbook/assets/genbi-requirement-brief.jpg" alt=""><figcaption></figcaption></figure>
 
 點擊儀表板內頁頁首右上角的「需求摘要」圖示（標靶形狀），右側會開啟需求摘要面板。正在編輯排版時不會出現這個圖示。
 
