@@ -465,9 +465,7 @@ Jailbreak、NSFW、Topical Alignment 與 Prompt Custom 這幾種由模型判斷�
 
 開啟後，使用者在這個 Agent 的對話輸入框輸入「/」時，可以選自己建立、但沒有加入這個 Agent 的技能；為這個 Agent 建立排程時，指令中也可以這樣引用。例如每位業務都寫了自己的「客戶拜訪紀錄格式」技能，開啟後各自在對話中引用即可，不需要請 Agent 管理者把每個人的技能都加進 Agent。使用者的引用方式請參照[對話空間 - 引用技能與工具](../gong-zuo-kong-jian-zhi-nan/ai-studio-gong-zuo-kong-jian-1.md#yin-yong-ji-neng-yu-gong-ju)。
 
-{% hint style="warning" %}
-**待補圖**：對話面板 → 「對話控制」分頁，標註 1「對話控制」分頁、2「引用個人技能」開關
-{% endhint %}
+![對話控制中的引用個人技能](../.gitbook/assets/08-chat-agent-personal-skills.png)
 
 1. 開啟「對話面板」，切換到「對話控制」分頁。
 2. 開啟「引用個人技能」。

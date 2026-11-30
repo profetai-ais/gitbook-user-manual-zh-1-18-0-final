@@ -484,9 +484,7 @@ Agent 綁定的 MCP 工具數達門檻時，改送精簡的工具目錄，需要
 
 管理模型 API 的全站設定。模型 API 讓 Claude Code、Codex 等開發工具用金鑰呼叫 AI Studio 上的模型，金鑰在各模型的「整合」分頁建立，詳見[ModelHub - 整合：讓開發工具使用模型](mo-xing.md#zheng-he-rang-kai-fa-gong-ju-shi-yong-mo-xing)。
 
-{% hint style="warning" %}
-**待補圖**：配置 → 系統設定 → 模型閘道，標註 1「啟用模型閘道」、2「未上報處理」、3「原始內容保存」
-{% endhint %}
+![模型閘道設定](../.gitbook/assets/01-config-model-gateway.png)
 
 | 設定名稱   | 說明                                                                                                       |
 | ------ | -------------------------------------------------------------------------------------------------------- |

@@ -115,13 +115,9 @@ Agent 記憶來自使用者和這個 Agent 的對話，也可以[手動建立](j
 
 想把幾段已經聊過的對話整理成記憶時，可以直接在記憶頁挑選對話萃取，不用切到會話日誌。
 
-![Agent 記憶：從對話建立](../.gitbook/assets/31-agent-memory-from-conversation-menu.png)
+![記憶頁的新增選單](../.gitbook/assets/02-memory-add-menu.png)
 
-![從對話萃取記憶](../.gitbook/assets/31-agent-memory-from-conversation-dialog.png)
-
-{% hint style="warning" %}
-**待補圖**：兩張圖。① 記憶頁右上角的「新增」選單：1「新增」、2「從對話」（取代上方第一張舊圖，舊圖按鈕還是「建立」）。② 點擊「萃取」後畫面上的提示：1 提示文字、2 右側的「前往對話紀錄」圖示
-{% endhint %}
+![開始萃取後的提示](../.gitbook/assets/03-memory-extract-toast.png)
 
 1. 進入 Agent 的記憶頁面，點擊右上角「新增」，選擇「從對話」。
 2. 在「從對話萃取記憶」視窗的「指引（選填）」輸入這次要優先記錄的內容，最多 300 字；留空則套用預設規則。
