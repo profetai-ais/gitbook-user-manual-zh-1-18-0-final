@@ -8,7 +8,7 @@
 
 ## **建立新工作流程模板**
 
-> 流程的編輯操作 請見 [編輯工作流程](../agent-zhi-nan/bian-ji-gong-zuo-liu-cheng.md) 中的說明
+> 流程的編輯操作 請見 [工作流程](../agent-zhi-nan/bian-ji-gong-zuo-liu-cheng.md) 中的說明
 
 ## **建立新模板**
 

@@ -109,7 +109,7 @@ Copilot 會先比對已知問題與產品文件，再提供可能原因及處理
 
 ### 畫面上方的錯誤提示
 
-儲存、刪除等操作失敗時，錯誤提示會出現在畫面上方中央，詳見[AI Studio 介面基礎介紹 - 提示訊息](../ru-men-zhi-nan/ji-chu-jie-mian-jie-shao.md)。
+儲存、刪除等操作失敗時，錯誤提示會出現在畫面上方中央，詳見[AI Studio 介面基礎介紹 - 提示訊息](../ru-men-zhi-nan/ji-chu-jie-mian-jie-shao.md#ti-shi-xun-xi)。
 
 <figure><img src="../.gitbook/assets/ask-copilot-error-final.jpg" alt=""><figcaption></figcaption></figure>
 

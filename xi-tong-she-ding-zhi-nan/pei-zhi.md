@@ -119,6 +119,18 @@ Agent 設定用於管理語音轉錄、輸入與輸出防護、指令優化，�
 
 ![配置－Agent 分頁](../.gitbook/assets/configuration-agent.png)
 
+### Agentic Loop
+
+#### 執行中補充 <a href="#zhi-xing-zhong-bu-chong" id="zhi-xing-zhong-bu-chong"></a>
+
+控制使用者能否在 Agent 回覆期間先送出下一則訊息。
+
+| 設定名稱    | 說明                                                               |
+| ------- | ---------------------------------------------------------------- |
+| 啟用執行中補充 | 開啟後，使用者可在 Agent 回覆期間先排入下一則訊息；訊息可包含文字或附件，會在目前回覆完成後依序送出。僅支援真人單人對話。 |
+
+操作方式詳見 [對話空間 - Agent 回覆中先送出下一則訊息](../gong-zuo-kong-jian-zhi-nan/ai-studio-gong-zuo-kong-jian-1.md#agent-hui-fu-zhong-xian-song-chu-xia-yi-ze-xun-xi)。
+
 ### 長音檔切段轉錄
 
 控制長音訊是否要切分後再進行轉錄，可設定：

@@ -108,7 +108,7 @@ Agent 回覆期間，回覆上方會顯示「執行過程」與目前執行到�
 Agent 還在回覆時，可以先把下一則訊息送出，不用等這一輪結束。訊息會先排在輸入框上方，等 Agent 回覆完，再依加入的順序自動送出。例如請 Agent 整理出貨報表時，想到還要補一個條件，可以先送出「另外列出退貨筆數」，這一輪回完後 Agent 就會接著處理。
 
 {% hint style="info" %}
-需要系統管理員在 **系統設定 → 配置 → Agentic Loop** 的「執行中補充」開啟「啟用執行中補充」，詳見[配置](../xi-tong-she-ding-zhi-nan/pei-zhi "relative-link")。
+需要系統管理員在 **系統設定 → 配置 → Agent → Agentic Loop** 的「執行中補充」開啟「啟用執行中補充」，詳見[配置 - 執行中補充](../xi-tong-she-ding-zhi-nan/pei-zhi.md#zhi-xing-zhong-bu-chong)。
 {% endhint %}
 
 ![Agent 回覆期間的排隊訊息](../.gitbook/assets/34-workspace-queued-messages.png)
