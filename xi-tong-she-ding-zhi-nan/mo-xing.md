@@ -324,6 +324,61 @@ API 金鑰、AWS 憑證及服務帳戶憑證均屬敏感資訊，請勿放入操
 第一次接入前，建議先看過下方常見問題的「要在哪裡設定模型的使用權限？」與「開發工具連線時出現憑證無法驗證的錯誤」，可以避開大部分的連線錯誤。
 {% endhint %}
 
+#### 在 Windows 使用 Claude Code
+
+「使用方式」裡的片段是 macOS、Linux 的寫法（`export 名稱="值"`），不能直接貼進 Windows 的 PowerShell。請把每一行改成 `$env:名稱 = "值"`，數字也要加上引號，例如：
+
+```
+$env:ANTHROPIC_BASE_URL = "<端點>" 
+$env:ANTHROPIC_AUTH_TOKEN = "<你的金鑰>" 
+$env:ANTHROPIC_MODEL = "<模型別名>" 
+$env:CLAUDE_CODE_SUBAGENT_MODEL_FORCE = "1"
+```
+
+其餘變數照同樣方式改寫。全部貼進 PowerShell 後，在同一個視窗輸入 `claude` 即可開始使用。
+
+> 注意：
+>
+> * 這樣設定只對目前的 PowerShell 視窗有效，關閉視窗後要重新設定。
+> * 角括號 `< >` 要連同裡面的文字一起換掉，雙引號要保留。
+> * 「依使用者」的金鑰，身分上報那一行同樣要改寫：`$env:ANTHROPIC_CUSTOM_HEADERS = "X-AIS-User: <你的 AIS 帳號>"`。
+
+#### 在 Windows 使用 Codex
+
+Codex 的「使用方式」是一段設定檔（`config.toml`）內容，Windows 也可以直接使用，不需要改寫：
+
+1. 用記事本開啟（或新建）`C:\Users\<你的 Windows 帳號>\.codex\config.toml`，把片段貼進去後存檔。
+2. 片段第一行是設定金鑰的說明（`# Set the key first: export AIS_MODEL_GATEWAY_API_KEY=...`），這一行在 PowerShell 要改寫成：
+
+```
+$env:AIS_MODEL_GATEWAY_API_KEY = "<你的金鑰>"
+```
+
+3. 在同一個 PowerShell 視窗輸入 `codex` 即可開始使用。
+
+> 注意：
+>
+> * 金鑰只對目前的 PowerShell 視窗有效，關閉視窗後要重新設定；`config.toml` 存檔後會一直保留，不用每次重貼。
+> * 角括號 `< >` 要連同裡面的文字一起換掉，雙引號要保留。
+
+#### 在 Windows 使用 Qwen Code
+
+環境有開放 Qwen Code 時，「使用方式」裡的片段同樣是 macOS、Linux 的寫法，請改成 PowerShell 的寫法：
+
+```
+$env:OPENAI_BASE_URL = "<端點>/v1"
+$env:OPENAI_API_KEY = "<你的金鑰>"
+$env:OPENAI_MODEL = "<模型別名>"
+```
+
+全部貼進 PowerShell 後，在同一個視窗輸入 `qwen` 即可開始使用。
+
+> 注意：
+>
+> * 端點後面的 `/v1` 要保留。
+> * 這樣設定只對目前的 PowerShell 視窗有效，關閉視窗後要重新設定。
+> * 角括號 `< >` 要連同裡面的文字一起換掉，雙引號要保留。
+
 ### 身分上報
 
 用量歸屬為「依使用者」的金鑰，適合一支金鑰給多人使用、但用量要算在各自名下的情況。開發工具要在請求標頭 `X-AIS-User` 帶上使用者自己的 AIS 帳號。Claude Code 在環境變數加上：

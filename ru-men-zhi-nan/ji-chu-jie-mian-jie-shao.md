@@ -57,7 +57,7 @@ description: 本分頁用來快速認識系統的基本介面與操作方式，�
 2. 在偏好設定頁面中，點擊「顯示語言」下拉式選單。
 3. 選擇需要顯示的介面語言（例如：English / 繁體中文 / 簡體中文 / 日本語 / 泰語）。
 
-> 注意：泰語介面中，Agent 與 Token 目前仍暫時維持英文顯示。
+> 注意：在所有語系的介面中，Agent 與 Token 目前仍暫時維持英文顯示。
 
 <figure><img src="../.gitbook/assets/image (222).png" alt=""><figcaption></figcaption></figure>
 
