@@ -276,7 +276,7 @@ description: 聊天 Agent 可讓使用者直接與大型語言模型互動，適
 
 <figure><img src="../.gitbook/assets/image (682).png" alt=""><figcaption></figcaption></figure>
 
-> 注意：若工具已由建立者設定預設參數，加入工具時會自動帶入預設值；在此修改的數值會優先於預設值。若要套用最新的預設值，請點擊 Reset。詳情請見 MCP - 工具預設參數。
+> 注意：若工具已由建立者設定預設參數，加入工具時會自動帶入預設值；在此修改的數值會優先於預設值。若要套用最新的預設值，請點擊 Reset。詳情請見 [MCP - 工具預設參數](../neng-li-zhi-nan/mcp.md#gong-ju-yu-she-can-shu)。
 
 #### **Session Memory**
 

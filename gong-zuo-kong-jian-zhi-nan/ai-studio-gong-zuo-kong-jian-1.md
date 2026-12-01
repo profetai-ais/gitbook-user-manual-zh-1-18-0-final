@@ -18,7 +18,7 @@ description: 對話空間是使用者與 Agent 互動的地方。
 * **近期對話**：已產生的對話串會儲存在此區域，點擊任何對話串即可在聊天區域中開啟。
 * **近期 Agent**：曾經對話過的 Agent 會列在此處。
 
-<figure><img src="../.gitbook/assets/image (57).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/XsiRanELye4YUSxJWRph/image%20(57).png" alt=""><figcaption></figcaption></figure>
 
 對話記錄區域可用的操作：
 
@@ -42,7 +42,7 @@ description: 對話空間是使用者與 Agent 互動的地方。
 
 回報問題時，可提供對話的 Session ID，方便管理員在對話紀錄中找到同一筆對話。
 
-<figure><img src="../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/b3YomcFgqsieprrygVei/image.png" alt=""><figcaption></figcaption></figure>
 
 1. 將滑鼠移到左側「近期對話」或「我的最愛」資料夾內的對話上，點擊「…」選單。
 2. 點擊「Session ID」，系統會將該對話的 Session ID 複製到剪貼簿，並顯示「內容已複製到剪貼板」。
@@ -51,7 +51,7 @@ description: 對話空間是使用者與 Agent 互動的地方。
 
 可以把整段對話分享給其他人查看。對方開啟連結後只能檢視對話內容（唯讀），無法在這段對話中繼續提問，這段對話也不會出現在對方的對話清單中。
 
-<figure><img src="../.gitbook/assets/share-conversation.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/9xK2Sc8kLQyHwiIE6je2/share-conversation.png" alt=""><figcaption></figcaption></figure>
 
 1. 將滑鼠移到左側的對話上，點擊「…」選單，選擇「分享」。
 2. 在「分享對話」視窗設定存取權限與到期日。
@@ -79,7 +79,7 @@ description: 對話空間是使用者與 Agent 互動的地方。
 
 在對話中可以直接切換到同一個 Agent 的其他對話，不需要回到左側的近期對話清單尋找。
 
-<figure><img src="../.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/IqfQNtkxGTqIZS3Ax9jv/image.png" alt=""><figcaption></figcaption></figure>
 
 ### 執行過程
 
@@ -97,15 +97,47 @@ Agent 回覆期間，回覆上方會顯示「執行過程」與目前執行到�
 * 摘要超過一行時會以「…」截斷，將滑鼠移到摘要上可看完整內容。
 * 離開後重新進入對話時，摘要可能改以工具的原始名稱顯示。
 
-點擊「執行過程」會在右側開啟「執行詳情」，查閱每個步驟的設定、變數與輸入內容。若這則回覆有委派給外部 Agent，「執行詳情」會多一個「Agent 間的對話」分頁，可查看雙方 Agent 實際說了什麼，詳見 [A2A - 查看 Agent 之間的對話](../neng-li-zhi-nan/a2a.md#cha-kan-agent-zhi-jian-de-dui-hua)。
+點擊「執行過程」會在右側開啟「執行詳情」，查閱每個步驟的設定、變數與輸入內容。若這則回覆有委派給外部 Agent，「執行詳情」會多一個「Agent 間的對話」分頁，可查看雙方 Agent 實際說了什麼，詳見 [A2A - 查看 Agent 之間的對話](../../neng-li-zhi-nan/a2a#cha-kan-agent-zhi-jian-de-dui-hua "relative-link")。
 
-<figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/drZ5fY47oRu8nPbjueKm/image.png" alt=""><figcaption></figcaption></figure>
 
-![已完成回覆的執行摘要](../.gitbook/assets/14-chat-completed-run-summary.jpg)
+![已完成回覆的執行摘要](https://2321552645-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FncZcNlOB9i6fvlH8DYc4%2Fuploads%2FTEhF0q7H0m7tmvd5SmY4%2F14-chat-completed-run-summary.jpg?alt=media)
+
+### Agent 回覆中先送出下一則訊息
+
+Agent 還在回覆時，可以先把下一則訊息送出，不用等這一輪結束。訊息會先排在輸入框上方，等 Agent 回覆完，再依加入的順序自動送出。例如請 Agent 整理出貨報表時，想到還要補一個條件，可以先送出「另外列出退貨筆數」，這一輪回完後 Agent 就會接著處理。
+
+{% hint style="info" %}
+需要系統管理員在 **系統設定 → 配置 → Agentic Loop** 的「執行中補充」開啟「啟用執行中補充」，詳見[配置](../xi-tong-she-ding-zhi-nan/pei-zhi "relative-link")。
+{% endhint %}
+
+![Agent 回覆期間的排隊訊息](../.gitbook/assets/34-workspace-queued-messages.png)
+
+1. Agent 回覆期間，在輸入框輸入訊息，或點擊「+」上傳檔案。輸入框會顯示「輸入訊息或附加檔案，排入後依序送出」。
+2. 點擊送出按鈕，訊息會加入輸入框上方的排隊清單，清單標題顯示「排隊中 N 則・依加入順序送出」。
+3. Agent 回覆完後，排隊的訊息會依序送出。送出的訊息會從清單移除，出現在對話中。
+
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>排隊清單</td><td>列出還沒送出的訊息，點擊標題可收合或展開。只附檔案、沒有輸入文字的訊息會顯示「（只有附件）」</td></tr><tr><td>2</td><td>移除</td><td>移除這則訊息，它就不會送出，畫面會提示「已移除，這則訊息不會送出」。已經在送出的訊息無法移除</td></tr><tr><td>3</td><td>送出按鈕</td><td>輸入框有可送出的內容時，點擊即可加入排隊；輸入框是空的時，這個位置會是停止按鈕，可停止 Agent 這一輪的回覆</td></tr></tbody></table>
+
+排隊的訊息有以下限制：
+
+* 一則訊息最多 8192 字。
+* 不能提及對象。輸入框有提及對象時，會提示「執行中送出的訊息不支援提及對象；請移除提及對象，或等這一輪結束後再送出。」。
+* 檔案上傳完成後才能送出。
+* Agent 回覆期間，「+」選單只能上傳檔案。
+* 訊息沒能加入排隊時，會提示「訊息未能排入，草稿已保留，可再按一次送出。」，輸入框的內容會保留。
+
+#### 未送出的訊息
+
+排隊的訊息沒能送出時，該則會標示「未送出」，清單標題也會改成「未送出 N 則」。確認內容後點擊該則的「送出」重新送出，不需要時點擊移除。
+
+訊息附的檔案已經失效時，會顯示「檔案已失效，這則與後面的訊息都沒有送出。請移除這則並重新附加檔案。」。請移除這則訊息，重新附加檔案後再送出。
+
+> 注意：多人對話、Web App、工作流程 Agent、語音模式，以及使用 Canvas 時，不支援先送出下一則訊息，Agent 回覆期間只會顯示停止按鈕。
 
 ## 排隊與名額已滿
 
-系統會限制同時執行的 Agent 數量（執行名額）。名額分為 Assistant 與 Workforce 兩種，Agent 使用哪一種由 Agent 的設定決定，詳見 [Workforce 監控](../fen-xi-zhi-nan/workforce-jian-kong.md#assistant-yu-workforce-de-cha-yi)。名額用完時，請求會先排隊或提示稍後再試，並不代表系統故障。
+系統會限制同時執行的 Agent 數量（執行名額）。名額分為 Assistant 與 Workforce 兩種，Agent 使用哪一種由 Agent 的設定決定，詳見 [Workforce 監控](../../fen-xi-zhi-nan/workforce-jian-kong#assistant-yu-workforce-de-cha-yi "relative-link")。名額用完時，請求會先排隊或提示稍後再試，並不代表系統故障。
 
 ### 聊天排隊中
 
@@ -153,29 +185,29 @@ Agent 回覆期間，回覆上方會顯示「執行過程」與目前執行到�
 
 * 在提示輸入區按下「/」鍵（提示詞模板列在選單的「提示詞模板」群組），或者點擊「+」的「提示詞模板」，即可顯示可用的提示範本清單。
 
-<figure><img src="../.gitbook/assets/image (58).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/GBOoLfv6r4tiIFATrTes/image%20(58).png" alt=""><figcaption></figcaption></figure>
 
 #### 檢視所有範本
 
-<figure><img src="../.gitbook/assets/image (59).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/CkOWxmmm5BSh7OECfpEr/image%20(59).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (60).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/jGAEAeD9ctqnCrkiogfg/image%20(60).png" alt=""><figcaption></figcaption></figure>
 
 1. 點擊「+」號，選取提示詞模板
 2. 選擇需要使用的模板，並在輸入後點擊「插入提示詞」將提示詞寫入輸入框，使用者能再選擇直接送出或修改
 
 提示詞模板選單中的模板有兩種來源：
 
-* **所有 Agent 都能用的模板**：在「模板指南 → 提示詞模板」建立，詳見 [提示詞模板](../mu-ban-zhi-nan/ti-shi-mu-ban-guan-li.md)。
-* **「Agent 提示」分頁**：只給目前這個 Agent 使用的模板，由 Agent 的建立者在 Agent 的對話面板設定，詳見 [聊天 Agent - 提示詞模板](../agent-zhi-nan/liao-tian-agent.md#ti-shi-ci-mu-ban)。
+* **所有 Agent 都能用的模板**：在「模板指南 → 提示詞模板」建立，詳見 [提示詞模板](../mu-ban-zhi-nan/ti-shi-mu-ban-guan-li "relative-link")。
+* **「Agent 提示」分頁**：只給目前這個 Agent 使用的模板，由 Agent 的建立者在 Agent 的對話面板設定，詳見 [聊天 Agent - 提示詞模板](../../agent-zhi-nan/liao-tian-agent#ti-shi-ci-mu-ban "relative-link")。
 
 ### 引用技能與工具 <a href="#yin-yong-ji-neng-yu-gong-ju" id="yin-yong-ji-neng-yu-gong-ju"></a>
 
 想指定 Agent 這次要用哪個技能或工具時，可以在輸入框用「/」直接選取。例如選取「週報產生」技能，再輸入「整理這週的出貨異常」，Agent 就會用這個技能處理這則訊息。
 
-![對話輸入框的技能與工具選單](../.gitbook/assets/05-workspace-slash-menu.png)
+![對話輸入框的技能與工具選單](https://2321552645-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FncZcNlOB9i6fvlH8DYc4%2Fuploads%2FB18KXUrgwJyvTYdgN4pB%2F05-workspace-slash-menu.png?alt=media)
 
-![輸入框中的引用標籤](../.gitbook/assets/06-workspace-reference-tag.png)
+![輸入框中的引用標籤](https://2321552645-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FncZcNlOB9i6fvlH8DYc4%2Fuploads%2FqSUVmnQKFR1FLbsrKVMc%2F06-workspace-reference-tag.png?alt=media)
 
 1. 在輸入框輸入「/」。
 2. 選單會依序列出「工具」「技能」，最後是「提示詞模板」。可以在「/」後面繼續輸入名稱篩選。
@@ -186,13 +218,13 @@ Agent 回覆期間，回覆上方會顯示「執行過程」與目前執行到�
 * **只對這則訊息有效**：下一則訊息要再選一次。一則訊息最多引用 10 個。
 * **送出時會重新檢查權限**：已停用、已刪除或你沒有權限的項目會略過，Agent 會在回覆中告訴你哪些沒有用到。工具只能用已加入這個 Agent 的，引用不會讓 Agent 取得沒有加入的工具。
 
-> 注意：Web App 對話、Agent 設定頁的調適預覽，以及 ProfetAI Skill Builder 接手對話時，輸入「/」只會出現提示詞模板。在 Agent 指令中引用技能與工具的方式，請參照[聊天 Agent - 在指令中引用技能與工具](../agent-zhi-nan/liao-tian-agent.md#zai-zhi-ling-zhong-yin-yong-ji-neng-yu-gong-ju)。
+> 注意：Web App 對話、Agent 設定頁的調適預覽，以及 ProfetAI Skill Builder 接手對話時，輸入「/」只會出現提示詞模板。在 Agent 指令中引用技能與工具的方式，請參照[聊天 Agent - 在指令中引用技能與工具](../../agent-zhi-nan/liao-tian-agent#zai-zhi-ling-zhong-yin-yong-ji-neng-yu-gong-ju "relative-link")。
 
 ### 標註 Agent 與使用者
 
-<figure><img src="../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/UCNx1nyYPG5CQSKtiM2p/image%20(4).png" alt=""><figcaption></figcaption></figure>
 
-在提示輸入區按下「@」鍵，即可顯示 Agent 與其他使用者，後續能通過標註快速建立排程，排程詳細使用方式請移動至 [工作指南>排程](../gong-zuo-zhi-nan/pai-cheng.md)。
+在提示輸入區按下「@」鍵，即可顯示 Agent 與其他使用者，後續能通過標註快速建立排程，排程詳細使用方式請移動至 [工作指南>排程](../gong-zuo-zhi-nan/pai-cheng "relative-link")。
 
 ### 貼上大量文字
 
@@ -200,13 +232,13 @@ Agent 回覆期間，回覆上方會顯示「執行過程」與目前執行到�
 
 送出後，對話中的長篇訊息也會以同樣的卡片方式顯示，點擊卡片即可查看完整內容。
 
-<figure><img src="../.gitbook/assets/image (34).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/z81dLU20XWN0ZG4U9uep/image.png" alt=""><figcaption></figcaption></figure>
 
 ## **上傳檔案進行內容分析**
 
-<figure><img src="../.gitbook/assets/image (81).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/Uw4d9KOs0IUUmLSDbQEd/image%20(81).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (82).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/H4IlWabbW0mqr511dI0p/image%20(82).png" alt=""><figcaption></figcaption></figure>
 
 對話空間允許上傳各種格式的檔案，但檔案成功上傳不代表其中的內容一定能被 Agent 讀取或分析。實際可處理的內容會依所使用的模型能力、檔案格式及檔案內容而定。
 
@@ -217,7 +249,7 @@ Agent 回覆期間，回覆上方會顯示「執行過程」與目前執行到�
 在對話中上傳 `.xlsx`、`.xls`、`.xlsm`、`.xltx`、`.xltm` 或 `.csv` 檔案後，系統會在背景把檔案裡的表格整理成可以計算的資料。詢問加總、平均這類數字問題時，Agent 會對整張表計算後再回答，不會只看前幾列就作答。`.xlsm`、`.xltm` 裡的巨集不會載入，也不會執行。
 
 {% hint style="info" %}
-Agent 需要開啟「檔案處理」才能上傳檔案，請參照[聊天 Agent - 檔案處理](../agent-zhi-nan/liao-tian-agent.md#dang-an-chu-li)。
+Agent 需要開啟「檔案處理」才能上傳檔案，請參照[聊天 Agent - 檔案處理](../../agent-zhi-nan/liao-tian-agent#dang-an-chu-li "relative-link")。
 {% endhint %}
 
 可以請 Agent 計算：
@@ -240,11 +272,11 @@ Agent 需要開啟「檔案處理」才能上傳檔案，請參照[聊天 Agent 
 > * 欄位名稱以數字開頭，或超過 50 欄的表格，無法直接計算。遇到這種表格，Agent 會改用程式讀取原檔；若 Agent 無法執行程式，只會引用檔案上寫的數字，不會自行加總。
 > * 單位不同的表格不會自動合併計算；沒有標示幣別的「元」不會被當成新台幣。
 > * 回答的文字由 Agent 依計算結果撰寫，仍可能抄錯數字。重要的數字，建議點擊「執行過程」確認 Agent 有執行表格計算，並自行核對。
-> * 上傳到知識庫的 Excel 與 CSV 另有不同的處理方式，請參照[管理知識 - Excel 與 CSV 檔案的解析方式](../zhi-shi-ku-zhi-nan/guan-li-zhi-shi.md#excel-dang-an-de-jie-xi-fang-shi)。
+> * 上傳到知識庫的 Excel 與 CSV 另有不同的處理方式，請參照[管理知識 - Excel 與 CSV 檔案的解析方式](../../zhi-shi-ku-zhi-nan/guan-li-zhi-shi#excel-dang-an-de-jie-xi-fang-shi "relative-link")。
 
 ## **聊天對話檔案**
 
-<figure><img src="../.gitbook/assets/image (548).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/GvQ1VsBrpHzsOuC1uHnN/image%20(548).png" alt=""><figcaption></figcaption></figure>
 
 在與 Agent 進行對話時，會涉及兩種檔案。點擊「檔案」圖標內的檔案圖示可進行**檢視**，並依權限執行**下載**或**刪除**等操作：
 
@@ -271,17 +303,17 @@ Agent 需要開啟「檔案處理」才能上傳檔案，請參照[聊天 Agent 
 * **PDF**：以全畫面預覽，操作方式與[知識庫參考的檔案預覽](ai-studio-gong-zuo-kong-jian-1.md#yu-lan-zhi-shi-ku-can-kao-de-dang-an)相同。
 * **其他格式**：目前不提供預覽，眼睛圖示會停用，滑過時顯示「此檔案目前不提供預覽」。
 
-<figure><img src="../.gitbook/assets/conversation-file-panel.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2321552645-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FncZcNlOB9i6fvlH8DYc4%2Fuploads%2FuxZenlTyw3eZzV68lq8I%2Fconversation-file-panel.png?alt=media" alt=""><figcaption></figcaption></figure>
 
 ### 在同個對話中使用已上傳的檔案
 
 使用者可在對話框「參考文件」清單中勾選歷史已上傳檔案，Agent 即可直接重複使用，無需再次上傳。
 
-<figure><img src="../.gitbook/assets/image (545).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/hqPkzKxOuKnp3JhjGkvI/image%20(545).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (546).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/wySA8i3DtcyGP6CCgOWS/image%20(546).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (547).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/euus5ksKdT8NS2tNQuDM/image%20(547).png" alt=""><figcaption></figcaption></figure>
 
 在同一個對話中，可重新選取先前上傳的文件作為參考資料。
 
@@ -298,9 +330,9 @@ Agent 需要開啟「檔案處理」才能上傳檔案，請參照[聊天 Agent 
 
 若要重新取得 Agent 曾經提供的檔案，開啟原本的對話紀錄，直接點擊 Agent 回覆內附的下載連結，不需另外進入檔案清單：
 
-<figure><img src="../.gitbook/assets/image (549).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/wbiaBEouVsCM2KVvq6Bt/image%20(549).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (550).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/NdNG0GsWkw3q9ndf72tn/image%20(550).png" alt=""><figcaption></figcaption></figure>
 
 操作步驟：
 
@@ -355,7 +387,7 @@ Agent 在對話中產生的報告、整理結果或其他工作檔案，也會�
 
 ## 回覆中的引用來源
 
-<figure><img src="../.gitbook/assets/image (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/K9q2MLjcR9KZm1e0RvdE/image.png" alt=""><figcaption></figcaption></figure>
 
 Agent 回覆若引用了外部網頁、知識庫或檔案，回覆中會顯示來源的快速連結，點擊即可開啟來源內容。來源分為以下幾種：
 
@@ -365,7 +397,7 @@ Agent 回覆若引用了外部網頁、知識庫或檔案，回覆中會顯示�
 | 知識庫  | Agent 從知識庫中引用的文件 |
 | 上傳檔案 | 使用者在對話中上傳的檔案     |
 
-知識庫來源能不能點開查看，依 Agent「對話顯示 → 知識庫來源」的設定而定。關閉時引用仍會顯示，但會變成灰色、無法點擊，詳見[聊天 Agent](../agent-zhi-nan/liao-tian-agent.md)。
+知識庫來源能不能點開查看，依 Agent「對話顯示 → 知識庫來源」的設定而定。關閉時引用仍會顯示，但會變成灰色、無法點擊，詳見[聊天 Agent](../agent-zhi-nan/liao-tian-agent "relative-link")。
 
 ### 預覽知識庫參考的檔案 <a href="#yu-lan-zhi-shi-ku-can-kao-de-dang-an" id="yu-lan-zhi-shi-ku-can-kao-de-dang-an"></a>
 
@@ -385,9 +417,9 @@ Agent 回覆若引用了外部網頁、知識庫或檔案，回覆中會顯示�
 > * 預覽和下載的是被引用的那一頁，不是整份原始檔案。
 > * 整份檔案無法顯示時，畫面會顯示「PDF 預覽無法顯示。」，可改用下載查看；只有某一頁無法顯示時，該頁會顯示「這一頁無法顯示。」，其他頁照常。
 
-<figure><img src="../.gitbook/assets/kb-source.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2321552645-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FncZcNlOB9i6fvlH8DYc4%2Fuploads%2Fv4EgYAal5o7IGbrq6Vm6%2Fkb-source.png?alt=media" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kb-preview.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2321552645-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FncZcNlOB9i6fvlH8DYc4%2Fuploads%2F7JbCOM00yRbLGry0XuIb%2Fkb-preview.png?alt=media" alt=""><figcaption></figcaption></figure>
 
 ### 知識庫中的圖片
 
@@ -395,16 +427,16 @@ Agent 回覆若引用了外部網頁、知識庫或檔案，回覆中會顯示�
 
 ## 視覺化回覆
 
-<figure><img src="../.gitbook/assets/visual-response-table.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/4Govm9eqjTvdIHxGogKC/visual-response-table.png" alt=""><figcaption></figcaption></figure>
 
 若 Agent 開啟了「視覺化回覆」，Agent 會依回覆內容以卡片、表格、圖表與流程圖等方式呈現，並套用主題配色，讓資訊更清楚易讀。
 
 * 視覺化回覆需要產生較多的輸出內容，Token 用量與費用會比一般文字回覆略高。
-* 是否開啟由 Agent 的建立者在「對話顯示」中設定，詳見 [聊天 Agent - 視覺化回覆](../agent-zhi-nan/liao-tian-agent.md#shi-jue-hua-hui-fu)。
+* 是否開啟由 Agent 的建立者在「對話顯示」中設定，詳見 [聊天 Agent - 視覺化回覆](../../agent-zhi-nan/liao-tian-agent#shi-jue-hua-hui-fu "relative-link")。
 
 ## **使用配額**
 
-<figure><img src="../.gitbook/assets/image (69).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/ZHR9de9wukIlM2KQUGF8/image%20(69).png" alt=""><figcaption></figcaption></figure>
 
 **使用配額** 區域讓使用者清楚了解在 **AI Studio 工作區** 中使用 AI 模型時的 Token 與成本消耗情況。Token 代表處理的最小資料單位，包括使用者輸入與模型輸出。此功能可幫助使用者即時追蹤與管理使用情況。
 
@@ -422,7 +454,7 @@ Agent 回覆若引用了外部網頁、知識庫或檔案，回覆中會顯示�
 
 若 Agent 的回答符合需求，使用者可以點選回答下方的「讚」按鈕，開啟正向回饋視窗。
 
-<figure><img src="../.gitbook/assets/image (70).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/w4A41AY7kpJ3njiXmjxh/image%20(70).png" alt=""><figcaption></figcaption></figure>
 
 在正向回饋視窗中，使用者可以選擇回饋原因：
 
@@ -439,7 +471,7 @@ Agent 回覆若引用了外部網頁、知識庫或檔案，回覆中會顯示�
 
 若 Agent 的回答未符合需求，使用者可以點選回答下方的「倒讚」按鈕，開啟負向回饋視窗。
 
-<figure><img src="../.gitbook/assets/image (71).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/QnwP0gGez5MYAn7uj2Xr/image%20(71).png" alt=""><figcaption></figcaption></figure>
 
 在負向回饋視窗中，使用者可以選擇回饋原因：
 
@@ -474,9 +506,9 @@ Canvas 適用於需要長時間檢視與調整內容的情境，例如撰寫文�
 
 ### 調用 Canvas
 
-<figure><img src="../.gitbook/assets/image (72).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/UyWqPfzC11b3SaQF1dpE/image%20(72).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (74).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/VVJSn7mgVMpuxftoLXCl/image%20(74).png" alt=""><figcaption></figcaption></figure>
 
 1. 點擊左下角 + 號，選擇 Canvas，功能會出現在輸入框中。
 2. 在聊天視窗中輸入需求，請 AI 產生文件、表格、圖表或其他內容。
@@ -503,9 +535,9 @@ Canvas 適用於需要長時間檢視與調整內容的情境，例如撰寫文�
 
 ### 操作方式
 
-<figure><img src="../.gitbook/assets/image (554).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/ZnQdHCcFZGCa5Md1pEKt/image%20(554).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (555).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/UDHGoJqNRJkadMuY7AFz/image%20(555).png" alt=""><figcaption></figcaption></figure>
 
 1. 在對話輸入框中上傳影音檔案。
 2. 等待檔案上傳完成。
@@ -533,13 +565,13 @@ Canvas 適用於需要長時間檢視與調整內容的情境，例如撰寫文�
 
 語音聽寫功能可協助使用者透過語音輸入文字內容。使用者只需開啟麥克風並開始說話，系統即可將語音內容轉換為文字，減少手動輸入的時間，提升資料填寫或文字輸入的效率。
 
-<figure><img src="../.gitbook/assets/image (61).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/V4OBM1av8ABSVJZM8tri/image%20(61).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (65).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/aDXtr3IjvgAgadUdi1VB/image%20(65).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (66).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/FhNeKv4baGb7iWxttMEc/image%20(66).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (67).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/ncZcNlOB9i6fvlH8DYc4/blobs/xtVbYB4oE8ZWRcHHYvvI/image%20(67).png" alt=""><figcaption></figcaption></figure>
 
 1. 點擊「+」
 2. 選擇「錄音」

@@ -14,7 +14,7 @@
 
 <div align="center" data-with-frame="true"><figure><img src="../.gitbook/assets/image (140).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
-<table><thead><tr><th width="80">項目</th><th width="160">功能名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>知識檢索</td><td>Input 的內容（輸入「/」選擇 query 為使用者的問題）</td></tr><tr><td>2</td><td>知識庫參考</td><td>選擇所需的知識庫</td></tr><tr><td>3</td><td>檢索參數</td><td>參考「測試知識庫-檢索參數設定」</td></tr></tbody></table>
+<table><thead><tr><th width="80">項目</th><th width="160">功能名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>知識檢索</td><td>Input 的內容（輸入「/」選擇 query 為使用者的問題）</td></tr><tr><td>2</td><td>知識庫參考</td><td>選擇所需的知識庫</td></tr><tr><td>3</td><td>檢索參數</td><td>參考<a href="../zhi-shi-ku-zhi-nan/zhi-shi-ku-can-shu-shuo-ming.md">知識庫參數說明</a></td></tr></tbody></table>
 
 ## **LLM**
 

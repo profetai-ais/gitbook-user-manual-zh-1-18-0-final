@@ -9,7 +9,7 @@
 ![個人選單](../.gitbook/assets/01-profile-menu.png)
 
 {% hint style="info" %}
-API 金鑰已從個人選單移至「系統設定 → API 金鑰」，僅 AI Studio 管理員可以使用，操作方式請參照 API 金鑰。
+API 金鑰已從個人選單移至「系統設定 → API 金鑰」，僅 AI Studio 管理員可以使用，操作方式請參照 [API 金鑰](../xi-tong-she-ding-zhi-nan/api-key.md)。
 {% endhint %}
 
 ## 使用者管理

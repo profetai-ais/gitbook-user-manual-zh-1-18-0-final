@@ -274,7 +274,7 @@ Agent 搜尋知識庫且沒有指定資料集時，先用判斷模型挑出這�
 控制通過掃描且確認安全的 Skill 是否自動啟用。
 
 {% hint style="warning" %}
-啟用前請先確認 Skill 掃描規則已正確設定。被判定為高風險的 Skill 不應自動啟用。安全等級的判定方式請參照 Skill－檢視安全等級。
+啟用前請先確認 Skill 掃描規則已正確設定。被判定為高風險的 Skill 不應自動啟用。安全等級的判定方式請參照[技能 - 檢視安全等級](../neng-li-zhi-nan/ji-neng.md#jian-shi-an-quan-deng-ji)。
 {% endhint %}
 
 ### 技能包上傳限制
