@@ -27,12 +27,12 @@ description: 工作管理用於集中管理與追蹤 Agent 執行中的各項工
 
 點擊想要查看的 Task 名稱可打開彈出視窗瀏覽底下的 Job。
 
-![Job 視窗中的重做、繼續與詳細資訊操作](../.gitbook/assets/02-job-actions-retry-start-details-v2.png)
+![Job 視窗中的重試、開始與詳細資訊操作](../.gitbook/assets/02-job-actions-retry-start-details-v2.png)
 
 ![Job 視窗中的暫停與取消操作](../.gitbook/assets/03-job-actions-pause-cancel.png)
 
-<table><thead><tr><th width="101">項目</th><th width="177">名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>重做</td><td>重新執行 Job</td></tr><tr><td>2</td><td>繼續</td><td>繼續 Job 的工作進度</td></tr><tr><td>3</td><td>詳細資訊</td><td>查看詳細資訊</td></tr><tr><td>4</td><td>暫停</td><td>暫停 Job 的工作進度</td></tr><tr><td>5</td><td>取消</td><td>取消這個 Job 的工作任務</td></tr></tbody></table>
+<table><thead><tr><th width="101">項目</th><th width="177">名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>重試</td><td>重新執行 Job</td></tr><tr><td>2</td><td>開始</td><td>繼續 Job 的工作進度</td></tr><tr><td>3</td><td>詳細資訊</td><td>查看詳細資訊</td></tr><tr><td>4</td><td>停止</td><td>暫停 Job 的工作進度</td></tr><tr><td>5</td><td>取消</td><td>取消這個 Job 的工作任務</td></tr></tbody></table>
 
-> 注意：正式環境的 Job 視窗不提供重做、繼續、暫停、取消（項目 1、2、4、5），只能查看詳細資訊。
+> 注意：正式環境的 Job 視窗不提供重試、開始、停止、取消（項目 1、2、4、5），只能查看詳細資訊。
 
 > 注意：清單中的建立者欄位會顯示完整的使用者名稱。

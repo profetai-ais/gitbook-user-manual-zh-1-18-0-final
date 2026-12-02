@@ -71,7 +71,7 @@ Agent API 是用於驗證身分的存取金鑰，讓系統在呼叫 Agent API �
 | **名稱**         | 輸入 Agent API 名稱，方便在清單中辨識用途。                                                                                                                             |
 | **Token 用量歸屬** | 指定透過此 Agent API 呼叫所產生的 Token 用量歸屬。                                                                                                                      |
 | **權限歸屬**       | 指定透過此 Agent API 呼叫 Agent 時套用的使用者權限。                                                                                                                     |
-| **速率限制**       | 開啟後，可在「每分鐘請求上限（RPM）」設定每分鐘允許的請求數。                                                                                                                        |
+| **速率限制**       | 開啟後，可在「每分鐘請求上限 (RPM)」設定每分鐘允許的請求數。                                                                                                                       |
 | **到期日**        | 如有需要，可設定 Agent API 的到期日。到期日當天整天都可以使用，當天 23:59:59 之後才失效；也可以選今天。已過期的 Agent API 仍可開啟編輯：只修改其他欄位時可以照常儲存，但仍維持過期；要繼續使用請把到期日改成今天以後的日期，改成過去的日期會顯示「過期日必須為未來的時間。」。 |
 | **視覺化回覆**      | 預設關閉，可依需要開啟。開啟後，經此 Agent API 取得的回覆可能包含 HTML 標籤，呼叫端需要能渲染 HTML。詳見 [聊天 Agent - 視覺化回覆](liao-tian-agent.md#shi-jue-hua-hui-fu)。                              |
 | **允許分享**       | 開啟後，Agent 可依使用者要求為對話及其中的檔案建立分享連結；連結建立時只有擁有者能開啟。                                                                                                         |
@@ -277,6 +277,8 @@ Content-Type: application/json
 | `metadata`                    | 與事件相關的附加資訊。                                                                               |
 | `metadata.permission_user_id` | 權限歸屬為「依使用者」時必填。本次執行套用這位使用者的權限，這位使用者必須有這個 Agent 的使用權限。                                     |
 | `metadata.usage_user_id`      | Token 用量歸屬為「依使用者」時必填。本次執行的 Token 用量與額度計入這位使用者。可填權限歸屬的使用者、Webhook 建立者，或其他有這個 Agent 使用權限的人。 |
+
+`content` 裡也可以寫 `<@使用者 ID>` 標記 AI Studio 的使用者，規則和 Agent API 相同，詳見 [Agent API 整合的「標記使用者」](agent-api-zheng-he.md#biao-ji-shi-yong-zhe)。
 
 ### 查看 Webhook 處理結果
 

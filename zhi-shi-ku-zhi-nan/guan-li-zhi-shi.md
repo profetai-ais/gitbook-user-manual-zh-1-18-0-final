@@ -26,7 +26,7 @@ description: 點擊知識庫頁面中的知識卡片即可進入設定頁面。
 <figure><img src="../.gitbook/assets/image (25).png" alt=""><figcaption></figcaption></figure>
 
 1. 點選知識庫選單中的「數據集」項目
-2. 點擊畫面靠右上方的「添加」按鈕，選擇「+ 數據集」
+2. 點擊畫面靠右上方的「新增」按鈕，選擇「數據集」
 3. 填寫「名稱」
 4. 視需要填寫「描述」（選填）
    *   **留空**

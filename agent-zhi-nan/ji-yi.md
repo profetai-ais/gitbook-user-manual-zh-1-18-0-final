@@ -28,7 +28,7 @@ description: 記憶功能可協助使用者為 Agent 建立可重複使用的記
 * 你沒有權限查看的對話不會列出，表格下方會顯示「另有 N 個對話因權限無法顯示。」
 * 引用紀錄很多時，只會列出最近的引用，並顯示「引用紀錄較多，只顯示最近的引用。」
 
-> 注意：引用次數和視窗裡的對話可能對不上，甚至次數大於 0、點開却沒有對話。這是因為 1.18.0 之前的引用不會列出，已刪除的對話、被刪除或重新產生的回覆也不會列出。另外，「消息數」只算這個 Agent 的訊息，可能比會話日誌顯示的少。
+> 注意：引用次數和視窗裡的對話可能對不上，甚至次數大於 0、點開卻沒有對話。這是因為 1.18.0 之前的引用不會列出，已刪除的對話、被刪除或重新產生的回覆也不會列出。另外，「消息數」只算這個 Agent 的訊息，可能比會話日誌顯示的少。
 
 ## **Agent 記憶來源** <a href="#agent-ji-yi-lai-yuan" id="agent-ji-yi-lai-yuan"></a>
 
@@ -207,7 +207,7 @@ Agent 記憶來自使用者和這個 Agent 的對話，也可以[手動建立](j
 
 ### **如何確認 Agent 記憶是否被使用**
 
-<img src="../.gitbook/assets/unknown (1).png" alt="" height="312" width="602">
+<figure><img src="../.gitbook/assets/unknown (1).png" alt="" width="602"><figcaption></figcaption></figure>
 
 1. 在測試對話中輸入問題，查看 Agent 的回應紀錄。
 2. 如果出現 PROFETAI\_use\_agent\_memory，表示 Agent 已呼叫記憶功能。

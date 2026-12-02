@@ -90,7 +90,7 @@ MCP 伺服器清單的「來源」欄顯示伺服器是怎麼加進來的：來�
 ![手動新增 MCP 伺服器設定](../.gitbook/assets/mcp-04-external-form.png)
 
 1. 到 MCP 分頁
-2. 點擊添加按鈕，選擇 External
+2. 點擊「新增」，選擇「External」
 3. 填寫伺服器名稱
 4. 填寫端點
 5. 選擇 HTTP 或 SSE 類型

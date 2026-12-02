@@ -42,7 +42,7 @@
 
 <figure><img src="../.gitbook/assets/image (47).png" alt=""><figcaption></figcaption></figure>
 
-1. 在 Agent 清單中，將滑鼠移到要複製的 Agent 上，點擊「複製」。
+1. 在 Agent 清單中，將滑鼠移到要複製的 Agent 列上，點擊「更多」，選擇「複製」。只有對這個 Agent 有編輯權限的人，才看得到「更多」選單。
 2. 確認視窗會自動帶入原 Agent 的名稱，可直接修改成新的名稱，方便與原本的 Agent 區分。
 3. 點擊確認後建立複製的 Agent；點擊取消則不會建立。
 
