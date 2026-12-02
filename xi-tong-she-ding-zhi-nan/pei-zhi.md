@@ -297,7 +297,7 @@ Agent 搜尋知識庫且沒有指定資料集時，先用判斷模型挑出這�
 
 工作設定用於管理排程規則。
 
-![配置－工作分頁](../.gitbook/assets/configuration-work.png)
+![配置－工作分頁](../.gitbook/assets/11_pei-zhi_work-ai-cron.png)
 
 ### AI Cron 設定
 

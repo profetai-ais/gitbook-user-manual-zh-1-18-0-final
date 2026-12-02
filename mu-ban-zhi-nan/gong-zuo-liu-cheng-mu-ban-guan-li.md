@@ -34,6 +34,8 @@
 
 不想自己拉節點時，可以用對話請 Workflow Builder 幫你畫流程。
 
+<figure><img src="../.gitbook/assets/14_gong-zuo-liu-cheng-mu-ban-guan-li_with-agent.png" alt=""><figcaption></figcaption></figure>
+
 1. 點擊右上角「新增」按鈕，選擇「透過 Agent」。
 2. 系統會先建立一個空白流程（名稱為「Workflow」加上建立時間，之後可以改名），開啟編輯器並打開 Workflow Builder 面板。
 3. 在面板描述你想做的流程，確認 AI 畫好的內容後，點擊工具列的「儲存」。

@@ -30,6 +30,6 @@ API 金鑰已從個人選單移至「系統設定 → API 金鑰」，僅 AI Stu
 
 點擊畫面右側欄的用戶管理，可打開管理介面。使用者可在管理介面綁定第三方登入帳號（例如 Google、Microsoft Entra ID），以及重設密碼。
 
-<figure><img src="../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/04a_ge-ren-she-ding-gai-yao_user-menu.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (24).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/04b_ge-ren-she-ding-gai-yao_user-management_dmid-hidden.png" alt=""><figcaption></figcaption></figure>

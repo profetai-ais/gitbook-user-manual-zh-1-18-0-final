@@ -6,11 +6,9 @@ description: 進入工作空間後，畫面主要分為左側導覽區與右側�
 
 ## 頁面導覽
 
-<figure><img src="../.gitbook/assets/image (53).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/08_ai-studio-gong-zuo-kong-jian_page-nav.png" alt=""><figcaption></figcaption></figure>
 
-<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>探索</td><td>顯示公開提供給使用者瀏覽與使用的 Agent</td></tr><tr><td>2</td><td>我的 Agent</td><td>顯示使用者個人建立的所有公開與非公開的 Agent</td></tr><tr><td>3</td><td>選擇標籤</td><td>依照符合全部/符合任一的類型進行標籤篩選</td></tr><tr><td>4</td><td>搜尋框</td><td>輸入關鍵字搜尋 Agent 的名稱或描述</td></tr><tr><td>5</td><td>我的最愛</td><td>自己建立的資料夾，可以把 Agent 與對話加進資料夾整理分類</td></tr><tr><td>6</td><td>近期 Agent</td><td>快速開啟最近使用過的 Agent</td></tr><tr><td>7</td><td>對話</td><td>快速返回先前的對話紀錄</td></tr></tbody></table>
-
-> 注意：有獨立模式的排程時，左側選單最上方還會多一個「排程」區塊，放這些排程每次執行的結果，詳見[排程 - 在工作空間查看執行結果](../gong-zuo-zhi-nan/pai-cheng.md)。
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>探索</td><td>顯示公開提供給使用者瀏覽與使用的 Agent</td></tr><tr><td>2</td><td>我的 Agent</td><td>顯示使用者個人建立的所有公開與非公開的 Agent</td></tr><tr><td>3</td><td>選擇標籤</td><td>依照符合全部/符合任一的類型進行標籤篩選</td></tr><tr><td>4</td><td>搜尋框</td><td>輸入關鍵字搜尋 Agent 的名稱或描述</td></tr><tr><td>5</td><td>我的最愛</td><td>自己建立的資料夾，可以把 Agent 與對話加進資料夾整理分類</td></tr><tr><td>6</td><td>近期 Agent</td><td>快速開啟最近使用過的 Agent</td></tr><tr><td>7</td><td>對話</td><td>快速返回先前的對話紀錄</td></tr><tr><td>8</td><td>排程資料夾</td><td>有獨立模式的排程時，左側選單最上方還會多一個「排程」區塊，放這些排程每次執行的結果，詳見<a href="../gong-zuo-zhi-nan/pai-cheng.md">排程 - 在工作空間查看執行結果</a>。</td></tr></tbody></table>
 
 ## Agent 卡片
 

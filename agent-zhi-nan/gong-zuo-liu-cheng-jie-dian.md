@@ -28,6 +28,8 @@
 
 需要讓後續節點直接使用 LLM 回答中的某個值（例如分數、是否通過）時，可以在 LLM 設定面板最下方的「結構化輸出」定義欄位。定義欄位後，模型會以 JSON 輸出這些欄位，下游節點可依類型引用各欄位，例如用變數節點累加 Number 欄位。
 
+<figure><img src="../.gitbook/assets/02_gong-zuo-liu-cheng-jie-dian_llm-structured-output.png" alt=""><figcaption></figcaption></figure>
+
 1. 點擊「結構化輸出」右側的「＋」新增欄位。
 2. 輸入「欄位名稱」，選擇類型（String、Number 或 Boolean），並在「描述」說明這個欄位要放什麼內容。描述會一起交給模型參考，可以不填。
 3. 在後續節點輸入「/」，即可在這個 LLM 節點底下選用各欄位，例如「LLM 名稱.{score}」。
@@ -66,7 +68,7 @@ Response Node 用於定義 **Agent 的最終輸出內容**，負責將流程中�
 
 擷取、儲存或轉換前一步驟的數值，以供後續節點使用。
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (144).png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/01_gong-zuo-liu-cheng-jie-dian_variable.png" alt=""><figcaption></figcaption></figure></div>
 
 設定面板的「更新列」中，每一列更新一個變數，一個變數節點可以一次更新多個變數。點擊「更新列」右側的「＋」可以新增一列；每一列右上角可以上移、下移或刪除該列（只剩一列時無法刪除）。
 
@@ -93,7 +95,7 @@ Response Node 用於定義 **Agent 的最終輸出內容**，負責將流程中�
 
 在流程中檢查並限制內容，可依設定進行阻擋或遮罩，以降低個人資料外洩、資訊安全與內容合規風險。
 
-<figure><img src="../.gitbook/assets/workflow-guardrails-node-panel.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/03_gong-zuo-liu-cheng-jie-dian_guardrails.png" alt=""><figcaption></figcaption></figure>
 
 <table><thead><tr><th width="80">項目</th><th width="160">功能名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>配置變數</td><td>輸入/以配置變數</td></tr><tr><td>2</td><td>LLM 評估模型</td><td>所有由模型判斷的規則（越獄攻擊、不當內容、主題一致性、自定義提示詞）共用的模型，可選對話模型、內容安全模型或判斷模型。啟用了這類規則卻沒有選模型時，執行到這個節點會失敗</td></tr><tr><td>3</td><td>阻擋/遮罩</td><td>選擇護欄運作的模式</td></tr><tr><td>4</td><td>類別</td><td>依照不同的類型選擇阻擋/遮罩的內容</td></tr></tbody></table>
 

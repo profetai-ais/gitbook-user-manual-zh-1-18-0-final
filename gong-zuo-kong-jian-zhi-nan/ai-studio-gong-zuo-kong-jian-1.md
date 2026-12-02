@@ -86,7 +86,7 @@ description: 對話空間是使用者與 Agent 互動的地方。
 
 可以把整段對話分享給其他人查看。對方開啟連結後只能檢視對話內容（唯讀），無法在這段對話中繼續提問，這段對話也不會出現在對方的對話清單中。
 
-<figure><img src="../.gitbook/assets/share-conversation.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/05_ai-studio-gong-zuo-kong-jian-1_share-conversation.png" alt=""><figcaption></figcaption></figure>
 
 1. 將滑鼠移到左側的對話上，點擊「…」選單，選擇「分享」。
 2. 在「分享對話」視窗設定存取權限與到期日。
@@ -565,6 +565,10 @@ Canvas 適用於需要長時間檢視與調整內容的情境，例如撰寫文�
 ### 分享 Canvas
 
 Canvas 裡的內容可以分享給其他人，對方用瀏覽器開啟連結即可查看。
+
+<figure><img src="../.gitbook/assets/15a_ai-studio-gong-zuo-kong-jian-1_canvas-share-button.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/15b_ai-studio-gong-zuo-kong-jian-1_canvas-share-dialog.png" alt=""><figcaption></figcaption></figure>
 
 1. 在右側 Canvas 工作區上方，點擊分享按鈕。
 2. 設定存取權限與到期日後，點擊「發布」，再複製分享連結傳給要查看的人。

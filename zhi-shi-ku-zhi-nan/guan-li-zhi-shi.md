@@ -19,11 +19,9 @@ description: 點擊知識庫頁面中的知識卡片即可進入設定頁面。
 
 ### 手動新增
 
-<figure><img src="../.gitbook/assets/image (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/09a_guan-li-zhi-shi_add-dataset-menu.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (23).png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/image (25).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/09b_guan-li-zhi-shi_create-dataset-form.png" alt=""><figcaption></figcaption></figure>
 
 1. 點選知識庫選單中的「數據集」項目
 2. 點擊畫面靠右上方的「新增」按鈕，選擇「數據集」

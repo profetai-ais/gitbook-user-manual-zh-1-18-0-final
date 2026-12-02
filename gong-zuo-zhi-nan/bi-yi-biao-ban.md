@@ -500,7 +500,7 @@ Artifact 頁面中有數值型的數字卡時，可以為每一張數字卡各�
 
 ### 釘選到儀表板
 
-<figure><img src="../.gitbook/assets/clipboard (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/10_bi-yi-biao-ban_pin-dashboard.png" alt=""><figcaption></figcaption></figure>
 
 **在對話中釘選整頁**
 
