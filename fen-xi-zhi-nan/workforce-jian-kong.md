@@ -46,12 +46,7 @@ Agent 的設定變更後，系統會立即重新判斷其所屬類型。
 | **名額上限** | 依客戶 License 決定的最大同時執行名額。         |
 | **剩餘名額** | 依當下使用情況，目前仍可啟動工作的執行名額。           |
 
-* 授權中沒有 Assistant 或 Workforce 名額時，該類型的卡片只會顯示「此功能未包含在授權內」，不會顯示使用率與名額。這代表合約沒有包含這項功能，不是名額已經用完。
 * 授權不限名額時，「名額上限」顯示「不限」，「剩餘名額」顯示「∞」。
-
-{% hint style="warning" %}
-**待補圖**：分析 → Workforce 監控，授權沒有 Workforce 名額的環境，標註 1 Workforce 卡片上的「This feature is not included in the license」
-{% endhint %}
 
 當剩餘名額為 0 時，代表目前名額皆在使用中。支援排隊的工作會先進入 `Queued`，待前方工作結束並釋出名額後，再自動開始執行；排隊屬於正常的等待狀態，並不代表執行失敗。
 
@@ -72,32 +67,19 @@ Agent 的設定變更後，系統會立即重新判斷其所屬類型。
 
 ### 執行中
 
-{% hint style="warning" %}
-**待補圖**：分析 → Workforce 監控，捲到下方「Activity」的「Running」區塊，有 5 張以上執行中的卡片。標註 1 已執行時間、2「Stop execution」按鈕、3 執行通道圖示、4 Agent 名稱、5 問題摘要、6 來源與開始時間、7 翻頁按鈕
-{% endhint %}
+<figure><img src="../.gitbook/assets/image (104).png" alt=""><figcaption></figcaption></figure>
 
 正在執行的工作以卡片顯示，最近開始的排在前面。一頁顯示 5 張，超過時可用下方的左右按鈕翻頁。
 
-<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>已執行時間</td><td>這筆工作取得名額到現在經過的時間，例如「2 分 15 秒」，會持續往上計時</td></tr><tr><td>2</td><td>中止執行</td><td>停止這筆工作並歸還名額，詳見下方「中止執行與移至隊首」</td></tr><tr><td>3</td><td>執行通道</td><td>以圖示區分這筆工作使用 Assistant 或 Workforce 名額，將滑鼠移到圖示上會顯示通道名稱</td></tr><tr><td>4</td><td>Agent 名稱</td><td>執行這筆工作的 Agent。將滑鼠移上去會顯示完整名稱與執行識別碼</td></tr><tr><td>5</td><td>問題摘要</td><td>對話的標題與使用者輸入的摘要。系統管理員在 <strong>系統設定 → 配置 → 系統設定</strong> 開啟「併發槽卡片內容」後才會顯示</td></tr><tr><td>6</td><td>來源與開始時間</td><td>這筆工作從哪個管道發起，例如聊天、WebApp、Agent API、排程或工作流程，以及開始執行的時間</td></tr><tr><td>7</td><td>翻頁</td><td>執行中的工作超過 5 筆時出現</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>已執行時間</td><td>這筆工作取得名額到現在經過的時間，例如「2 分 15 秒」，會持續往上計時</td></tr><tr><td>2</td><td>中止執行</td><td>停止這筆工作並歸還名額，詳見下方「中止執行與移至隊首」</td></tr><tr><td>3</td><td>執行通道</td><td>以圖示區分這筆工作使用 Assistant 或 Workforce 名額，將滑鼠移到圖示上會顯示通道名稱</td></tr><tr><td>4</td><td>Agent 名稱</td><td>執行這筆工作的 Agent。將滑鼠移上去會顯示完整名稱與執行識別碼</td></tr><tr><td>5</td><td>問題摘要</td><td>對話的標題與使用者輸入的摘要。系統管理員在 <strong>系統設定 → 配置 → 系統設定</strong> 開啟「併發槽卡片內容」後才會顯示</td></tr><tr><td>6</td><td>來源與開始時間</td><td>這筆工作從哪個管道發起，例如聊天、WebApp、Agent API、排程或工作流程，以及開始執行的時間</td></tr></tbody></table>
 
 ### 排隊中
 
-{% hint style="warning" %}
-**待補圖**：分析 → Workforce 監控，捲到下方「Queued」表格，有 2 筆以上排隊中的工作，滑鼠移到第 2 列。標註 1 搜尋欄、2 篩選與重新整理、3「Queue Position」欄、4「Runtime Lane」欄、5 列尾的「Stop execution」與「Move to front」按鈕
-{% endhint %}
+<figure><img src="../.gitbook/assets/image (105).png" alt=""><figcaption></figcaption></figure>
 
 排隊中的工作以表格列出，依執行通道與佇列順位排列。
 
-| 欄位      | 說明                                        |
-| ------- | ----------------------------------------- |
-| 佇列順位    | 這筆工作在佇列中的順位，1 代表下一個取得名額                   |
-| 執行通道    | 使用 Assistant 或 Workforce 名額               |
-| 名稱      | 執行這筆工作的 Agent                             |
-| 問題摘要    | 對話的標題。只有開啟「併發槽卡片內容」、而且有資料時才會出現這一欄         |
-| 來源      | 這筆工作從哪個管道發起，例如聊天、WebApp、Agent API、排程或工作流程 |
-| 使用者     | 送出這筆工作的使用者                                |
-| 入隊時間    | 開始排隊的時間                                   |
-| 執行節點 ID | 系統採多節點部署、而且排隊的工作分散在不同節點時才會出現              |
+<table data-search="false"><thead><tr><th>欄位</th><th>說明</th></tr></thead><tbody><tr><td>佇列順位</td><td>這筆工作在佇列中的順位，1 代表下一個取得名額</td></tr><tr><td>執行通道</td><td>使用 Assistant 或 Workforce 名額</td></tr><tr><td>名稱</td><td>執行這筆工作的 Agent</td></tr><tr><td>問題摘要</td><td>對話的標題。只有開啟「併發槽卡片內容」、而且有資料時才會出現這一欄</td></tr><tr><td>來源</td><td>這筆工作從哪個管道發起，例如聊天、WebApp、Agent API、排程或工作流程</td></tr><tr><td>使用者</td><td>送出這筆工作的使用者</td></tr><tr><td>入隊時間</td><td>開始排隊的時間</td></tr><tr><td>執行節點 ID</td><td>系統採多節點部署、而且排隊的工作分散在不同節點時才會出現</td></tr></tbody></table>
 
 * 可以在搜尋欄輸入 Agent 名稱、使用者或執行通道搜尋，也可以用篩選器依欄位篩選。
 * 點擊重新整理可立即更新清單。

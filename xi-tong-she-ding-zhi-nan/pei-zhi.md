@@ -305,7 +305,7 @@ Agent 搜尋知識庫且沒有指定資料集時，先用判斷模型挑出這�
 
 ## 能力
 
-能力設定用於管理技能的掃描、啟用、上傳限制、Sandbox 檔案工具、Skill Builder、Workflow Builder 與資安審查 Agent 使用的模型、dMID 工具風險驗證，以及 A2A 的對外網址、允許連線的主機與 Agent Card 建議。
+能力設定用於管理技能的掃描、啟用、上傳限制、Sandbox 檔案工具、Skill Builder 與 Workflow Builder 使用的模型、dMID 工具風險驗證，以及 A2A 的對外網址、允許連線的主機與 Agent Card 建議。
 
 ![配置－能力分頁](../.gitbook/assets/configuration-capability.png)
 
@@ -340,10 +340,6 @@ Agent 搜尋知識庫且沒有指定資料集時，先用判斷模型挑出這�
 ### Workflow Builder 模型
 
 設定 Workflow Builder Agent 使用的模型。Workflow Builder 的用法詳見[工作流程](../agent-zhi-nan/bian-ji-gong-zuo-liu-cheng.md)。
-
-### 資安審查模型
-
-設定資安審查 Agent 使用的模型，只能選已啟用的對話模型。預設為系統預設聊天模型；選的模型被停用或刪除時，會改用預設聊天模型。資安審查 Agent 的用法詳見[對話監控 - 用資安審查 Agent 產出風險對話報告](../fen-xi-zhi-nan/dui-hua-jian-kong.md#zi-an-shen-cha-agent)。
 
 ### 技能掃描設定
 
