@@ -68,6 +68,8 @@ _字段_ 可視為提示詞中的變數，讓使用者依實際場景提供提�
 > * 儲存成功後暫存會自動清除，再開啟時不會詢問。
 > * 若暫存之後有其他人儲存了新版本，詢問視窗會多一行提醒：還原後再儲存，會覆蓋對方的更新。
 
+記憶、資料來源的 AI 指示、配置頁的提示詞欄位也會用同樣的方式自動暫存，詳見[AI Studio 介面基礎介紹 - 長文字自動暫存](../ru-men-zhi-nan/ji-chu-jie-mian-jie-shao.md#chang-wen-zi-zi-dong-zan-cun)。
+
 ## 上傳提示詞模板
 
 ![從裝置上傳提示詞模板入口](../.gitbook/assets/06-import-prompt-entry.png)

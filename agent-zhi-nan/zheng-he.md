@@ -39,6 +39,8 @@ Agent 可以嵌入到網頁中以提供問答服務，如下所示：
 
 建立完成的 Web App 會顯示於清單中，可查看其啟用狀態、名稱、建立者、最後修改時間、到期日與描述。
 
+點擊清單工具列的篩選，可以依啟用狀態、名稱、建立者、修改日期或到期日篩選。
+
 * 綠色狀態表示 Web App 已啟用。
 * 將滑鼠移到 Web App 列上，可使用「呼叫紀錄」、「編輯」、「設定到期日」與「刪除」功能。
 * 點擊 Web App 名稱可開啟詳細資訊頁面：
@@ -62,16 +64,16 @@ Agent API 是用於驗證身分的存取金鑰，讓系統在呼叫 Agent API �
 3. 點擊右上角的「創建」。
 4. 完成下列設定：
 
-| 設定             | 說明                                                                                                                         |
-| -------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| **Agent ID**   | 系統自動帶入目前 Agent 的 ID，無法修改。                                                                                                  |
-| **名稱**         | 輸入 Agent API 名稱，方便在清單中辨識用途。                                                                                                |
-| **Token 用量歸屬** | 指定透過此 Agent API 呼叫所產生的 Token 用量歸屬。                                                                                         |
-| **權限歸屬**       | 指定透過此 Agent API 呼叫 Agent 時套用的使用者權限。                                                                                        |
-| **Rate Limit** | 開啟後，可在「每分鐘請求上限（RPM）」設定每分鐘允許的請求數。                                                                                           |
-| **到期日**        | 如有需要，可設定 Agent API 的到期日。到期日當天整天都可以使用，當天 23:59:59 之後才失效；也可以選今天。                                                             |
-| **視覺化回覆**      | 預設關閉，可依需要開啟。開啟後，經此 Agent API 取得的回覆可能包含 HTML 標籤，呼叫端需要能渲染 HTML。詳見 [聊天 Agent - 視覺化回覆](liao-tian-agent.md#shi-jue-hua-hui-fu)。 |
-| **允許分享**       | 開啟後，Agent 可依使用者要求為對話及其中的檔案建立分享連結；連結建立時只有擁有者能開啟。                                                                            |
+| 設定             | 說明                                                                                                                                                      |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Agent ID**   | 系統自動帶入目前 Agent 的 ID，無法修改。                                                                                                                               |
+| **名稱**         | 輸入 Agent API 名稱，方便在清單中辨識用途。                                                                                                                             |
+| **Token 用量歸屬** | 指定透過此 Agent API 呼叫所產生的 Token 用量歸屬。                                                                                                                      |
+| **權限歸屬**       | 指定透過此 Agent API 呼叫 Agent 時套用的使用者權限。                                                                                                                     |
+| **Rate Limit** | 開啟後，可在「每分鐘請求上限（RPM）」設定每分鐘允許的請求數。                                                                                                                        |
+| **到期日**        | 如有需要，可設定 Agent API 的到期日。到期日當天整天都可以使用，當天 23:59:59 之後才失效；也可以選今天。已過期的 Agent API 仍可開啟編輯：只修改其他欄位時可以照常儲存，但仍維持過期；要繼續使用請把到期日改成今天以後的日期，改成過去的日期會顯示「過期日必須為未來的時間。」。 |
+| **視覺化回覆**      | 預設關閉，可依需要開啟。開啟後，經此 Agent API 取得的回覆可能包含 HTML 標籤，呼叫端需要能渲染 HTML。詳見 [聊天 Agent - 視覺化回覆](liao-tian-agent.md#shi-jue-hua-hui-fu)。                              |
+| **允許分享**       | 開啟後，Agent 可依使用者要求為對話及其中的檔案建立分享連結；連結建立時只有擁有者能開啟。                                                                                                         |
 
 Token 用量歸屬與權限歸屬均提供以下選項：
 
@@ -99,17 +101,22 @@ API 金鑰可用來呼叫對應的 Agent，應視為敏感資訊妥善保管，�
 
 ### 管理 Agent API
 
-建立完成的 Agent API 會顯示於清單中，可查看其啟用狀態、名稱與 API 金鑰（僅顯示部分字元）。
+<figure><img src="../.gitbook/assets/agent-api-expired-key.png" alt=""><figcaption></figcaption></figure>
+
+建立完成的 Agent API 會顯示於清單中，可查看其啟用狀態、名稱、到期日與 API 金鑰（僅顯示部分字元）。
 
 * 綠色狀態表示 Agent API 已啟用。
+* 過了到期日的 Agent API 狀態會變成灰色，滑鼠移到狀態上會顯示「已過期」，這時呼叫會被拒絕。即使原本是停用的，過期後也會顯示「已過期」。
+* 點擊清單工具列的篩選，可以依啟用狀態、名稱或到期日篩選。已過期的 Agent API 歸在「停用」。
+* 將滑鼠移到 Agent API 列上，可使用「呼叫紀錄」、「編輯」與「刪除」功能。「呼叫紀錄」可查看這支 Agent API 每次被呼叫的狀態、請求時間與使用者，並可依狀態、請求時間、名稱、Token 用量歸屬或權限歸屬篩選。
 
 ### 複製 Endpoint
 
 Endpoint 是 Agent API 的服務入口位置（URL）。系統會將 API 請求送往此位置以執行對應的功能。請依使用情境選擇正確的 Endpoint（例如測試環境或正式環境），避免將請求送往錯誤環境或導致連線失敗。
 
-Endpoint 的複製按鈕位於搜尋框旁邊，點擊複製按鈕即可複製 URL。請留意複製 URL 時所在的環境。
-
 <figure><img src="../.gitbook/assets/image (199).png" alt=""><figcaption></figcaption></figure>
+
+Endpoint 的複製按鈕位於搜尋框旁邊，點擊複製按鈕即可複製 URL。請留意複製 URL 時所在的環境。
 
 ### 代指定使用者呼叫 <a href="#dai-zhi-ding-shi-yong-zhe-hu-jiao" id="dai-zhi-ding-shi-yong-zhe-hu-jiao"></a>
 
@@ -206,7 +213,8 @@ Webhook 金鑰可用來呼叫對應的 Agent，應視為敏感資訊妥善保管
 建立完成的 Webhook 會顯示於清單中，可查看其啟用狀態、名稱、建立者與最後修改時間。
 
 * 綠色狀態表示 Webhook 已啟用。
-* 將滑鼠移到 Webhook 列上，可開啟「呼叫紀錄」查看外部系統的呼叫情形。
+* 點擊清單工具列的篩選，可以依啟用狀態、名稱、建立者或修改日期篩選。
+* 將滑鼠移到 Webhook 列上，可開啟「呼叫紀錄」查看外部系統的呼叫情形，並可依狀態、請求時間、名稱、Token 用量歸屬或權限歸屬篩選。
 * 點擊 Webhook 名稱，可開啟詳細資訊並查看「請求」與「回應」規格。
 
 ### 傳送事件至 Agent
@@ -349,15 +357,17 @@ GET /v1/agent-webhooks/{webhookId}/events/{eventId}
 
 <table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>整合</td><td>Agent 設定頁左側的最後一個圖示</td></tr><tr><td>2</td><td>A2A 分頁</td><td>與 Web App、Agent API、Webhook 並列</td></tr><tr><td>3</td><td>建立</td><td>替這個 Agent 建立一個對外公開的 A2A 入口。同一個 Agent 可以建立多個入口，例如給不同的合作夥伴各用一組驗證</td></tr><tr><td>4</td><td>⋮ 更多</td><td>查看這個 Agent 所有 A2A 入口合在一起的呼叫紀錄</td></tr><tr><td>5</td><td>已公開的入口</td><td>「端點」就是要交給對方的網址；「版本」是目前上線的發布版本</td></tr></tbody></table>
 
+點擊清單工具列的篩選，可以依啟用狀態、名稱、建立者、端點、版本或修改日期篩選。
+
 ### 建立 A2A 公開入口
+
+<figure><img src="../.gitbook/assets/B02-create-public-entry.png" alt=""><figcaption></figcaption></figure>
 
 1. 點擊「建立」。
 2. 點擊左下角「自動生成」，讓 AI 先擬好名稱、描述與技能範例，再自行修改。也可以全部手動填寫。
 3. 選擇驗證方式。
 4. 點擊「建立」，系統會同時發布。選擇 API Key 時，畫面會跳出只顯示一次的金鑰視窗。
 5. 把清單上的「端點」與金鑰交給對方。
-
-<figure><img src="../.gitbook/assets/B02-create-public-entry.png" alt=""><figcaption></figcaption></figure>
 
 <table data-search="false"><thead><tr><th width="90">項目</th><th width="157">欄位</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>名稱、描述</td><td>對方看到的名稱與介紹，會寫進 Agent Card。描述要寫清楚這個 Agent 能做什麼、不能做什麼，對方的 Agent 會依這段內容判斷要不要找它幫忙。點擊右側地球按鈕可設定多國語言</td></tr><tr><td>2</td><td>技能範例</td><td>左邊是技能代號，右邊是範例提問，最多 5 筆</td></tr><tr><td>3</td><td>驗證方式</td><td>對方呼叫時要帶的憑證，詳見下方「驗證方式」</td></tr><tr><td>4</td><td>自動生成</td><td>讓 AI 依這個 Agent 的工具、知識庫與技能填寫項目 1、2，約需等待 20～30 秒，產生後仍可手動修改</td></tr><tr><td>5</td><td>建立</td><td>建立的同時就會發布，對外立即生效</td></tr></tbody></table>
 
@@ -408,7 +418,7 @@ GET /v1/agent-webhooks/{webhookId}/events/{eventId}
 * 清單右上角「⋮」→「呼叫紀錄」：查看這個 Agent 所有 A2A 入口的紀錄。
 * 每一列的「呼叫紀錄」：只看該入口的紀錄。
 
-<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">欄位</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>工具列</td><td>調整顯示欄位、重新整理，或依狀態、時間篩選</td></tr><tr><td>2</td><td>狀態</td><td>處理中、已完成、失敗或拒絕。「拒絕」多半是驗證沒有通過</td></tr><tr><td>3</td><td>呼叫者</td><td>對方使用哪種驗證方式呼叫</td></tr><tr><td>4</td><td>執行時長</td><td>從收到請求到回覆完成的時間</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">欄位</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>工具列</td><td>調整顯示欄位、重新整理，或篩選紀錄。可依狀態、請求時間、呼叫者、執行時長篩選；從清單右上角「⋮」開啟時，還可依入口名稱篩選。執行時長以毫秒輸入</td></tr><tr><td>2</td><td>狀態</td><td>處理中、已完成、失敗或拒絕。「拒絕」多半是驗證沒有通過</td></tr><tr><td>3</td><td>呼叫者</td><td>對方使用哪種驗證方式呼叫</td></tr><tr><td>4</td><td>執行時長</td><td>從收到請求到回覆完成的時間</td></tr></tbody></table>
 
 將滑鼠移到某一列，點擊右側的「檢視對話」，可開啟這次呼叫的完整問答：
 

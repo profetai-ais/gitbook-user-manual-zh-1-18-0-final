@@ -103,10 +103,10 @@ Workflow Builder 是內建的 AI 助手，可以用對話請它建立新流程�
 
 ### 開啟 Workflow Builder
 
+![Workflow Builder 編輯介面](../.gitbook/assets/16-workflow-builder-editor.png)
+
 * **修改既有流程**：在工作流程編輯器的工具列點擊 Workflow Builder 按鈕，右側會開啟「Workflow Builder」面板。
 * **建立新流程**：在 [工作流程模板](../mu-ban-zhi-nan/gong-zuo-liu-cheng-mu-ban-guan-li.md) 列表點擊「新增」，選擇「透過 Agent」。系統會先建立一個空白流程，並自動開啟 Workflow Builder。若離開時流程仍是空白、也沒有和 Workflow Builder 對話過，這個空白流程會自動刪除。
-
-![Workflow Builder 編輯介面](../.gitbook/assets/16-workflow-builder-editor.png)
 
 ### 用對話建立或修改流程
 
@@ -135,21 +135,6 @@ Workflow Builder 是內建的 AI 助手，可以用對話請它建立新流程�
 > * AI 改過圖但還沒儲存時，工具列中間會顯示「草稿・未儲存」。這時離開頁面，系統會詢問是否先儲存，不會自動儲存。
 > * 儲存前若 AI 的檢查還有問題，會顯示「AI 的檢查還有 N 個問題」，可以先請 Workflow Builder 修正，或仍要儲存。
 > * Agent 的工作流程儲存後會直接生效。AI 改過圖、還沒用「測試預覽」試跑時，工具列會顯示「尚未試跑」，按儲存時會再確認一次。
-
-### 在對話中使用 Workflow Builder
-
-在工作空間的一般對話中，也可以請 Workflow Builder 接手，邊聊邊做流程，做好後存成工作流程模板。
-
-![Workflow Builder 編輯器與流程草稿](../.gitbook/assets/workflow-builder.png)
-
-1. 在對話輸入框輸入「@」，選擇「Workflow Builder」，描述要做的流程後送出。之後這段對話的訊息都會交給 Workflow Builder。
-2. 每次 AI 改完流程，回覆下方會出現流程草稿卡（「草稿 - 版本 N」）。點擊卡片，右側會開啟流程草稿，可以直接查看或手動修改，改完點擊「儲存草稿」存成新版本。
-3. 需要試跑時，在流程草稿的工具列開啟測試預覽，輸入使用者會問的話，確認流程的回答。
-4. 確認沒問題後，點擊「儲存為 Workflow」存成工作流程模板。存好後 Workflow Builder 會把對話交還給原本的 Agent。
-
-* 要提前結束時，點擊輸入框上方接手狀態列的「結束」。閒置超過 24 小時也會自動交還給原 Agent。
-* 同一段對話一次只能有一個 Builder 接手（Skill Builder 或 Workflow Builder）。
-* Workflow Builder 不會讀取原本 Agent 的設定（指令、模型、技能、工具、知識庫）。想把現有 Agent 改成流程時，請直接描述流程要做什麼。
 
 ## 多條連線與回接
 

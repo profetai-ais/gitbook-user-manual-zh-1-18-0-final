@@ -46,9 +46,9 @@ description: 本頁面將介紹各個模組的權限功能說明。
 
 透過將使用者、群組或組織指派給資料集，管理員可以控制哪些使用者可以在其他功能（例如代理設定、測試或其他基於知識的功能）中使用該資料集。
 
-儲存權限設定後，選定的使用者、群組或組織將能夠在受支援的功能中存取和使用該資料集。
-
 <figure><img src="../.gitbook/assets/image (598).png" alt=""><figcaption></figcaption></figure>
+
+儲存權限設定後，選定的使用者、群組或組織將能夠在受支援的功能中存取和使用該資料集。
 
 ## **技能模組權限**
 
@@ -66,7 +66,7 @@ description: 本頁面將介紹各個模組的權限功能說明。
 
 <figure><img src="../.gitbook/assets/image (600).png" alt=""><figcaption></figcaption></figure>
 
-<table data-full-width="true"><thead><tr><th>角色</th><th>技能管理者</th><th>技能編輯者</th><th>技能使用者</th></tr></thead><tbody><tr><td><strong>說明</strong></td><td>擁有完整的技能控制權</td><td>可協助管理技能的內容調整</td><td>僅能讀取技能的角色</td></tr><tr><td><strong>可在 Agent 新增技能</strong></td><td>O</td><td>O</td><td>O</td></tr><tr><td><strong>在技能清單檢視技能</strong></td><td>O</td><td>O</td><td>X</td></tr><tr><td><strong>設定技能成員</strong></td><td>O</td><td>O</td><td>X</td></tr><tr><td><strong>編輯技能</strong></td><td>O</td><td>O</td><td>X</td></tr><tr><td><strong>刪除技能</strong></td><td>O</td><td>X</td><td>X</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th>角色</th><th>技能管理者</th><th>技能編輯者</th><th>技能使用者</th></tr></thead><tbody><tr><td><strong>說明</strong></td><td>擁有完整的技能控制權</td><td>可協助管理技能的內容調整</td><td>僅能讀取技能的角色</td></tr><tr><td><strong>可在 Agent 新增技能</strong></td><td>O</td><td>O</td><td>O</td></tr><tr><td><strong>在技能清單檢視技能</strong></td><td>O</td><td>O</td><td>X</td></tr><tr><td><strong>設定技能成員</strong></td><td>O</td><td>O</td><td>X</td></tr><tr><td><strong>編輯技能</strong></td><td>O</td><td>O</td><td>X</td></tr><tr><td><strong>刪除技能</strong></td><td>O</td><td>X</td><td>X</td></tr><tr><td><strong>匯出技能</strong></td><td>O</td><td>O</td><td>X</td></tr></tbody></table>
 
 ## **MCP 模組權限**
 
@@ -90,9 +90,9 @@ description: 本頁面將介紹各個模組的權限功能說明。
 
 透過將使用者、群組或組織指派給工具，管理員可以控制哪些使用者可以在其他功能（例如代理設定、測試或其他基於工具的功能）中使用該工具。
 
-儲存權限設定後，選定的使用者、群組或組織將能夠在受支援的功能中存取和使用該工具。
-
 <figure><img src="../.gitbook/assets/image (603).png" alt=""><figcaption></figcaption></figure>
+
+儲存權限設定後，選定的使用者、群組或組織將能夠在受支援的功能中存取和使用該工具。
 
 ## **A2A 模組權限**
 

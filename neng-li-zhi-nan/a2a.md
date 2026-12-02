@@ -35,12 +35,12 @@ AI Studio 的 A2A 分為兩個方向：
 
 ## 新增外部 Agent
 
+<figure><img src="../.gitbook/assets/A03-create-external-agent.png" alt=""><figcaption></figcaption></figure>
+
 1. 點擊右上角「新增」。
 2. 填寫名稱、端點與 Agent Card 路徑（請向對方索取）。
 3. 依對方要求選擇驗證方式，需要時填入金鑰。
 4. 點擊「建立」。回到清單後，看到「上線」就代表連線成功。
-
-<figure><img src="../.gitbook/assets/A03-create-external-agent.png" alt=""><figcaption></figcaption></figure>
 
 <table data-search="false"><thead><tr><th width="90">項目</th><th width="157">欄位</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>名稱</td><td>在 AI Studio 裡顯示的名稱，點擊右側地球按鈕可設定多國語言名稱</td></tr><tr><td>2</td><td>端點</td><td>對方 A2A 服務的網址，由對方提供</td></tr><tr><td>3</td><td>Agent Card 路徑</td><td>對方名片的位置，常見為 <code>/.well-known/agent-card.json</code>。AI Studio 會讀取名片，了解對方能做哪些事</td></tr><tr><td>4</td><td>對話模式</td><td>多輪對話時由誰負責記住上下文，選項說明見下表</td></tr><tr><td>5</td><td>版本</td><td>一般維持「自動」，系統會依對方名片宣告的協定版本連線。若對方名片寫 1.0 但實際只支援 0.3，會出現連得上卻問不到答案的情況，這時把版本改成 0.3 即可</td></tr><tr><td>6</td><td>驗證方式</td><td>依對方要求選擇，選項說明見下表。對方沒有要求驗證時，選擇「不需要驗證」</td></tr><tr><td>7</td><td>使用說明</td><td>寫給同事看的備註，例如什麼情況適合使用它</td></tr><tr><td>8</td><td>建立</td><td>儲存後系統會立即試連一次，清單上會顯示上線或離線</td></tr></tbody></table>
 
@@ -57,15 +57,14 @@ AI Studio 的 A2A 分為兩個方向：
 
 選擇需要金鑰的驗證方式後，下方會出現金鑰欄位。金鑰儲存後不會再顯示原文，要更換時請重新輸入。
 
-<figure><img src="../.gitbook/assets/A04a-authentication-options.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/a2a-authentication-options.png" alt=""><figcaption></figcaption></figure>
 
-| 驗證方式        | AI Studio 實際送出            | 金鑰欄位填什麼                       |
-| ----------- | ------------------------- | ----------------------------- |
-| 不需要驗證       | 不帶任何憑證                    | 不用填                           |
-| X API Key   | `x-api-key` 標頭            | 對方提供的金鑰（必填）                   |
-| Bearer      | `Authorization: Bearer …` | Token 本身（必填）                  |
-| Basic       | `Authorization: Basic …`  | `帳號:密碼` 整串                    |
-| A2A API Key | `X-A2A-API-Key` 標頭        | 可不填。多數外部平台不認得這個標頭，對方沒有指定時請勿選擇 |
+| 驗證方式    | AI Studio 實際送出            | 要填什麼                                      |
+| ------- | ------------------------- | ----------------------------------------- |
+| API Key | `x-api-key` 標頭            | 在「API 金鑰」填入對方提供的金鑰（必填）                    |
+| Bearer  | `Authorization: Bearer …` | 在「Token」填入 Token 本身（必填）                   |
+| Basic   | `Authorization: Basic …`  | 分別填入「使用者名稱」與「密碼」。兩格都留空代表不帶憑證；只填一格時，另一格也要填 |
+| 不需要驗證   | 不帶任何憑證                    | 不用填                                       |
 
 ## 日常管理
 
@@ -91,11 +90,11 @@ Agent Card 視窗會顯示對方名片的 JSON 內容。其中 `skills` 列出�
 
 將滑鼠移到清單任一列，點擊「使用中的 Agent」按鈕，可查看目前有哪些 Agent 在「協作」中加入了這個外部 Agent。視窗會列出每個 Agent 的發布狀態、名稱、建立者與使用的 A2A。
 
-外部 Agent 正被 Agent 使用時，停用（單筆或批次）或刪除（單筆或批次）前，系統會先列出「受影響的 Agent」，並提醒這個動作可能影響這些 Agent 的回應或相關任務的執行，確認後才會繼續。啟用時不會檢查。沒有 Agent 使用時，停用會直接完成；刪除則顯示一般的刪除確認。
-
 ![A2A 清單的使用中 Agent 按鈕](../.gitbook/assets/21-a2a-agent-in-use-button.png)
 
 ![A2A 使用中的 Agent 視窗](../.gitbook/assets/21-a2a-agent-in-use-dialog.png)
+
+外部 Agent 正被 Agent 使用時，停用（單筆或批次）或刪除（單筆或批次）前，系統會先列出「受影響的 Agent」，並提醒這個動作可能影響這些 Agent 的回應或相關任務的執行，確認後才會繼續。啟用時不會檢查。沒有 Agent 使用時，停用會直接完成；刪除則顯示一般的刪除確認。
 
 ### 批次操作
 
@@ -111,7 +110,7 @@ Agent Card 視窗會顯示對方名片的 JSON 內容。其中 `skills` 列出�
 
 在清單中點擊名稱會進入詳情頁：
 
-* **一般**：與編輯視窗相同的設定，修改後點擊右下角「儲存」。
+* **一般**：與編輯視窗相同的設定，修改後點擊右下角「儲存」。有未儲存的修改時按返回，會先詢問是否儲存，詳見[AI Studio 介面基礎介紹 - 離開前確認未儲存的變更](../ru-men-zhi-nan/ji-chu-jie-mian-jie-shao.md#li-kai-qian-que-ren-wei-chu-cun-de-bian-geng)。
 * **權限**：決定哪些同事可以看到、使用或修改這筆外部 Agent。建立者會自動成為「A2A 管理員」，並標示為擁有者。
 
 點擊「新增」可加入組織、公司、部門、角色或個人，並選擇權限：
@@ -181,5 +180,18 @@ Agent 把問題委派給外部 Agent 時，可以查看雙方實際說了什麼�
 <summary>新增時出現「此位址已被登錄」</summary>
 
 同一個端點在整個系統中只能登錄一次，可能是其他人已經登錄但沒有分享給你。請登錄的人把你加入那一筆的權限名單。
+
+</details>
+
+<details>
+
+<summary>9/3 以前建立的外部 Agent，編輯時「驗證方式」是空白的</summary>
+
+9/3 驗證方式改版以前建立的外部 Agent，使用的是舊的驗證方式（以 `X-A2A-API-Key` 標頭送出金鑰）。這種方式只有舊版的 AI Studio 認得，「驗證方式」選單已經沒有這個選項，所以打開編輯時會顯示空白。原本的設定與金鑰都還在，不會因此失效。
+
+* **連線與委派都正常時**：可以不用處理。只修改其他欄位並點擊「儲存」，驗證方式與金鑰會照舊保留。
+* **清單顯示「離線」，或委派時對方回覆驗證失敗時**：通常是對方已經改版或不是 AI Studio，不認得舊的驗證方式。請在「驗證方式」依對方要求重新選擇（對方是 AI Studio 公開的 Agent 時，選擇「API Key」），重新填入金鑰後點擊「儲存」，再點擊該列的「重新連線」確認狀態。
+
+> 注意：改選驗證方式後，原本的金鑰不會沿用，一定要重新填寫。
 
 </details>

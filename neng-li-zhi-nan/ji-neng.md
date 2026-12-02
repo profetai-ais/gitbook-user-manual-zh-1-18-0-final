@@ -29,9 +29,9 @@
 
 點擊左側清單上方的按鈕，可選擇新增檔案或資料夾，根據選擇的類型輸入名稱。
 
-> 注意：新增檔案時需要另外新增副檔名，例如： readme.md。
-
 <figure><img src="../.gitbook/assets/skill_new_file_v1.16.png" alt=""><figcaption></figcaption></figure>
+
+> 注意：新增檔案時需要另外新增副檔名，例如： readme.md。
 
 ### 編輯 / 刪除資料夾或檔案
 
@@ -52,6 +52,30 @@
 > * 暫存只存在目前使用的瀏覽器，換電腦或清除瀏覽器資料後就沒有了。
 > * 儲存成功後暫存會自動清除，再開啟時不會詢問。
 > * 若暫存之後有其他人儲存了新版本，開啟時會直接顯示最新版本，不會詢問復原，避免蓋掉對方的內容。
+
+## 預選工具
+
+在技能的 Markdown 檔（例如 SKILL.md）中，可以直接指定這個技能要用到的工具。Agent 加入這個技能時，這些工具會一起加入，不需要再到 Agent 的工具設定逐一勾選。例如「每週業績報表」技能預選了查詢銷售資料庫的 MCP 工具，Agent 只要加入這個技能就能使用該工具。
+
+<figure><img src="../.gitbook/assets/skill-editor-slash-tools.png" alt=""><figcaption></figcaption></figure>
+
+1. 在技能編輯頁，或 Skill Builder 的草稿面板，開啟一個 Markdown 檔。
+2. 在要提到工具的位置輸入「/」，會跳出工具清單（依群組排列）。繼續輸入文字可以依工具名稱或描述篩選。
+3. 選擇工具，工具會以標籤顯示在內容中。
+4. 要指定工具的預設參數時，點擊標籤上的齒輪，在參數視窗設定後確認。
+5. 儲存技能。
+
+* 清單只會列出已啟用、而且你有使用權限的工具。
+* 工具已被刪除或你沒有權限時，點擊齒輪會提示「找不到這個工具或您沒有權限，只能直接編輯 JSON。」，只能直接編輯參數的 JSON。
+
+### Agent 加入有預選工具的技能
+
+* Agent 的工具清單會出現這些工具，並標示「由 技能名稱 加入」；多個技能預選了同一個工具時，顯示「由 技能名稱 等 N 個技能加入」。
+* 這些工具不能單獨移除，滑鼠移到上面會提示「要移除這個工具，請移除加入它的技能。」。
+* 工作流程的 LLM 節點加入這個技能時，執行時也會自動帶上這些工具。
+* 加入技能時，若已加入的其他技能對同一個工具的同一個參數設定了不同的值，會跳出「選擇要保留的參數值」視窗。請逐項選擇要保留哪一個技能的值，再點擊「儲存」；選好的值會成為這個 Agent 上該工具的預設參數。
+
+> 注意：工具被技能預選時，MCP 頁面無法刪除這個工具，詳見[MCP - 停用、刪除或修改前的提醒](mcp.md#ting-yong-shan-chu-huo-xiu-gai-qian-de-ti-xing)。
 
 ## 匯入技能
 
@@ -129,9 +153,12 @@ SkillsMP API 會依據是否使用 API 金鑰，套用不同的請求限制：
 * 排隊中的技能，該列會顯示虛線圓圈；匯入中則顯示轉圈。
 * 技能清單最上方會列出你排隊中、匯入中與匯入失敗的項目。排隊中與失敗的項目可以點擊「×」移除；匯入中的項目無法移除。
 * 匯入完成或失敗時，畫面會顯示「技能 名稱 匯入成功」或「技能 名稱 匯入失敗」。
-* 同時排隊的數量有上限，超過時會顯示「匯入佇列已滿，請等目前的匯入完成」。
+* 每個人排隊中加上匯入中的技能最多 10 個，超過時會顯示「匯入佇列已滿，請等目前的匯入完成」。整個系統同時最多匯入 2 個技能，其餘依序排隊。
+* 單一技能匯入超過 15 分鐘會視為逾時，該列顯示「匯入逾時，請稍後重新匯入」。
 
 名稱和現有的技能重複時，會跳出改名視窗，並預先填好建議的名稱（例如「原名稱-1」）。修改「名稱」欄位後點擊「匯入」；名稱格式不符或仍然重複時，錯誤會顯示在欄位下方。
+
+![](../.gitbook/assets/skillsmp-import-correct.jpg)
 
 匯入失敗的項目，會在技能清單該列的最右側顯示原因：
 
@@ -144,8 +171,6 @@ SkillsMP API 會依據是否使用 API 金鑰，套用不同的請求限制：
 | 沒有建立技能的權限       | 請洽管理員開啟技能的建立權限                  |
 | Category 已不存在   | 選用的群組已被刪除，請改選其他群組後重新匯入          |
 | 匯入中斷，請移除後重新匯入   | 移除這一列，再重新匯入                     |
-
-![](../.gitbook/assets/skillsmp-import-correct.jpg)
 
 ## 搜尋技能
 
@@ -172,6 +197,8 @@ SkillsMP API 會依據是否使用 API 金鑰，套用不同的請求限制：
 
 沒有來源資料的舊技能會顯示「-」。
 
+> 注意：系統內建的技能是全站共用的，只有平台管理員看得到、能修改或刪除；其他管理員在技能清單看不到這些技能，但 Agent 仍然可以照常使用。
+
 ## 批次調整分類
 
 <figure><img src="../.gitbook/assets/image (83).png" alt=""><figcaption></figcaption></figure>
@@ -183,6 +210,15 @@ SkillsMP API 會依據是否使用 API 金鑰，套用不同的請求限制：
 <figure><img src="../.gitbook/assets/image (84).png" alt=""><figcaption></figcaption></figure>
 
 勾選多個技能後，可使用清單左上角的刪除按鈕一次刪除。若其中有技能正被 Agent 使用，系統會先列出受影響的 Agent，確認後才會刪除，詳見下方「停用、刪除或修改前的提醒」。
+
+## 匯出技能
+
+<figure><img src="../.gitbook/assets/skill-row-more-export.png" alt=""><figcaption></figcaption></figure>
+
+將滑鼠移到技能清單的任一列，點擊右側的「⋮」，選擇「匯出」，即可下載這個技能的 ZIP 檔。
+
+* 匯出的是技能的完整原始檔，只有技能管理者、技能編輯者，或有下載權限的人看得到「匯出」。只有使用權限的人無法匯出。
+* 為了保護技能內容，Agent 在對話中如果逐字貼出技能檔案的大段原文，該段會被換成「〔Skill 原文不在對話中提供〕」。需要技能檔案時，請由有權限的人從技能清單匯出。
 
 ## 查看使用中的 Agent
 
@@ -233,11 +269,9 @@ SkillsMP API 會依據是否使用 API 金鑰，套用不同的請求限制：
 
 ## 檢視安全等級
 
-每一筆技能匯入後，系統都會自動掃描一遍，並給予不同的安全等級分類，顯示在清單的 Security 欄位。使用者可點擊圖標檢視詳細內容，包含防護等級、問題描述、建議修正方式與觸發的規則。
+每一筆技能匯入後，系統都會自動掃描一遍，並給予不同的安全等級分類，顯示在清單的「風險」欄位；也可以在篩選面板選擇「風險」，只列出某個等級的技能。點擊圖示會開啟「技能名稱 風險」視窗，查看每個問題的防護等級、檔案名稱、描述、修復建議與觸發規則。
 
-<figure><img src="../.gitbook/assets/skill_security_icons_v1.16.png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/skill_security_detail_v1.16.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/skill-list-risk-column.png" alt=""><figcaption></figcaption></figure>
 
 ### 疑似誤報
 
@@ -296,6 +330,8 @@ SkillsMP API 會依據是否使用 API 金鑰，套用不同的請求限制：
 
 #### 操作方式
 
+<figure><img src="../.gitbook/assets/skill-builder.png" alt=""><figcaption></figcaption></figure>
+
 1. 在 Agent 對話的輸入框輸入「@」，選擇 **ProfetAI Skill Builder**，描述想做成什麼樣的技能後送出。
 2. 對話中會顯示「已整理好剛才和「Agent 名稱」的討論（最近 N 輪），可以交給 Skill Builder 做成技能。」，接著由 Skill Builder 在同一段對話中回覆。輸入框上方會顯示「ProfetAI Skill Builder 接手中」與「結束」按鈕。
 3. Skill Builder 建立技能後，對話中會出現草稿卡。點擊草稿卡可在右側檢視與修改，操作方式與下方「用對話建立技能」相同。
@@ -311,20 +347,18 @@ SkillsMP API 會依據是否使用 API 金鑰，套用不同的請求限制：
 此功能適合將已經討論成熟、日後可能重複使用的知識或流程整理成技能。儲存前請先確認草稿內容。
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/skill-builder.png" alt=""><figcaption></figcaption></figure>
-
 ### 用對話建立技能
 
 #### 進入
 
 <figure><img src="../.gitbook/assets/skill-add-with-agent.png" alt=""><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/skill-builder-welcome.png" alt=""><figcaption></figcaption></figure>
+
 1. 進入技能頁，點擊右上角「新增」。
 2. 選擇「透過 Agent」，系統會把 ProfetAI Skill Builder 加入工作空間，並帶你進入對話。
 
 > 看不到「透過 Agent」代表這個環境還沒開放，請洽管理員。
-
-<figure><img src="../.gitbook/assets/skill-builder-welcome.png" alt=""><figcaption></figcaption></figure>
 
 ProfetAI Skill Builder 歡迎頁面的快速提問，會依你目前的介面語言顯示。
 
@@ -408,6 +442,7 @@ Agent 回覆期間，面板會顯示「ProfetAI Skill Builder 正在編輯 Skill
 * 改寫結果還沒存檔，要按頁面上的 儲存 才會保存。
 * 對結果不滿意，可以用編輯器底部的 復原／重做 按鈕切換。
 * 等待 AI 回覆期間如果內容被改過（包括其他檔案），系統會捨棄這次結果，並提示「內容已變更，請重新選取要改寫的文字。」，避免覆蓋你新改的內容。這時請重新送出一次。
+* AI 改寫的結果拿掉了原本預選的工具時，畫面會提示「AI 改寫移除了這些工具：工具名稱。如需保留，請復原或重新加入。」，可以用「復原」還原，或重新輸入「/」加入。預選工具的說明詳見上方「預選工具」。
 
 ## 版本紀錄
 

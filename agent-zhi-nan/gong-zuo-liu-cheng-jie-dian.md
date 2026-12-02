@@ -63,9 +63,9 @@ Response Node 用於定義 **Agent 的最終輸出內容**，負責將流程中�
 
 在流程中檢查並限制內容，可依設定進行阻擋或遮罩，以降低個人資料外洩、資訊安全與內容合規風險。
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (145).png" alt="" width="375"><figcaption></figcaption></figure></div>
+<figure><img src="../.gitbook/assets/workflow-guardrails-node-panel.png" alt=""><figcaption></figcaption></figure>
 
-<table><thead><tr><th width="80">項目</th><th width="160">功能名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>配置變數</td><td>輸入/以配置變數</td></tr><tr><td>2</td><td>阻擋/遮罩</td><td>選擇護欄運作的模式</td></tr><tr><td>3</td><td>類別</td><td>依照不同的類型選擇阻擋/遮罩的內容</td></tr></tbody></table>
+<table><thead><tr><th width="80">項目</th><th width="160">功能名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>配置變數</td><td>輸入/以配置變數</td></tr><tr><td>2</td><td>LLM 評估模型</td><td>所有由模型判斷的規則（越獄攻擊、不當內容、主題一致性、自定義提示詞）共用的模型，可選對話模型、內容安全模型或判斷模型。啟用了這類規則卻沒有選模型時，執行到這個節點會失敗</td></tr><tr><td>3</td><td>阻擋/遮罩</td><td>選擇護欄運作的模式</td></tr><tr><td>4</td><td>類別</td><td>依照不同的類型選擇阻擋/遮罩的內容</td></tr></tbody></table>
 
 ## **分類**
 
@@ -165,6 +165,8 @@ Response Node 用於定義 **Agent 的最終輸出內容**，負責將流程中�
 
 <figure><img src="../.gitbook/assets/loop-example.jpg" alt=""><figcaption></figcaption></figure>
 
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/loop-example-result.jpg" alt="" width="375"><figcaption><p>測試預覽的回覆結果</p></figcaption></figure></div>
+
 1. 將「Start」節點連接到迴圈左側的入口。
 2. 點擊迴圈標題開啟設定，在「迴圈變數」新增一列：變數名稱輸入 `draft`，類型選擇 String，值輸入「/」選擇 `start.query`。
 3. 在「迴圈終止條件」新增一列：變數名稱選擇「迴圈名稱.{executedRounds}」，條件選擇「≥」，值輸入 `3`。「最大迴圈次數」設為 5。
@@ -172,8 +174,6 @@ Response Node 用於定義 **Agent 的最終輸出內容**，負責將流程中�
 5. 點擊 LLM 右側的連接點，新增「變數」節點。「目標變數」選擇「迴圈名稱.{draft}」，值輸入「/」插入「LLM 名稱.{result}」。
 6. 將迴圈右側的出口連接到回覆節點，在回覆中插入「迴圈名稱.{draft}」，也可以插入 `executedRounds` 與 `exitReason` 確認執行結果。
 7. 儲存後開啟測試預覽並送出一段文字。回覆會顯示精簡後的文字，執行輪數為 3，離開原因為 `CONDITION_MET`。
-
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/loop-example-result.jpg" alt="" width="375"><figcaption><p>測試預覽的回覆結果</p></figcaption></figure></div>
 
 在對話中展開處理步驟，可以看到每一輪依序執行的節點。
 
@@ -240,6 +240,10 @@ Response Node 用於定義 **Agent 的最終輸出內容**，負責將流程中�
 
 <table><thead><tr><th width="160">項目</th><th>說明</th></tr></thead><tbody><tr><td>主旨</td><td>標示來源 Agent 與「等待處置確認」，並附上需要確認的事項</td></tr><tr><td>內文</td><td>顯示 Agent 名稱、需要確認的事項與節點中設定的訊息</td></tr><tr><td>回覆期限</td><td>「到期時間」後方顯示回覆期限，目前以 UTC 時間顯示。超過期限後，流程會由逾時出口繼續</td></tr><tr><td>操作按鈕</td><td>與節點中設定的使用者操作相同，點選即可送出回覆</td></tr></tbody></table>
 
+<figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption><p>回覆成功</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/image (6).png" alt=""><figcaption><p>回覆失敗</p></figcaption></figure>
+
 操作方式：
 
 1. 開啟通知信，確認需要處理的事項與回覆期限。
@@ -247,8 +251,4 @@ Response Node 用於定義 **Agent 的最終輸出內容**，負責將流程中�
 3. 瀏覽器會開啟結果頁面。顯示「已送出」代表回覆成功，流程會依所選操作繼續執行。
 4. 點選「回到首頁」可回到 AIS 首頁。
 
-<figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption><p>回覆成功</p></figcaption></figure>
-
 若結果頁面顯示錯誤訊息，例如「The selected human input action does not exist.」，代表這次回覆沒有送出。可回到 AIS 的對話中確認卡片目前的狀態，例如是否已逾時、已取消，或已透過其他方式回覆。
-
-<figure><img src="../.gitbook/assets/image (6).png" alt=""><figcaption><p>回覆失敗</p></figcaption></figure>

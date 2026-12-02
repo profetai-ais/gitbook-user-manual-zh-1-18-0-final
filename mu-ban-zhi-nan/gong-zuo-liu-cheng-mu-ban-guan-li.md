@@ -8,7 +8,7 @@
 
 ## **建立新工作流程模板**
 
-> 流程的編輯操作 請見 [工作流程](../agent-zhi-nan/bian-ji-gong-zuo-liu-cheng.md) 中的說明
+> 流程的編輯操作請參照[工作流程 - 建立／編輯工作流程](../agent-zhi-nan/bian-ji-gong-zuo-liu-cheng.md#jian-li-bian-ji-gong-zuo-liu-cheng)。
 
 ## **建立新模板**
 
@@ -38,7 +38,7 @@
 2. 系統會先建立一個空白流程（名稱為「Workflow」加上建立時間，之後可以改名），開啟編輯器並打開 Workflow Builder 面板。
 3. 在面板描述你想做的流程，確認 AI 畫好的內容後，點擊工具列的「儲存」。
 
-Workflow Builder 的完整操作請參閱 [工作流程](../agent-zhi-nan/bian-ji-gong-zuo-liu-cheng.md) 的「用 Workflow Builder 建立與修改流程」。
+Workflow Builder 的完整操作請參照[工作流程 - 用 Workflow Builder 建立與修改流程](../agent-zhi-nan/bian-ji-gong-zuo-liu-cheng.md#yong-workflow-builder-jian-li-yu-xiu-gai-liu-cheng)。
 
 > 注意：只有管理員與領域使用者看得到「透過 Agent」。若離開時流程仍是空白、也沒有和 Workflow Builder 對話過，這個空白流程會自動刪除。
 

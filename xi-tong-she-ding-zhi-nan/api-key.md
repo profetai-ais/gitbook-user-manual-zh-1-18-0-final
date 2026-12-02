@@ -4,13 +4,13 @@
 
 API 金鑰可讓使用者建立專屬金鑰，供外部系統呼叫 AI Studio 支援的開放式 API。透過 API 金鑰，外部程式、整合服務或第三方工具不需要使用帳號密碼登入，即可依照金鑰所綁定的使用者身分進行 API 呼叫。使用者可以在此建立新的 API 金鑰，並開啟 API 文件查看可使用的 API 規格。
 
+<figure><img src="../.gitbook/assets/image (75).png" alt=""><figcaption></figcaption></figure>
+
 每一組 API 金鑰都會綁定到建立該金鑰的使用者，系統會依據該使用者的權限判斷可存取的 API 範圍。
 
 {% hint style="info" %}
 API 金鑰的入口位於「系統設定 → API 金鑰」，僅 AI Studio 管理員可以使用；AI Studio 領域使用者與 AI Studio 使用者無法建立 API 金鑰。原本位於右上角頭像選單的入口已移除。
 {% endhint %}
-
-<figure><img src="../.gitbook/assets/image (75).png" alt=""><figcaption></figcaption></figure>
 
 ## API 金鑰設定
 
@@ -38,6 +38,8 @@ gak_abc*******xyz
 <figure><img src="../.gitbook/assets/image (77).png" alt=""><figcaption></figcaption></figure>
 
 在 API 文件區塊中，使用者可按下「開啟 API 文件」。API 文件會顯示可使用的 API 規格，並可透過 Swagger UI 介面查看 API 路徑、參數與測試請求。
+
+> 注意：API 文件上方的「Servers」預設是這個環境對外開放的網址（結尾為 `/public/kits`）。在文件頁直接試打 API 時會送到這個網址，請帶入 API 金鑰；外部系統呼叫時也請使用這個網址。
 
 > 注意：部分 API 需要帶入知識庫識別碼（`kbId`）或資料集識別碼（`datasetId`）。這些識別碼可在對應項目的編輯視窗中查看與複製，詳見 [管理知識庫－查看與複製知識庫識別碼](../zhi-shi-ku-zhi-nan/guan-li-zhi-shi-ku.md#cha-kan-yu-fu-zhi-zhi-shi-ku-id)。
 

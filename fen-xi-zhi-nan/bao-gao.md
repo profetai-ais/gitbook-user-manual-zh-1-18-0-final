@@ -8,9 +8,9 @@ description: 分析是用來檢視報表與資料分析結果的頁面。使用�
 
 報告提供 AI Studio 的使用狀況與營運分析報表，協助管理者追蹤平台中的 Token、Quota、任務執行與功能使用情形。使用者可以透過視覺化儀表板查看 Session、Memory、Workflow、RAG、Speech 等相關數據，作為成本分析、用量追蹤與營運管理的參考。
 
-此頁面整合報表與資料視覺化工具，使用者可依權限查看已建立的 Dashboard、Chart 與 Dataset。
-
 <figure><img src="../.gitbook/assets/image (776).png" alt=""><figcaption></figcaption></figure>
+
+此頁面整合報表與資料視覺化工具，使用者可依權限查看已建立的 Dashboard、Chart 與 Dataset。
 
 ## Dashboard
 
@@ -25,7 +25,11 @@ description: 分析是用來檢視報表與資料分析結果的頁面。使用�
 * 權限與存取狀況
 * 任務執行與異常監控
 
-在 Dashboard 清單中，使用者可以查看名稱、狀態、擁有者與最後修改時間。點選 Dashboard 名稱後，可進入該 Dashboard 查看詳細圖表內容。
+<figure><img src="../.gitbook/assets/report-dashboard-list.png" alt=""><figcaption></figcaption></figure>
+
+Dashboard 清單會列出你可以查看的 Dashboard，欄位為 Dashboard、Description、Tags 與 Owners。每頁顯示 10 筆，可點擊欄位標題排序，或切換頁數；還沒發布的草稿會標示「Draft」。點選 Dashboard 名稱後，可進入該 Dashboard 查看詳細圖表內容。
+
+> 注意：報表的介面目前只有英文。
 
 ## Chart
 
@@ -59,3 +63,11 @@ description: 分析是用來檢視報表與資料分析結果的頁面。使用�
 報告中可查看的 Dashboard、Chart 與 Dataset 會依使用者權限而有所不同。若無法看到特定報表或資料集，請確認是否具備對應的檢視或管理權限。
 
 此頁面主要用於資料檢視與分析。若需要調整 Dashboard、Chart 或 Dataset，請確認是否具備報表管理權限，並依實際需求進行設定。
+
+> 注意：
+>
+> * 報告會跟著 AIS 的外觀主題切換。在偏好設定的「外觀」切換淺色、深色或系統時，報告畫面會立即套用，不需要重新整理。
+> * 「Tool Execution Overview」與「Skill Usage Overview」中工具相關的資料只在安裝時建立，之後不會自動更新。
+> * Agent 監控類報表的資料最多會延遲約 5 分鐘。
+> * 報表的操作紀錄（Action Log）只保留 180 天，更早的紀錄會自動刪除。
+> * 系統更新時會重新匯入出廠報表與它使用的資料集，對出廠報表或其資料集做的修改會被覆蓋；自己建立的資料集不受影響。
