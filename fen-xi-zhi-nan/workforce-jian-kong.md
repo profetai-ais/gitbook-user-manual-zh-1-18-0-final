@@ -24,7 +24,7 @@ Agent 的設定變更後，系統會立即重新判斷其所屬類型。
 
 <figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 
-<table data-search="false"><thead><tr><th>設定項目</th><th align="center">Assistant</th><th align="center">Workforce</th><th>說明</th></tr></thead><tbody><tr><td>知識庫</td><td align="center">✔</td><td align="center"></td><td>綁定幾個都不影響。</td></tr><tr><td>記憶</td><td align="center"></td><td align="center">✔</td><td>開啟「記憶參考」或「自動記憶最佳化」任一項即算，詳見<a href="../agent-zhi-nan/ji-yi.md">記憶</a>。</td></tr><tr><td>工具</td><td align="center">✔</td><td align="center"></td><td>包含內建工具、MCP 工具及 AutoML，綁定幾個都不影響。</td></tr><tr><td>技能</td><td align="center">✔</td><td align="center"></td><td>綁定幾個都不影響。</td></tr><tr><td>SubAgents</td><td align="center"></td><td align="center">✔</td><td>需綁定至少一個 Agent。</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>設定項目</th><th align="center">Assistant</th><th align="center">Workforce</th><th>說明</th></tr></thead><tbody><tr><td>知識庫</td><td align="center">✔</td><td align="center"></td><td>綁定幾個都不影響。</td></tr><tr><td>記憶</td><td align="center"></td><td align="center">✔</td><td>開啟「記憶參考」或「自動記憶最佳化」任一項即算，詳見<a href="../agent-zhi-nan/ji-yi.md">記憶</a>。</td></tr><tr><td>工具</td><td align="center">✔</td><td align="center"></td><td>包含內建工具、MCP 工具及 AutoML，綁定幾個都不影響。</td></tr><tr><td>技能</td><td align="center">✔</td><td align="center"></td><td>綁定幾個都不影響。</td></tr><tr><td>SubAgents</td><td align="center"></td><td align="center">✔</td><td>需綁定至少一個 Agent。</td></tr><tr><td>A2A</td><td align="center"></td><td align="center">✔</td><td>在「協作」的「A2A」分頁加入至少一個外部 Agent，詳見<a href="../neng-li-zhi-nan/a2a.md#rang-agent-zai-dui-hua-zhong-shi-yong">A2A - 讓 Agent 在對話中使用</a>。</td></tr></tbody></table>
 
 使用者在[個人化](../ge-ren-she-ding/agent-memory.md)中的記憶設定屬於個人設定，不影響 Agent 的名額類型。
 
@@ -108,7 +108,7 @@ Agent 的設定變更後，系統會立即重新判斷其所屬類型。
 
 <summary>為 Agent 開啟記憶後，為什麼開始需要排隊？</summary>
 
-開啟「記憶參考」或「自動記憶最佳化」後，Agent 會立即改用 Workforce 名額。Workforce 與 Assistant 的名額各自獨立，且 Workforce 的名額上限通常較少，因此在使用量較高時較容易進入排隊。綁定 SubAgents 也是相同情況，詳見 [Assistant 與 Workforce 的差異](workforce-jian-kong.md#assistant-yu-workforce-de-cha-yi)。
+開啟「記憶參考」或「自動記憶最佳化」後，Agent 會立即改用 Workforce 名額。Workforce 與 Assistant 的名額各自獨立，且 Workforce 的名額上限通常較少，因此在使用量較高時較容易進入排隊。綁定 SubAgents，或在「協作」的「A2A」分頁加入外部 Agent，也是相同情況，詳見 [Assistant 與 Workforce 的差異](workforce-jian-kong.md#assistant-yu-workforce-de-cha-yi)。
 
 </details>
 
@@ -116,7 +116,7 @@ Agent 的設定變更後，系統會立即重新判斷其所屬類型。
 
 <summary>綁定 MCP 工具或建立排程，會讓 Agent 改用 Workforce 名額嗎？</summary>
 
-不會。工具（包含 MCP 工具與 AutoML）、知識庫、技能與排程皆不影響名額類型，只有開啟記憶或綁定 SubAgents 會讓 Agent 改用 Workforce 名額。
+不會。工具（包含 MCP 工具與 AutoML）、知識庫、技能與排程皆不影響名額類型，只有開啟記憶、綁定 SubAgents，或在「協作」的「A2A」分頁加入外部 Agent，會讓 Agent 改用 Workforce 名額。
 
 </details>
 

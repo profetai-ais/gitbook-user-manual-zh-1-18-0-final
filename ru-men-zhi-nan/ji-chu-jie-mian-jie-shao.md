@@ -43,6 +43,8 @@ description: 本分頁用來快速認識系統的基本介面與操作方式，�
 * 錯誤以外的提示（例如資訊、警告）右上角有「×」，點擊即可立即關閉。
 * 錯誤提示不提供「×」，可點擊提示上的「Ask Copilot」詢問錯誤原因，詳見[遇到錯誤時詢問 Copilot](../ping-tai-zhi-nan/ai-studio-copilot.md#yu-dao-cuo-wu-shi-xun-wen-copilot)。
 
+按下儲存、送出或刪除這類操作後，如果網路中斷、伺服器太久沒有回應或發生錯誤，畫面會出現錯誤提示「連線異常或伺服器沒有回應，操作可能未完成，請稍後再試。」。這時操作不一定有完成，請稍後確認結果，需要時再試一次。
+
 ## 時間格式
 
 <figure><img src="../.gitbook/assets/image (90).png" alt=""><figcaption></figcaption></figure>

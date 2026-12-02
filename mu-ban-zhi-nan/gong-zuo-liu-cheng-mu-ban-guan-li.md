@@ -16,7 +16,7 @@
 
 ![](<../.gitbook/assets/02-create-workflow-template-full (1).png>)
 
-1. 點擊右上角「添加」按鈕，選擇「模板」
+1. 點擊右上角「新增」按鈕，選擇「工作流程模板」
 2. 「名稱」欄位中輸入模板名稱後點擊右側按鈕建立多語言標籤，請參閱 [多國語言設定](gong-zuo-liu-cheng-mu-ban-guan-li.md#duo-guo-yu-yan-she-ding)
 3. 「描述」欄位中輸入模板描述後點擊右側按鈕建立多語言標籤，請參閱 [多國語言設定](gong-zuo-liu-cheng-mu-ban-guan-li.md#duo-guo-yu-yan-she-ding)
 4. 點選 "確定" 按鈕完成新增，新建立的流程將出現於模板列表中，點擊名稱可開啟編輯畫面
@@ -34,7 +34,7 @@
 
 不想自己拉節點時，可以用對話請 Workflow Builder 幫你畫流程。
 
-1. 點擊右上角「添加」按鈕，選擇「透過 Agent」。
+1. 點擊右上角「新增」按鈕，選擇「透過 Agent」。
 2. 系統會先建立一個空白流程（名稱為「Workflow」加上建立時間，之後可以改名），開啟編輯器並打開 Workflow Builder 面板。
 3. 在面板描述你想做的流程，確認 AI 畫好的內容後，點擊工具列的「儲存」。
 
@@ -50,7 +50,7 @@ Workflow Builder 的完整操作請參照[工作流程 - 用 Workflow Builder �
 
 此選項讓使用者從檔案匯入一個工作流程模板到新的流程中編輯。
 
-1. 點擊右上角「添加」按鈕，選擇「從裝置」
+1. 點擊右上角「新增」按鈕，選擇「從裝置」
 2. 點擊 "檔案上傳區" 選擇要匯入的模板檔案 (副檔名為 `.pwflow` 的檔案)
 3. 「名稱」欄位中輸入模板名稱後點擊右側按鈕建立多語言標籤，請參閱 [多國語言設定](gong-zuo-liu-cheng-mu-ban-guan-li.md#duo-guo-yu-yan-she-ding)
 4. 「描述」欄位中輸入模板描述後點擊右側按鈕建立多語言標籤，請參閱 [多國語言設定](gong-zuo-liu-cheng-mu-ban-guan-li.md#duo-guo-yu-yan-she-ding)

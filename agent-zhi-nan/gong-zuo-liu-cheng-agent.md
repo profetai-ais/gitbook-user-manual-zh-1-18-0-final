@@ -13,7 +13,7 @@ description: 工作流程 Agent 讓使用者以建立流程的方式，設計 Ag
 1. **Agent 功能選項**：功能選項區包含以下連結，每個連結都會開啟對應的設定頁面
 2. **基本資訊**：可察看 Agent 名稱、建立和編輯時間與人員和啟用狀態
 3. **應用設置：** 根據 Agent 類型提供 Agent 行為的相關設定
-4. **調適預覽：** 讓使用者測試問答結果是否如預期
+4. **調試預覽：** 讓使用者測試問答結果是否如預期
 
 ## **對話面板**
 
@@ -71,7 +71,7 @@ description: 工作流程 Agent 讓使用者以建立流程的方式，設計 Ag
 
 關閉後，回覆中仍會顯示知識庫引用來源，但會變成灰色、無法點擊查看來源檔案；將滑鼠移到引用來源上，會顯示「知識庫來源已關閉，無法查看來源檔案。」。Agent 管理者與 Agent 編輯者仍可以在會話日誌中查看引用了哪些知識庫。
 
-## **調適預覽**
+## **調試預覽**
 
 <figure><img src="../.gitbook/assets/image (691).png" alt=""><figcaption></figcaption></figure>
 
@@ -81,15 +81,15 @@ description: 工作流程 Agent 讓使用者以建立流程的方式，設計 Ag
 
 <figure><img src="../.gitbook/assets/debug-preview-sessions.png" alt=""><figcaption></figcaption></figure>
 
-調適預覽會保留每一段測試對話。切換到 Agent 的其他設定頁面再回來，對話仍會保留，可以接續測試；也可以切換回先前的測試對話繼續提問。
+調試預覽會保留每一段測試對話。切換到 Agent 的其他設定頁面再回來，對話仍會保留，可以接續測試；也可以切換回先前的測試對話繼續提問。
 
 <table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>測試對話</td><td>點擊標題旁的下拉選單，可切換到這個 Agent 的其他測試對話。對話名稱會依第一個問題自動產生，選單只會列出你自己的測試對話</td></tr><tr><td>2</td><td>刪除</td><td>將滑鼠移到選單中的對話上，點擊垃圾桶圖示即可刪除</td></tr><tr><td>3</td><td>開啟新對話</td><td>開始一段新的測試對話</td></tr><tr><td>4</td><td>對話檔案</td><td>查看這段測試對話中上傳或產生的檔案</td></tr></tbody></table>
 
-> 注意：在調適預覽刪除測試對話，只會從選單中移除。會話日誌仍會保存這段對話的完整內容，來源標示為「除錯預覽」，詳見[會話日誌](dui-hua-ri-zhi.md)。
+> 注意：在調試預覽刪除測試對話，只會從選單中移除。會話日誌仍會保存這段對話的完整內容，來源標示為「除錯預覽」，詳見[會話日誌](dui-hua-ri-zhi.md)。
 
 若測試時出現錯誤訊息，可將滑鼠移到錯誤訊息上，點擊燈泡按鈕詢問 Copilot，詳見 [遇到錯誤時詢問 Copilot](../ping-tai-zhi-nan/ai-studio-copilot.md#yu-dao-cuo-wu-shi-xun-wen-copilot)。
 
-### **調適預覽**檔案上傳的方式
+### **調試預覽**檔案上傳的方式
 
 * 可點擊對話框的加號（+）上傳檔案
 
@@ -99,7 +99,7 @@ description: 工作流程 Agent 讓使用者以建立流程的方式，設計 Ag
 
 <figure><img src="../.gitbook/assets/image (697).png" alt=""><figcaption></figcaption></figure>
 
-> 請注意：在調適預覽上傳或產生的檔案僅保留 30 分鐘。
+> 請注意：在調試預覽上傳或產生的檔案僅保留 30 分鐘。
 
 ## 工作流程設定
 

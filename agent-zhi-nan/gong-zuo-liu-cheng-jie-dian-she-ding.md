@@ -26,6 +26,10 @@ LLM 節點面板的「參考記憶」下方還有以下開關：
 | GenBI  | 啟用後，使用者在對話中開啟「GenBI」時，此節點可產生 GenBI 儀表板。與 Canvas 不可同時啟用，開啟其中一個時，另一個會自動關閉。管理員需先在配置開啟 GenBI，才會出現這個開關，詳見 [GenBI - 使用前準備](../gong-zuo-zhi-nan/bi-yi-biao-ban.md#shi-yong-qian-zhun-bei)。 |
 | 綁定資料來源 | 綁定資料來源後，此 Agent 才能查詢真實資料生成 GenBI 儀表板。點擊開關右側的齒輪圖示選擇資料來源。                                                                                                                             |
 
+### 結構化輸出
+
+LLM 節點面板最下方的「結構化輸出」可以定義欄位（欄位名稱、類型、描述），讓模型以 JSON 輸出這些欄位，後續節點就能直接引用各欄位，例如「LLM 名稱.{score}」。設定方式與注意事項請參照[工作流程節點](gong-zuo-liu-cheng-jie-dian.md)的「LLM」。
+
 ## **如何使用 Context 與 System Prompt**
 
 在設定 LLM 節點時，**情境（Context）** 與 **系統提示詞（System Prompt）** 都可以包含指令，但它們的用途不同且具有明確優先層級：

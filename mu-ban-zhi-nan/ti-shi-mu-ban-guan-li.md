@@ -76,7 +76,7 @@ _字段_ 可視為提示詞中的變數，讓使用者依實際場景提供提�
 
 ![提示詞模板匯入檔案視窗](../.gitbook/assets/07-import-prompt-dialog.png)
 
-1. 點擊「添加」，選擇「從裝置」
+1. 點擊「新增」，選擇「從裝置」
 2. 上傳檔案
 3. 點擊「上傳」
 
@@ -87,6 +87,8 @@ _字段_ 可視為提示詞中的變數，讓使用者依實際場景提供提�
 ![提示詞模板清單的使用中 Agent 按鈕](../.gitbook/assets/22-prompt-template-agent-in-use-button.png)
 
 ![提示詞模板使用中的 Agent 視窗](../.gitbook/assets/22-prompt-template-agent-in-use-dialog.png)
+
+> 注意：需要有這個模板的編輯或刪除權限，才會看到「使用中的 Agent」按鈕。
 
 ### 停用或刪除前的提醒
 

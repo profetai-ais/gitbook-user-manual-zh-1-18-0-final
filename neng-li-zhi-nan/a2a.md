@@ -42,7 +42,7 @@ AI Studio 的 A2A 分為兩個方向：
 3. 依對方要求選擇驗證方式，需要時填入金鑰。
 4. 點擊「建立」。回到清單後，看到「上線」就代表連線成功。
 
-<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">欄位</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>名稱</td><td>在 AI Studio 裡顯示的名稱，點擊右側地球按鈕可設定多國語言名稱</td></tr><tr><td>2</td><td>端點</td><td>對方 A2A 服務的網址，由對方提供</td></tr><tr><td>3</td><td>Agent Card 路徑</td><td>對方名片的位置，常見為 <code>/.well-known/agent-card.json</code>。AI Studio 會讀取名片，了解對方能做哪些事</td></tr><tr><td>4</td><td>對話模式</td><td>多輪對話時由誰負責記住上下文，選項說明見下表</td></tr><tr><td>5</td><td>版本</td><td>一般維持「自動」，系統會依對方名片宣告的協定版本連線。若對方名片寫 1.0 但實際只支援 0.3，會出現連得上卻問不到答案的情況，這時把版本改成 0.3 即可</td></tr><tr><td>6</td><td>驗證方式</td><td>依對方要求選擇，選項說明見下表。對方沒有要求驗證時，選擇「不需要驗證」</td></tr><tr><td>7</td><td>使用說明</td><td>寫給同事看的備註，例如什麼情況適合使用它</td></tr><tr><td>8</td><td>建立</td><td>儲存後系統會立即試連一次，清單上會顯示上線或離線</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">欄位</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>名稱</td><td>在 AI Studio 裡顯示的名稱，點擊右側地球按鈕可設定多國語言名稱</td></tr><tr><td>2</td><td>端點</td><td>對方 A2A 服務的網址，由對方提供</td></tr><tr><td>3</td><td>Agent Card 路徑</td><td>對方名片的位置，常見為 <code>/.well-known/agent-card.json</code>。也可以貼上名片的完整網址，但必須和端點在同一個網站（開頭的 http／https、主機與 port 都相同），否則會出現「Agent Card 網址必須和 endpoint 在同一個網站…」。AI Studio 會讀取名片，了解對方能做哪些事</td></tr><tr><td>4</td><td>對話模式</td><td>多輪對話時由誰負責記住上下文，選項說明見下表</td></tr><tr><td>5</td><td>版本</td><td>一般維持「自動」，系統會依對方名片宣告的協定版本連線。若對方名片寫 1.0 但實際只支援 0.3，會出現連得上卻問不到答案的情況，這時把版本改成 0.3 即可</td></tr><tr><td>6</td><td>驗證方式</td><td>依對方要求選擇，選項說明見下表。對方沒有要求驗證時，選擇「不需要驗證」</td></tr><tr><td>7</td><td>使用說明</td><td>寫給同事看的備註，例如什麼情況適合使用它</td></tr><tr><td>8</td><td>建立</td><td>儲存後系統會立即試連一次，清單上會顯示上線或離線</td></tr></tbody></table>
 
 ### 對話模式
 
@@ -70,15 +70,22 @@ AI Studio 的 A2A 分為兩個方向：
 
 將滑鼠移到清單任一列，右側會出現操作按鈕：
 
-<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>重新連線</td><td>立即再試連一次，更新上線／離線狀態</td></tr><tr><td>2</td><td>Agent Card</td><td>查看對方名片的完整內容，包含能做哪些事、支援哪些輸入與輸出</td></tr><tr><td>3</td><td>編輯</td><td>修改設定，或關閉「啟用」</td></tr><tr><td>4</td><td>刪除</td><td>刪除後，Agent 就不能再委派給它</td></tr><tr><td>5</td><td>名稱</td><td>點擊名稱可進入詳情頁，管理這筆外部 Agent 的權限</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>使用中的 Agent</td><td>查看有哪些 Agent 在「協作」中加入了這個外部 Agent，詳見下方「查看使用中的 Agent」</td></tr><tr><td>2</td><td>重新連線</td><td>立即再試連一次，更新上線／離線狀態</td></tr><tr><td>3</td><td>Agent Card</td><td>查看對方名片的內容，包含能做哪些事、範例提問與連線資訊，詳見下方「查看 Agent Card」</td></tr><tr><td>4</td><td>⋮ 更多</td><td>收合「編輯」與「刪除」。「編輯」可修改設定，或關閉「啟用」；刪除後，Agent 就不能再委派給它</td></tr><tr><td>5</td><td>名稱</td><td>點擊名稱可進入詳情頁，管理這筆外部 Agent 的權限</td></tr></tbody></table>
+
+看得到哪些按鈕，依你對這筆外部 Agent 的權限而定：「使用中的 Agent」需要編輯或刪除權限，「重新連線」與「編輯」需要編輯權限，「刪除」需要刪除權限，「Agent Card」每個人都看得到。
 
 ### 查看 Agent Card
 
 <figure><img src="../.gitbook/assets/A06-agent-card.png" alt=""><figcaption></figcaption></figure>
 
-Agent Card 視窗會顯示對方名片的 JSON 內容。其中 `skills` 列出對方能做的事，`examples` 是範例提問，Agent 會依這些內容判斷要不要找它幫忙。點擊右上角的複製按鈕可複製整份 JSON。
+點擊該列的「Agent Card」，右側會開啟 Agent Card 視窗，分成兩個分頁：
 
-若畫面顯示「無法讀取 Agent Card」，可改用瀏覽器直接開啟名片網址確認，詳見下方常見問題。
+* **摘要**：用白話整理名片內容，包含對方的名稱與描述、「連線資訊」（驗證方式與端點），以及「它能做什麼」。點擊每一項技能可展開查看「可以這樣問」的範例提問。Agent 會依這些內容判斷要不要找它幫忙。
+* **原始 JSON**：名片的完整內容，點擊右上角的複製按鈕可複製整份 JSON。
+
+名片寫了驗證方式、但端點是 `http://` 開頭時，摘要會提醒「端點是 http://，驗證資料可能以未加密方式傳送。」。
+
+名片由 AI Studio 代為讀取，會帶上這筆外部 Agent 設定的驗證方式。讀不到時，視窗會顯示「無法讀取 Agent Card，遠端可能暫時連不上、憑證有誤，或回傳的不是有效 JSON。請稍後重試，或確認連線設定。」，並附上名片網址與「重試」按鈕，詳見下方常見問題。
 
 ### 暫停使用
 
@@ -96,6 +103,8 @@ Agent Card 視窗會顯示對方名片的 JSON 內容。其中 `skills` 列出�
 
 外部 Agent 正被 Agent 使用時，停用（單筆或批次）或刪除（單筆或批次）前，系統會先列出「受影響的 Agent」，並提醒這個動作可能影響這些 Agent 的回應或相關任務的執行，確認後才會繼續。啟用時不會檢查。沒有 Agent 使用時，停用會直接完成；刪除則顯示一般的刪除確認。
 
+> 注意：「使用中的 Agent」按鈕只有對這筆外部 Agent 有編輯或刪除權限時才會顯示。
+
 ### 批次操作
 
 <figure><img src="../.gitbook/assets/A08-batch-operations.png" alt=""><figcaption></figcaption></figure>
@@ -111,15 +120,15 @@ Agent Card 視窗會顯示對方名片的 JSON 內容。其中 `skills` 列出�
 在清單中點擊名稱會進入詳情頁：
 
 * **一般**：與編輯視窗相同的設定，修改後點擊右下角「儲存」。有未儲存的修改時按返回，會先詢問是否儲存，詳見[AI Studio 介面基礎介紹 - 離開前確認未儲存的變更](../ru-men-zhi-nan/ji-chu-jie-mian-jie-shao.md#li-kai-qian-que-ren-wei-chu-cun-de-bian-geng)。
-* **權限**：決定哪些同事可以看到、使用或修改這筆外部 Agent。建立者會自動成為「A2A 管理員」，並標示為擁有者。
+* **權限**：決定哪些同事可以看到、使用或修改這筆外部 Agent。建立者會自動成為「Agent 管理員」，並標示為擁有者。
 
 點擊「新增」可加入組織、公司、部門、角色或個人，並選擇權限：
 
-| 權限      | 可以做的事       |
-| ------- | ----------- |
-| A2A 管理員 | 修改、刪除，並管理成員 |
-| A2A 協作者 | 修改設定        |
-| A2A 使用者 | 在對話中使用      |
+| 權限        | 可以做的事       |
+| --------- | ----------- |
+| Agent 管理員 | 修改、刪除，並管理成員 |
+| Agent 編輯者 | 修改設定        |
+| Agent 使用者 | 在對話中使用      |
 
 此外，A2A 頁面本身也有權限，決定誰能進入 A2A 頁面、能不能新增，由管理員在清單右上角「⋮」設定。頁面權限與單筆外部 Agent 的權限分開設定。
 
@@ -132,6 +141,13 @@ Agent Card 視窗會顯示對方名片的 JSON 內容。其中 `skills` 列出�
 > 在「協作」中加入哪些外部 Agent，Agent 就只會委派給哪些。若 Agent 挑錯對象，請先檢查對方名片的描述與技能範例是否寫得清楚。
 
 「協作」的其他操作方式，請參照[聊天 Agent - Agent 協作](../agent-zhi-nan/liao-tian-agent.md#agent-xie-zuo)。
+
+### 對方處理比較久時
+
+外部 Agent 一時還沒處理完時，Agent 會先告訴你對方還在處理，不需要重新發問。系統會在背景每 30 秒查詢一次，查到結果後，原本的對話會自動多一輪，由 Agent 接續回答你原本的問題。當時沒有開著這段對話的話，會在你下次打開這段對話時接續。
+
+* 外部 Agent 已被刪除或你已沒有使用權限，或連續約 5 分鐘都查詢失敗（例如對方連不上）時，系統同樣會自動多一輪，由 Agent 告訴你取不到結果。
+* 自動接續只適用於工作空間與調試預覽的對話。多人對話，以及透過 Web App、Agent API 等整合方式進行的對話不會自動接續，需要再問一次才會取回結果。
 
 ### 查看 Agent 之間的對話
 
@@ -153,9 +169,9 @@ Agent 把問題委派給外部 Agent 時，可以查看雙方實際說了什麼�
 
 <details>
 
-<summary>新增外部 Agent 時出現「請聯絡系統管理員到 A2A 允許連線的主機加入此主機」</summary>
+<summary>新增外部 Agent 時出現「主機 ○○ 不在 A2A 允許連線的主機清單內」</summary>
 
-對方的主機不在允許連線的清單中。請管理員到「系統設定 → 配置」，在「A2A 允許連線的主機」加入對方的主機，例如 `partner.example.com` 或 `partner.example.com:8443`，儲存後立即生效。
+完整訊息為「主機 ○○ 不在 A2A 允許連線的主機清單內，請管理員到『系統設定 → 能力 → A2A 允許連線的主機』加入 ○○。」，○○ 是對方的主機，代表它不在允許連線的清單中。請管理員到「系統設定 → 配置」，在「A2A 允許連線的主機」加入對方的主機，例如 `partner.example.com` 或 `partner.example.com:8443`，儲存後立即生效。
 
 </details>
 
@@ -171,15 +187,15 @@ Agent 把問題委派給外部 Agent 時，可以查看雙方實際說了什麼�
 
 <summary>點擊 Agent Card 時顯示「無法讀取 Agent Card」</summary>
 
-名片是由瀏覽器直接讀取的。對方沒有開放跨網域存取、名片需要驗證，或回傳的不是 JSON 時，都會出現這個訊息。這不一定代表 AI Studio 連不到對方，請以清單上的上線／離線為準，也可以直接用瀏覽器開啟名片網址確認。
+名片由 AI Studio 代為讀取，會帶上這筆外部 Agent 設定的驗證方式。對方服務暫時連不上、驗證方式或金鑰有誤，或回傳的不是有效的 JSON 時，都會出現這個訊息。請先點擊視窗中的「重試」；仍然失敗時，請檢查這筆外部 Agent 的端點、Agent Card 路徑、驗證方式與金鑰是否正確，也可以點擊視窗中的名片網址，直接在瀏覽器開啟確認。
 
 </details>
 
 <details>
 
-<summary>新增時出現「此位址已被登錄」</summary>
+<summary>新增或修改時出現「這個 A2A endpoint 已經被登錄過了。」</summary>
 
-同一個端點在整個系統中只能登錄一次，可能是其他人已經登錄但沒有分享給你。請登錄的人把你加入那一筆的權限名單。
+表單上方會顯示「這個 A2A endpoint 已經被登錄過了。」，並提示「此位址已被登錄（可能是別人登錄而你看不到），請登錄者分享給你。」。同一個端點在整個系統中只能登錄一次，可能是其他人已經登錄但沒有分享給你。請登錄的人把你加入那一筆的權限名單。
 
 </details>
 

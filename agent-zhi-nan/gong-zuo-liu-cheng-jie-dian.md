@@ -24,6 +24,19 @@
 
 <table data-search="false"><thead><tr><th width="80">項目</th><th width="160">功能名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>節點名稱</td><td>輸入節點名稱，以利識別</td></tr><tr><td>2</td><td>推論參數</td><td>點擊齒輪開啟推論參數視窗：「參數」分頁可更換模型，並調整溫度、Top P、思考程度、最大 Token 數等；「指令」分頁可設定系統提示詞。詳見<a href="liao-tian-agent.md#tui-lun-can-shu">聊天 Agent - 推論參數</a></td></tr><tr><td>3</td><td>模型</td><td>顯示節點目前使用的語言模型。要更換模型時，點擊 2 的齒輪</td></tr><tr><td>4</td><td>上下文</td><td>輸入要交給模型處理的內容，輸入「/」可插入變數，例如 <code>start.query</code>（使用者的問題）</td></tr><tr><td>5</td><td>使用節點檔案</td><td>選擇 LLM 可以取用哪些前面節點的檔案。已選擇檔案時，齒輪右上角會顯示數量</td></tr><tr><td>6</td><td>知識</td><td>選擇可用的知識來源與檢索參數，詳見<a href="liao-tian-agent.md#zhi-shi-ku">聊天 Agent - 知識庫</a></td></tr><tr><td>7</td><td>工具</td><td>啟用並設定可用的工具，詳見<a href="liao-tian-agent.md#gong-ju">聊天 Agent - 工具</a></td></tr><tr><td>8</td><td>技能</td><td>讓 AI 能夠執行任務並呼叫工具，詳見<a href="../neng-li-zhi-nan/ji-neng.md">技能</a></td></tr><tr><td>9</td><td>協作</td><td>加入其他 Agent 協同處理，詳見<a href="liao-tian-agent.md#agent-xie-zuo">聊天 Agent - Agent 協作</a>。工作流程模板無法設定此項目，請在 Agent 的工作流程中設定</td></tr><tr><td>10</td><td>參考記憶</td><td>啟用後，LLM 回覆時會參考已儲存的記憶。記憶的儲存方式請參照<a href="ji-yi.md">記憶</a></td></tr><tr><td>11</td><td>Canvas</td><td>啟用後，此節點可使用 Canvas 呈現視覺化內容</td></tr><tr><td>12</td><td>GenBI</td><td>啟用後，使用者在對話中開啟「GenBI」時，此節點可產生 GenBI 儀表板。GenBI 與 Canvas 只能擇一啟用，開啟其中一個時，另一個會自動關閉。系統管理員開啟 GenBI 功能後才會顯示此項目，詳見<a href="../gong-zuo-zhi-nan/bi-yi-biao-ban.md">GenBI</a></td></tr><tr><td>13</td><td>綁定資料來源</td><td>綁定資料來源後，此節點才能查詢真實資料產生 GenBI 儀表板。開啟時若還沒綁定，會直接開啟選擇資料來源的視窗；之後可點擊右側齒輪更換</td></tr><tr><td>14</td><td>上下文視窗</td><td>啟用後，模型產生回答時會參考近期的歷史對話。「視窗大小」可設定 1～50，數值越大，可參考的對話越多，詳見<a href="liao-tian-agent.md#shang-xia-wen-shi-chuang">聊天 Agent - 上下文視窗</a></td></tr></tbody></table>
 
+### 結構化輸出
+
+需要讓後續節點直接使用 LLM 回答中的某個值（例如分數、是否通過）時，可以在 LLM 設定面板最下方的「結構化輸出」定義欄位。定義欄位後，模型會以 JSON 輸出這些欄位，下游節點可依類型引用各欄位，例如用變數節點累加 Number 欄位。
+
+1. 點擊「結構化輸出」右側的「＋」新增欄位。
+2. 輸入「欄位名稱」，選擇類型（String、Number 或 Boolean），並在「描述」說明這個欄位要放什麼內容。描述會一起交給模型參考，可以不填。
+3. 在後續節點輸入「/」，即可在這個 LLM 節點底下選用各欄位，例如「LLM 名稱.{score}」。
+
+* 欄位名稱須以英文字母或底線開頭，只能包含英文字母、數字與底線，不可重複，也不可使用 `result`、`usage`、`executionTime`、`files`。
+* 定義欄位後，「LLM 名稱.{result}」仍可使用，內容是模型回傳的完整 JSON 文字。
+* 使用的模型不保證能照格式輸出時，欄位清單上方會顯示「此模型不保證輸出格式，格式不符時會多呼叫一次。」
+* 模型的輸出不符合欄位定義時，系統會請模型重新輸出 1 次；仍不符合時，工作流程會停止並顯示錯誤。如果這次回答有使用工具，不會重新輸出，直接停止。
+
 ## **回覆**
 
 Response Node 用於定義 **Agent 的最終輸出內容**，負責將流程中整理完成的結果，回傳給使用者或作為後續系統輸出的回應。
@@ -55,7 +68,24 @@ Response Node 用於定義 **Agent 的最終輸出內容**，負責將流程中�
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/image (144).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
-<table><thead><tr><th width="80">項目</th><th width="200">功能名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>變數（全域變數名稱）</td><td>用於選擇/指定要寫入的<strong>全域變數鍵值</strong>（例如：<code>global.age</code>），以便在後續流程節點中能以一致的名稱讀取與引用。</td></tr><tr><td>2</td><td>變數內容（變數值）</td><td>用於設定該全域變數的<strong>實際值（Value）</strong>，供後續節點直接取用。</td></tr></tbody></table>
+設定面板的「更新列」中，每一列更新一個變數，一個變數節點可以一次更新多個變數。點擊「更新列」右側的「＋」可以新增一列；每一列右上角可以上移、下移或刪除該列（只剩一列時無法刪除）。
+
+<table><thead><tr><th width="80">項目</th><th width="200">功能名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>全域變數</td><td>選擇這一列要更新的全域變數（例如：<code>global.age</code>）。變數節點放在迴圈內時，這個欄位會顯示為「目標變數」，選單分成「迴圈變數」與「全域變數」兩組</td></tr><tr><td>2</td><td>值</td><td>「操作」要使用的值。可以直接輸入，或輸入「/」引用前面節點的輸出或其他變數</td></tr></tbody></table>
+
+每一列還要選擇「操作」，可選的操作依變數的類型而定。全域變數的類型在[工作流程](bian-ji-gong-zuo-liu-cheng.md)的「編輯全域變數」中設定，迴圈變數的類型在下方「迴圈變數」中設定：
+
+<table><thead><tr><th width="160">類型</th><th>可選的操作</th></tr></thead><tbody><tr><td>Number</td><td>設為、增加、減少</td></tr><tr><td>String</td><td>設為、追加</td></tr><tr><td>Boolean</td><td>設為</td></tr></tbody></table>
+
+* **設為**：把變數改成填入的值。
+* **增加**、**減少**：在變數目前的數字上加上或減去填入的值，減少後可以小於 0。
+* **追加**：以換行接在目前內容後面；目前為空時直接設為此值。
+* Number 與 Boolean 的值只能填固定值（Number 需為數字，Boolean 為 `true` 或 `false`），或引用一個類型相同的變數；String 可以混合文字與多個變數。引用了類型不同的變數時，該列下方會顯示「只能引用型別相同的變數。」
+
+執行時的規則：
+
+* 各列依序執行，後面的列讀得到前面的列更新後的新值。例如第 1 列把 `global.count` 增加 1，第 2 列再引用 `global.count` 時，拿到的是加完之後的值。
+* 同一個變數可以出現在多列，這些列下方會提示「此變數在第 1, 3 列都會更新。」，不影響儲存。
+* 任一列執行失敗時，整個節點的更新都不會生效，工作流程會停止並顯示錯誤。
 
 變數節點放在迴圈內時，「目標變數」可選擇所屬迴圈的迴圈變數（例如「迴圈名稱.{draft}」）或現有的全域變數，用來在每一輪更新迴圈變數的值。詳見下方「迴圈」。
 
@@ -165,15 +195,15 @@ Response Node 用於定義 **Agent 的最終輸出內容**，負責將流程中�
 
 <figure><img src="../.gitbook/assets/loop-example.jpg" alt=""><figcaption></figcaption></figure>
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/loop-example-result.jpg" alt="" width="375"><figcaption><p>測試預覽的回覆結果</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/loop-example-result.jpg" alt="" width="375"><figcaption><p>調試預覽的回覆結果</p></figcaption></figure></div>
 
 1. 將「Start」節點連接到迴圈左側的入口。
 2. 點擊迴圈標題開啟設定，在「迴圈變數」新增一列：變數名稱輸入 `draft`，類型選擇 String，值輸入「/」選擇 `start.query`。
 3. 在「迴圈終止條件」新增一列：變數名稱選擇「迴圈名稱.{executedRounds}」，條件選擇「≥」，值輸入 `3`。「最大迴圈次數」設為 5。
 4. 點擊迴圈內的 LLM，在上下文輸入改寫指示（例如「將以下文字改寫得更簡短清楚，只回覆改寫後的內容：」），並輸入「/」插入「迴圈名稱.{draft}」。
-5. 點擊 LLM 右側的連接點，新增「變數」節點。「目標變數」選擇「迴圈名稱.{draft}」，值輸入「/」插入「LLM 名稱.{result}」。
+5. 點擊 LLM 右側的連接點，新增「變數」節點。「目標變數」選擇「迴圈名稱.{draft}」，「操作」維持「設為」，值輸入「/」插入「LLM 名稱.{result}」。
 6. 將迴圈右側的出口連接到回覆節點，在回覆中插入「迴圈名稱.{draft}」，也可以插入 `executedRounds` 與 `exitReason` 確認執行結果。
-7. 儲存後開啟測試預覽並送出一段文字。回覆會顯示精簡後的文字，執行輪數為 3，離開原因為 `CONDITION_MET`。
+7. 儲存後開啟調試預覽並送出一段文字。回覆會顯示精簡後的文字，執行輪數為 3，離開原因為 `CONDITION_MET`。
 
 在對話中展開處理步驟，可以看到每一輪依序執行的節點。
 

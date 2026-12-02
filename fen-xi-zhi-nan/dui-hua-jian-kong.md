@@ -6,7 +6,7 @@ description: 對話監控集中列出所有 Agent 的對話訊息，協助管理
 
 對話監控會以「單則訊息」為單位，列出所有 Agent 收到的訊息。管理員可以依來源、Agent 或事件篩選，快速找到執行失敗或受到限制的對話，再開啟整段對話查看前後內容。
 
-> 注意：僅 **AI Studio 管理員**可以使用對話監控，詳見 [AI Studio 角色權限介紹](../ru-men-zhi-nan/ai-studio-jue-se-yu-quan-xian-shuo-ming.md)。
+> 注意：僅 **AI Studio 管理員**或 **Portal 管理員**可以使用對話監控，詳見 [AI Studio 角色權限介紹](../ru-men-zhi-nan/ai-studio-jue-se-yu-quan-xian-shuo-ming.md)。
 
 ## 進入對話監控
 
@@ -38,7 +38,7 @@ description: 對話監控集中列出所有 Agent 的對話訊息，協助管理
 | 來源          | 說明                                                                          |
 | ----------- | --------------------------------------------------------------------------- |
 | 工作空間        | 使用者在工作空間與 Agent 對話                                                          |
-| 除錯預覽        | 在 Agent 設定頁的調適預覽，或工作流程編輯器的測試預覽中對話                                           |
+| 除錯預覽        | 在 Agent 設定頁的調試預覽，或工作流程編輯器的調試預覽中對話                                           |
 | 排程          | 由排程觸發執行                                                                     |
 | 儀表板         | 在儀表板中提問                                                                     |
 | 儀表板轉換       | 與儀表板相關的對話                                                                   |
@@ -150,7 +150,7 @@ description: 對話監控集中列出所有 Agent 的對話訊息，協助管理
 
 ### 風險等級與類別
 
-將滑鼠移到「風險」欄標題旁的說明按鈕，可開啟「風險等級與類別說明」。
+將滑鼠移到清單工具列的說明按鈕（ⓘ 圖示）上，會顯示「風險等級與類別說明」。
 
 | 風險等級  | 說明                                         |
 | ----- | ------------------------------------------ |
@@ -202,6 +202,8 @@ description: 對話監控集中列出所有 Agent 的對話訊息，協助管理
 <figure><img src="../.gitbook/assets/conversation-session.png" alt=""><figcaption></figcaption></figure>
 
 <table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>對話名稱</td><td>顯示對話名稱與 Session ID</td></tr><tr><td>2</td><td>下載 Session</td><td>下載整段對話的紀錄</td></tr><tr><td>3</td><td>關閉</td><td>關閉抽屜，回到清單</td></tr><tr><td>4</td><td>Session</td><td>顯示整段對話</td></tr><tr><td>5</td><td>摘要</td><td>顯示 AI 自動產生的對話摘要。對話較短時可能不會產生摘要，此時會顯示「這段對話尚未產生摘要。」</td></tr><tr><td>6</td><td>選取的訊息</td><td>在清單中點選的訊息會以灰色底色標示，畫面也會停在這則訊息的開頭</td></tr></tbody></table>
+
+不開啟對話也可以下載：在清單勾選訊息後，點擊工具列的「下載 Session」。勾選 1 則時下載 JSON 檔，勾選 2 則以上時下載 zip 壓縮檔；同一段對話的多則訊息只會下載一次。
 
 ## 查看執行時間軸與追蹤鏈
 
