@@ -268,7 +268,7 @@ Response Node 用於定義 **Agent 的最終輸出內容**，負責將流程中�
 
 通知信包含以下內容：
 
-<table><thead><tr><th width="160">項目</th><th>說明</th></tr></thead><tbody><tr><td>主旨</td><td>標示來源 Agent 與「等待處置確認」，並附上需要確認的事項</td></tr><tr><td>內文</td><td>顯示 Agent 名稱、需要確認的事項與節點中設定的訊息</td></tr><tr><td>回覆期限</td><td>「到期時間」後方顯示回覆期限，目前以 UTC 時間顯示。超過期限後，流程會由逾時出口繼續</td></tr><tr><td>操作按鈕</td><td>與節點中設定的使用者操作相同，點選即可送出回覆</td></tr></tbody></table>
+<table><thead><tr><th width="160">項目</th><th>說明</th></tr></thead><tbody><tr><td>主旨</td><td>格式為「【Agent 名稱】需要您的回覆：節點中設定的訊息」</td></tr><tr><td>內文</td><td>顯示 Agent 名稱、需要確認的事項與節點中設定的訊息</td></tr><tr><td>回覆期限</td><td>「到期時間」後方顯示回覆期限，目前以 UTC 時間顯示。超過期限後，流程會由逾時出口繼續</td></tr><tr><td>操作按鈕</td><td>與節點中設定的使用者操作相同，點選即可送出回覆</td></tr></tbody></table>
 
 <figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption><p>回覆成功</p></figcaption></figure>
 

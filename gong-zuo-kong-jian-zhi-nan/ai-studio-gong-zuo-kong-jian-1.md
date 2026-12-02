@@ -22,11 +22,16 @@ description: 對話空間是使用者與 Agent 互動的地方。
 
 要找較早的對話或某個 Agent，可以點擊「工作空間」旁的搜尋按鈕，詳見[搜尋對話與 Agent](ai-studio-gong-zuo-kong-jian-1.md#sou-xun-dui-hua-yu-agent)。
 
-<figure><img src="../.gitbook/assets/image (57).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (107).png" alt=""><figcaption></figcaption></figure>
 
-對話記錄區域可用的操作：
+對話畫面可用的操作：
 
-<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>探索 Agent</td><td>回到探索 Agent / 應用模板頁面</td></tr><tr><td>2</td><td>開啟新對話</td><td>與正在對話的 Agent 建立新對話</td></tr><tr><td>3</td><td>編輯</td><td>編輯所選對話紀錄的名稱</td></tr><tr><td>4</td><td>添加到資料夾</td><td>將所選的對話紀錄 / Agent 加入進指定的資料夾</td></tr><tr><td>5</td><td>刪除</td><td>刪除所選對話紀錄</td></tr><tr><td>6</td><td>複製</td><td>點擊後會展開複製選單，可選擇「複製」（純文字）或「複製 Markdown」（保留標題、清單、表格等格式）</td></tr><tr><td>7</td><td>讚 / 倒讚</td><td>評論 Agent 回覆的內容，用以改進 Agent 回應方式</td></tr><tr><td>8</td><td>相關問題</td><td>點擊後會自動生成五筆相關問題提供使用者快速接續對話</td></tr><tr><td>9</td><td>用量顯示</td><td>顯示費用、輸出 Token、輸入 Token、總計 Token</td></tr><tr><td>10</td><td>加入</td><td>添加附加檔案、畫布或使用提示詞模板</td></tr><tr><td>11</td><td>輸入框</td><td>使用者在此輸入提示，點擊送出按鈕將提示傳送給 Agent 進行回應</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>探索 Agent</td><td>回到探索 Agent / 應用模板頁面</td></tr><tr><td>2</td><td>Readme</td><td>Agent 有 Readme（使用說明）時才會出現，點擊可以查看這個 Agent 能做什麼、適合怎麼提問，詳見<a href="../agent-zhi-nan/guan-li-agent.md#agent-readme">管理 Agent - Agent Readme</a></td></tr><tr><td>3</td><td>開啟新對話</td><td>與正在對話的 Agent 建立新對話</td></tr><tr><td>4</td><td>分享</td><td>分享目前這段對話，會開啟「分享對話」視窗，詳見<a href="ai-studio-gong-zuo-kong-jian-1.md#fen-xiang-dui-hua">分享對話</a></td></tr><tr><td>5</td><td>對話檔案</td><td>開啟右側的檔案面板，查看這段對話的參考檔案與工作檔案，詳見下方「聊天對話檔案」</td></tr><tr><td>6</td><td>分享</td><td>分享所選的對話紀錄，詳見<a href="ai-studio-gong-zuo-kong-jian-1.md#fen-xiang-dui-hua">分享對話</a></td></tr><tr><td>7</td><td>重新命名</td><td>修改所選對話紀錄的名稱</td></tr><tr><td>8</td><td>加入資料夾</td><td>將所選的對話紀錄 / Agent 加入進指定的資料夾</td></tr><tr><td>9</td><td>Session ID</td><td>複製所選對話紀錄的 Session ID，回報問題時可以提供給管理員，詳見下方「複製 Session ID」</td></tr><tr><td>10</td><td>刪除</td><td>刪除所選對話紀錄</td></tr><tr><td>11</td><td>複製</td><td>點擊後會展開複製選單，可選擇「複製」（純文字）或「複製 Markdown」（保留標題、清單、表格等格式）</td></tr><tr><td>12</td><td>讚 / 倒讚</td><td>評論 Agent 回覆的內容，用以改進 Agent 回應方式</td></tr><tr><td>13</td><td>相關問題</td><td>點擊後會自動生成三至五筆相關問題提供使用者快速接續對話</td></tr><tr><td>14</td><td>複製追蹤編號</td><td>複製這則回覆的追蹤編號，回報問題時一併附上，方便管理員查詢。Web App 中不會顯示</td></tr><tr><td>15</td><td>執行時間軸</td><td>開啟「執行時間軸」視窗，查看這則回覆從收到問題到回覆完成的過程，看得出時間花在哪裡、哪一段失敗。Agent 還在回覆時無法點擊，詳見<a href="../fen-xi-zhi-nan/dui-hua-jian-kong.md">對話監控 - 查看執行時間軸與追蹤鏈</a></td></tr><tr><td>16</td><td>用量顯示</td><td>顯示費用、輸入 Token、輸出 Token、總計 Token</td></tr><tr><td>17</td><td>加入</td><td>加入附加檔案、Canvas 或使用提示詞模板</td></tr><tr><td>18</td><td>輸入框</td><td>使用者在此輸入提示，點擊送出按鈕將提示傳送給 Agent 進行回應</td></tr></tbody></table>
+
+> 注意：
+>
+> * 項目 6～10 在左側對話的「…」選單中，將滑鼠移到對話上即可看到。
+> * 項目 14、15 要回覆有執行紀錄時才會出現。
 
 > 補充說明：附件上傳入口的顯示可能因 Agent 設定而異。部分 Agent 或環境可由管理者控制是否顯示「檔案上傳（Upload File）」圖示；當此功能被關閉時，聊天輸入區將不會顯示附件入口，使用者亦無法在該會話中附加檔案。若您在工作區中未看到附件按鈕，請確認目前選取的 Agent 是否允許檔案附件功能，或洽詢系統管理員。
 
@@ -357,7 +362,7 @@ Agent 需要開啟「檔案處理」才能上傳檔案，請參照[聊天 Agent 
 
 操作步驟：
 
-1. 點選對話頁面右上角的「更多」圖示。
+1. 點擊對話頁面右上角的「對話檔案」圖示。
 2. 在檔案面板中切換至「工作檔案」。
 3. 勾選要重複使用的文件。
 4. 文件會出現在對話輸入框中，輸入指令後即可再次引用。
@@ -374,7 +379,7 @@ Agent 需要開啟「檔案處理」才能上傳檔案，請參照[聊天 Agent 
 
 操作步驟：
 
-1. 點選對話頁面右上角的「更多」圖示。
+1. 點擊對話頁面右上角的「對話檔案」圖示。
 2. 對著欲下載的檔案點擊下載圖示。
 
 ### 分享工作檔案
@@ -383,7 +388,7 @@ Agent 產生的工作檔案可以分享給其他人。分享後會產生一個�
 
 操作步驟：
 
-1. 點選對話頁面右上角的「更多」圖示。
+1. 點擊對話頁面右上角的「對話檔案」圖示。
 2. 在檔案面板中切換至「工作檔案」。
 3. 點擊要分享的檔案旁的分享圖示，開啟「可分享的公開連結」視窗。
 4. 設定存取權限與到期日後，點擊「發布」，再複製分享連結傳給要查看的人。
@@ -556,6 +561,21 @@ Canvas 適用於需要長時間檢視與調整內容的情境，例如撰寫文�
 > 不同內容類型可支援的操作方式可能不同，例如文件、表格、圖表或程式碼的呈現與編輯方式可能有所差異。若 Canvas 內容由 AI 產生，建議使用者在採用前再次確認內容是否正確，必要時可請 AI 進一步修正或補充。
 
 開啟網路搜尋結果或知識庫引用時，Canvas 只會先收起，內容不會被清空；關閉全寬顯示的 Canvas 後，下次開啟會回到一般寬度。
+
+### 分享 Canvas
+
+Canvas 裡的內容可以分享給其他人，對方用瀏覽器開啟連結即可查看。
+
+1. 在右側 Canvas 工作區上方，點擊分享按鈕。
+2. 設定存取權限與到期日後，點擊「發布」，再複製分享連結傳給要查看的人。
+
+存取權限與到期日的選項，以及發布後修改設定、取消發布的方式，都和分享對話相同，詳見[分享對話](ai-studio-gong-zuo-kong-jian-1.md#fen-xiang-dui-hua)。
+
+> 注意：
+>
+> * 可以分享的內容有圖表、流程圖、文件與程式碼。Canvas 裡同時有多個圖表、流程圖或文件時，會合併成一個連結一起分享；程式碼和其他內容放在一起時無法分享。
+> * 無法分享時，分享按鈕會停用，滑鼠移上去會顯示原因，例如「此 Canvas 類型尚不支援分享」。
+> * 選擇「公開」時，任何拿到連結的人都能開啟。分享前請確認內容可以公開。
 
 ## 上傳影音檔案進行內容分析
 

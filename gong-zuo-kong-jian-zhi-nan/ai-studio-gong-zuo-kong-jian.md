@@ -14,9 +14,11 @@ description: 進入工作空間後，畫面主要分為左側導覽區與右側�
 
 ## Agent 卡片
 
-<figure><img src="../.gitbook/assets/image (433).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (106).png" alt="" width="563"><figcaption></figcaption></figure>
 
-<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>Agent 類型</td><td>顯示 Agent 的類型圖示，圖示類型可以參考 Agent 功能模組</td></tr><tr><td>2</td><td>Agent 名稱</td><td>Agent 的名稱</td></tr><tr><td>3</td><td>建立者</td><td>Agent 的建立者</td></tr><tr><td>4</td><td>描述</td><td>Agent 的功能描述</td></tr><tr><td>5</td><td>標籤</td><td>顯示該 Agent 的類型標籤</td></tr><tr><td>6</td><td>分享</td><td>複製此 Agent 的連結分享給其他使用者，詳見下方「透過連結開啟 Agent」</td></tr><tr><td>7</td><td>加入我的最愛</td><td>將常用的 Agent 加入左側「我的最愛」中的資料夾，方便後續快速查找</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="90">項目</th><th width="157">操作名稱</th><th>說明</th></tr></thead><tbody><tr><td>1</td><td>Agent 類型</td><td>顯示 Agent 的類型圖示，圖示類型可以參考 Agent 功能模組</td></tr><tr><td>2</td><td>Agent 名稱</td><td>Agent 的名稱</td></tr><tr><td>3</td><td>建立者</td><td>Agent 的建立者</td></tr><tr><td>4</td><td>描述</td><td>Agent 的功能描述</td></tr><tr><td>5</td><td>標籤</td><td>顯示該 Agent 的類型標籤</td></tr><tr><td>6</td><td>Agent Readme</td><td>Agent 的使用說明</td></tr><tr><td>7</td><td>分享</td><td>複製此 Agent 的連結分享給其他使用者，詳見下方「透過連結開啟 Agent」</td></tr><tr><td>8</td><td>加入我的最愛</td><td>將常用的 Agent 加入左側「我的最愛」中的資料夾，方便後續快速查找</td></tr></tbody></table>
+
+> 注意：Agent 有 Readme（使用說明）時，將滑鼠移到卡片上會多一個 ⓘ 按鈕，點擊可以查看這個 Agent 能做什麼、適合怎麼提問，詳見[管理 Agent - Agent Readme](../agent-zhi-nan/guan-li-agent.md#agent-readme)。
 
 ## 透過連結開啟 Agent
 

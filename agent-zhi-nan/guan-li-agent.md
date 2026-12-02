@@ -70,7 +70,7 @@ Agent 正被其他 Agent 當作子 Agent 使用時，仍然可以刪除。刪除
 
 > 注意：同時勾選上層 Agent 與它的子 Agent 一起刪除時，一起被刪除的上層 Agent 不會列在受影響的清單中。
 
-## 匯出 / 匯入 Agent （JSON）
+## 匯出 / 匯入 Agent
 
 匯出 / 匯入功能可用於備份 Agent 設定、在不同環境間搬移設定，或快速複製相似 Agent 以降低重複設定成本。
 
@@ -115,7 +115,7 @@ Agent 正被其他 Agent 當作子 Agent 使用時，仍然可以刪除。刪除
 
 <figure><img src="../.gitbook/assets/agent-package-import.png" alt=""><figcaption></figcaption></figure>
 
-> 注意：以「建立新檔」或「取代」匯入的技能會先停用，並在這個環境重新掃描。掃描結果為綠燈、而且[配置](../xi-tong-she-ding-zhi-nan/pei-zhi.md#sao-miao-hou-zi-dong-qi-yong-ji-neng)的「掃描後自動啟用技能」已開啟時，技能才會自動啟用；否則需要手動啟用。
+> 注意：以「建立新檔」或「取代」匯入的技能會先停用，並在這個環境重新掃描。掃描結果為綠燈、而且配置頁的「[掃描後自動啟用技能](../xi-tong-she-ding-zhi-nan/pei-zhi.md#sao-miao-hou-zi-dong-qi-yong-ji-neng)」已開啟時，技能才會自動啟用；否則需要手動啟用。
 
 ## 發布 Agent
 
@@ -163,6 +163,78 @@ Agent 建立或儲存後，不會自動顯示在工作空間的探索。若希�
 從 Agent 清單點進 Agent 後，畫面上方發布狀態旁有一個分享按鈕。點擊後可複製目前這個 Agent 設定頁面的網址，方便分享給其他 Agent 管理者直接開啟此設定頁。
 
 > 注意：分享按鈕複製的是「Agent 設定頁」的網址；若要讓使用者直接開始對話，請改用發布選單中「在工作空間對話」欄位的複製按鈕。
+
+## Agent Readme
+
+Readme 是 Agent 的使用說明，可以寫這個 Agent 能做什麼、適合怎麼提問。寫好之後，使用者在工作空間的 Agent 卡片上，或對話畫面右上方點擊 ⓘ 按鈕，就能打開來看，詳見下方「使用者查看 Readme」。
+
+<figure><img src="../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
+
+### 編寫 Readme
+
+<figure><img src="../.gitbook/assets/image (109).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/image (110).png" alt=""><figcaption></figcaption></figure>
+
+1. 從 Agent 清單點進 Agent，點擊上方「編輯 Agent」按鈕左邊的「Readme」按鈕。
+2. 在左側編輯器用 Markdown 撰寫內容，右側會即時顯示預覽。
+3. 點擊「儲存」。
+
+* 只有具備這個 Agent 編輯權限的人看得到「Readme」按鈕。
+* 每個語言最多 20000 個字元，編輯器右下方會顯示目前的字數。
+
+### 用 AI 撰寫或改寫
+
+<figure><img src="../.gitbook/assets/image (115).png" alt=""><figcaption></figcaption></figure>
+
+編輯器下方的 AI 輸入列可以請 AI 幫忙：
+
+* **生成**：編輯器是空的時，AI 會依這個 Agent 的設定寫出 Readme。輸入列可以補充提示，也可以不填直接送出。
+* **改寫整份**：已有內容時，在輸入列描述想怎麼改，AI 會改寫整份 Readme。
+* **改寫選取的內容**：先在編輯器選取一段文字，再描述想怎麼改，AI 只會改寫選取的部分。
+
+AI 寫完後，編輯器下方會提醒「請確認內容未包含機密資訊。」，請檢查內容後再儲存。
+
+### 多國語言
+
+<figure><img src="../.gitbook/assets/image (114).png" alt=""><figcaption></figcaption></figure>
+
+點擊編輯器右上方的「支援語言」按鈕，可以為各個介面語言另外撰寫 Readme。
+
+* Readme 視窗裡編輯的是預設內容；使用者的介面語言沒有另外撰寫時，會顯示預設內容。
+* 點擊「自動生成多國語言」，AI 會把預設內容翻譯到還沒有內容的語言，已經寫好的語言不會被覆蓋。要先有預設內容才能使用。
+* 點擊「清除生成的翻譯」會清空各語言的內容，預設內容不受影響。
+* 在「支援語言」視窗點擊「儲存」後，還要回到 Readme 視窗點擊「儲存」才會生效。
+
+> 注意：同時翻譯五種語言的執行時間較長屬於正常現象。
+
+### 版本
+
+<figure><img src="../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
+
+每次儲存 Readme 都會留下一個版本，內容沒有變更時不會新增。點擊編輯器右上方的「版本」按鈕可以：
+
+* 查看各版本的內容，也可以切換語言，查看該版本各語言的內容。
+* 選擇舊版本後點擊「還原」，該版本（含所有語言）會存成新版本並立即生效。
+* 刪除不需要的舊版本。目前的版本不能還原，也不能刪除。
+
+### 使用者查看 Readme
+
+Agent 有 Readme 時，使用者可以從兩個地方打開：
+
+<figure><img src="../.gitbook/assets/image (111).png" alt=""><figcaption></figcaption></figure>
+
+* **工作空間的 Agent 卡片**：將滑鼠移到卡片上，點擊「分享」左邊的 ⓘ 按鈕。從卡片打開時，下方有「開始對話」按鈕；直接點擊卡片仍會進入對話。
+
+<figure><img src="../.gitbook/assets/image (112).png" alt=""><figcaption></figcaption></figure>
+
+* **對話畫面右上方**：點擊 ⓘ 按鈕，它在右上方按鈕列的最左邊。還沒開始對話、只看到問候畫面時也找得到。
+
+Readme 會依使用者的介面語言顯示，沒有該語言的內容時顯示預設內容。Agent 沒有 Readme 時，不會顯示 ⓘ 按鈕。
+
+### 匯出、匯入與複製
+
+匯出單一 Agent 檔案（`.proas`）時，會一併帶上 Readme 目前的版本（含所有語言），舊版本不會帶上。匯入這個檔案或複製 Agent 時，Readme 會成為新 Agent 的第一個版本。
 
 ## 權限
 
