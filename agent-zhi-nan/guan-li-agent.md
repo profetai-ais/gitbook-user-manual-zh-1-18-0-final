@@ -133,6 +133,8 @@ Agent 建立或儲存後，不會自動顯示在工作空間的探索。若希�
 * **未發布：** Agent 只會顯示在「我的 Agent」。
 * **已發布：** Agent 會同時顯示在「我的 Agent」與「探索」，並顯示綠色發布燈號。
 
+> 注意：已發布的 Agent 修改設定後，點擊「儲存」就會直接套用到所有使用者的對話，不需要重新發布。要調整正在使用中的 Agent 時，建議先用複製的 Agent 測試，確認沒問題再改回原本的 Agent。
+
 ### Agent **發布**狀態設定
 
 <figure><img src="../.gitbook/assets/image (262).png" alt=""><figcaption></figcaption></figure>

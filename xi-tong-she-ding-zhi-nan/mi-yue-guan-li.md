@@ -12,9 +12,18 @@ description: 本頁面用於集中管理系統所需的金鑰（API Key）。透
 
 <figure><img src="../.gitbook/assets/image (756).png" alt=""><figcaption></figcaption></figure>
 
-<table data-search="false"><thead><tr><th width="210">名稱</th><th>說明</th></tr></thead><tbody><tr><td>類型</td><td>金鑰類型（例如 SERPER、LiteLLM），代表此金鑰所對應的服務種類</td></tr><tr><td>名稱</td><td>金鑰名稱，用於識別此 API Key 的用途</td></tr><tr><td>金鑰</td><td>API Key 值，為安全考量僅以遮罩方式顯示</td></tr><tr><td>租戶 ID</td><td>所屬租戶識別碼</td></tr><tr><td>到期日</td><td>金鑰到期時間</td></tr><tr><td>建立者</td><td>建立者</td></tr><tr><td>建立日期</td><td>建立時間</td></tr><tr><td>修改日期</td><td>最後更新時間</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="210">名稱</th><th>說明</th></tr></thead><tbody><tr><td>類型</td><td>金鑰類型（例如 SERPER、LiteLLM），代表此金鑰所對應的服務種類，各類型的用途請參照下方「金鑰類型」</td></tr><tr><td>名稱</td><td>金鑰名稱，用於識別此 API Key 的用途</td></tr><tr><td>金鑰</td><td>API Key 值，為安全考量僅以遮罩方式顯示</td></tr><tr><td>租戶 ID</td><td>所屬租戶識別碼</td></tr><tr><td>到期日</td><td>金鑰到期時間</td></tr><tr><td>建立者</td><td>建立者</td></tr><tr><td>建立日期</td><td>建立時間</td></tr><tr><td>修改日期</td><td>最後更新時間</td></tr></tbody></table>
 
 每一列最右側有垃圾桶圖示，可刪除該金鑰。
+
+### 金鑰類型
+
+| 類型                   | 用途                                         |
+| -------------------- | ------------------------------------------ |
+| LiteLLM              | 系統模型閘道使用的金鑰，AI Studio 透過它呼叫各個模型            |
+| Serper               | 網頁搜尋工具使用的金鑰                                |
+| SkillsMP             | 技能市集搜尋與匯入技能時使用的金鑰                          |
+| DATASOURCE\_READONLY | GenBI 資料來源的唯讀連線憑證，新增資料來源時由系統自動建立，無法在這個頁面新增 |
 
 ## 新增金鑰
 

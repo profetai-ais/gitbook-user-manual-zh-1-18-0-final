@@ -152,7 +152,7 @@ Agent 還在回覆時，可以先把下一則訊息送出，不用等這一輪�
 需要系統管理員在 **系統設定 → 配置 → Agent → Agentic Loop** 的「執行中補充」開啟「啟用執行中補充」，詳見[配置 - 執行中補充](../xi-tong-she-ding-zhi-nan/pei-zhi.md#zhi-xing-zhong-bu-chong)。
 {% endhint %}
 
-![Agent 回覆期間的排隊訊息](../.gitbook/assets/34-workspace-queued-messages.png)
+![Agent 回覆期間的排隊訊息](../.gitbook/assets/chat-queued-messages-118.png)
 
 1. Agent 回覆期間，在輸入框輸入訊息，或點擊「+」上傳檔案。輸入框會顯示「輸入訊息或附加檔案，排入後依序送出」。
 2. 點擊送出按鈕，訊息會加入輸入框上方的排隊清單，清單標題顯示「排隊中 N 則・依加入順序送出」。
@@ -444,9 +444,9 @@ Agent 回覆若引用了外部網頁、知識庫或檔案，回覆中會顯示�
 
 點擊回覆中的知識庫來源，右側會開啟「知識庫參考」。在「數據來源」的檔案列點擊眼睛圖示，即可全畫面預覽該檔案：
 
-<figure><img src="../.gitbook/assets/kb-source.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/kb-reference-panel-118.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kb-preview.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/kb-pdf-preview-118b.png" alt=""><figcaption></figcaption></figure>
 
 * 左上顯示檔名，右上是關閉鈕；按 Esc、點擊右上的 X 或點擊畫面空白處都能關閉。
 * PDF 可以連續往下捲動閱讀，下方控制列會顯示目前頁碼：
@@ -466,14 +466,14 @@ Agent 回覆若引用了外部網頁、知識庫或檔案，回覆中會顯示�
 
 回覆引用知識庫中的圖片時，圖片會直接顯示在對話中，不需下載即可查看。點擊圖片可開啟預覽，預覽時圖片會依視窗大小縮放並保持原始比例。
 
-## 視覺化回覆
+## 豐富內容 <a href="#feng-fu-nei-rong" id="feng-fu-nei-rong"></a>
 
 <figure><img src="../.gitbook/assets/visual-response-table.png" alt=""><figcaption></figcaption></figure>
 
-若 Agent 開啟了「視覺化回覆」，Agent 會依回覆內容以卡片、表格、圖表與流程圖等方式呈現，並套用主題配色，讓資訊更清楚易讀。
+若 Agent 開啟了「豐富內容」，Agent 會依回覆內容以卡片、表格、圖表與流程圖等方式呈現，並套用主題配色，讓資訊更清楚易讀。
 
-* 視覺化回覆需要產生較多的輸出內容，Token 用量與費用會比一般文字回覆略高。
-* 是否開啟由 Agent 的建立者在「對話顯示」中設定，詳見 [聊天 Agent - 視覺化回覆](../agent-zhi-nan/liao-tian-agent.md#shi-jue-hua-hui-fu)。
+* 豐富內容需要產生較多的輸出內容，Token 用量與費用會比一般文字回覆略高。
+* 是否開啟由 Agent 的建立者在「對話顯示」中設定，預設關閉，詳見 [聊天 Agent - 豐富內容](../agent-zhi-nan/liao-tian-agent.md#feng-fu-nei-rong)。
 
 ## **使用配額**
 

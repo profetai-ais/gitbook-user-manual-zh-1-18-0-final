@@ -9,6 +9,11 @@
 * [模組權限角色介紹](ru-men-zhi-nan/quan-xian-gong-neng-jie-shao.md)
 * [權限操作功能介紹](ru-men-zhi-nan/quan-xian-cao-zuo-gong-neng-jie-shao.md)
 
+## 帳號與密碼 <a href="#group-1" id="group-1"></a>
+
+* [帳號開通](group-1/zhang-hao-kai-tong.md)
+* [忘記密碼](group-1/wang-ji-mi-ma.md)
+
 ## 個人設定
 
 * [個人設定概要](ge-ren-she-ding/ge-ren-she-ding-gai-yao.md)

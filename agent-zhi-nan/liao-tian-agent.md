@@ -329,6 +329,7 @@ description: 聊天 Agent 可讓使用者直接與大型語言模型互動，適
 知識庫、工具、技能與 Agent 協作的選單，都提供以下共同的操作方式：
 
 * **搜尋**：工具與技能可以輸入名稱或群組名稱搜尋，結果會顯示項目所屬的群組，方便辨識同名的項目。搜尋結果只會列出你有權限使用的項目。
+* **找不到某個項目**：選單只會列出你有使用權限的知識庫、工具、技能與 Agent，所以同一個 Agent 由不同人開啟設定時，看到的選項可能不一樣。找不到要加入的項目時，請洽該項目的管理者開啟你的使用權限。
 * **多選移除**：勾選多個已加入的項目後，可一次將它們從 Agent 中移除。
 * **我的最愛**：可將常用的技能、知識庫或工具加入我的最愛，之後可使用「我的最愛」篩選，快速找到要加入的項目。
 * **項目資訊**：選單會顯示每個項目的建立者、名稱與描述，方便辨識同名項目。
@@ -454,7 +455,7 @@ description: 聊天 Agent 可讓使用者直接與大型語言模型互動，適
 
 ### **對話顯示**
 
-<figure><img src="../.gitbook/assets/chat-display-tab.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/chat-display-tab-118.png" alt=""><figcaption></figcaption></figure>
 
 #### **人工互動**
 
@@ -476,14 +477,15 @@ description: 聊天 Agent 可讓使用者直接與大型語言模型互動，適
 
 關閉後，回覆中仍會顯示知識庫引用來源，但會變成灰色、無法點擊查看來源檔案；將滑鼠移到引用來源上，會顯示「知識庫來源已關閉，無法查看來源檔案。」。Agent 管理者與 Agent 編輯者仍可以在會話日誌中查看引用了哪些知識庫。
 
-#### **視覺化回覆**
+#### **豐富內容** <a href="#feng-fu-nei-rong" id="feng-fu-nei-rong"></a>
 
-<figure><img src="../.gitbook/assets/visual-response-flowchart.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/chat-display-rich-content-118.png" alt=""><figcaption></figcaption></figure>
 
-開啟後，Agent 的回覆會依內容以卡片、表格、圖表與流程圖呈現，並套用主題配色，讓資訊更清楚易讀。
+開啟後，Agent 的回覆會依內容以卡片、表格、圖表與流程圖呈現，並套用主題配色，讓資訊更清楚易讀。回覆呈現的樣子請參照[對話空間 - 豐富內容](../gong-zuo-kong-jian-zhi-nan/ai-studio-gong-zuo-kong-jian-1.md#feng-fu-nei-rong)。
 
+* 預設關閉。升級前沒有儲存過這個設定的 Agent，升級後也會是關閉，回覆會以一般文字呈現；需要時請到這裡開啟。
 * 開啟後輸出成本會些微提升。
-* 若外部系統透過 Agent API 取得回覆，需在 Agent API 的設定中另外開啟「視覺化回覆」，且呼叫端需要能渲染 HTML，詳見 [整合 - Agent API](zheng-he.md#agent-api)。
+* 若外部系統透過 Agent API 取得回覆，需在 Agent API 的設定中另外開啟「豐富內容」，且呼叫端需要能渲染 HTML，詳見 [整合 - Agent API](zheng-he.md#agent-api)。
 
 ### **對話控制**
 
@@ -491,7 +493,7 @@ description: 聊天 Agent 可讓使用者直接與大型語言模型互動，適
 
 開啟後，使用者在這個 Agent 的對話輸入框輸入「/」時，可以選自己建立、但沒有加入這個 Agent 的技能；為這個 Agent 建立排程時，指令中也可以這樣引用。例如每位業務都寫了自己的「客戶拜訪紀錄格式」技能，開啟後各自在對話中引用即可，不需要請 Agent 管理者把每個人的技能都加進 Agent。使用者的引用方式請參照[對話空間 - 引用技能與工具](../gong-zuo-kong-jian-zhi-nan/ai-studio-gong-zuo-kong-jian-1.md#yin-yong-ji-neng-yu-gong-ju)。
 
-![對話控制中的引用個人技能](../.gitbook/assets/08-chat-agent-personal-skills.png)
+![對話控制中的引用個人技能](../.gitbook/assets/chat-control-personal-skills-118.png)
 
 1. 開啟「對話面板」，切換到「對話控制」分頁。
 2. 開啟「引用個人技能」。
